@@ -1,4 +1,122 @@
 {
- "updated": null,
- "sources": []
+ "updated": "2026-12-03T08:03+09:00",
+ "sources": [
+  {
+   "name": "ODM·제조사 뉴스 언급 순위 (최근 30일 기사 제목 기준)",
+   "auto": true,
+   "items": [
+    {
+     "rank": 1,
+     "brand": "",
+     "name": "코스맥스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZZ1dfNEMyVDNzQWJHYW9RZnJVeWlXREVQamVqRmJPX054VWpYVGlwNVZXMWo2RHN4bnVzdFpsanIxMnlWVWFTaW1SZE5jNnBDUFdyeHo3Wm9Ka0Y4Yy1LWNIBYEFVX3lxTE5ZZ1dfNEMyVDNzQWJHYW9RZnJVeWlXREVQamVqRmJPX054VWpYVGlwNVZXMWo2RHN4bnVzdFpsanIxMnlWVWFTaW1SZE5jNnBDUFdyeHo3Wm9Ka0Y4Yy1LWA?oc=5",
+     "note": "30일 48건 · 7일 8건 — 최신: 코스맥스, 로레알 북아시아 '지속가능성 최우수 협력사' 선정"
+    },
+    {
+     "rank": 2,
+     "brand": "",
+     "name": "한국콜마",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HZnppTmRCdUlMMkh3UFpzRm1kOVBETmdlOXRHTURvUFBlOVB6aFNhZ2tMU0VGa2FKelN3UTlVNHlsa25ib3lXSU1UbEFYTTJfMWx6aA?oc=5",
+     "note": "30일 37건 · 7일 10건 — 최신: [현장] ‘K뷰티 산실’ 찾은 오유경 식약처장…한국콜마 “해외 인증 지원 필요”"
+    },
+    {
+     "rank": 3,
+     "brand": "",
+     "name": "코스메카코리아",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01a1g2X3psblVIbkpfMnlIYW1iZ1I0M2FvS2JXZXZ0Q0ZKVENiVDVOcXl0TVp0cDBST21Dd3BGd3dZbmZtTU9MODJmUkozbDNxajNoZlNzTC1oRTF5MmVpVDhtaDZjSUlwczl1VTRuUQ?oc=5",
+     "note": "30일 20건 · 7일 2건 — 최신: “주문 몰렸는데 이익률 ‘뚝’…코스메카코리아, 외주 재작업·원가 부담에 발목”"
+    },
+    {
+     "rank": 4,
+     "brand": "",
+     "name": "다이소",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5obTVnVlZldU5MbDZ1NVdRdTB1VFZiclp0dEVNSzhXNzN6NmRnbjJOTEx1Q3BkZDYxcGVKdnhLbk9zaUV5OUxLZlhkdWNNSDFGZ3Rrdm5mUDZUTTRFcVN5dzMzNk5ncm45c28tamM1Tnd6OFnSAXdBVV95cUxNVU11cV85X3V2VDNoMDIzME56cWx1T2RIZ2pOM3JrUFliUVJFOUlCYkN5d3dUVHpYRzRlQUp0ZkwtSGRabzVBYlh6LThPNHlDSHFxYnRZQUtRRGhuUDdDb1lzMmRjWHgyczM5SDVtZHlsU0ZNbmN1QQ?oc=5",
+     "note": "30일 7건 · 7일 0건 — 최신: [분석] 다이소 5000원·이마트 4950원···초저가 화장품은 어떻게 싸졌나"
+    },
+    {
+     "rank": 5,
+     "brand": "",
+     "name": "제닉",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01RzJ3bzI1MTVmWmdhOHRpblRhRlJNR1RHSl8zX3FrVVVSQ2NYSEc4c25BYlBrWnBPSGI5VzdEQUROb1A1UjhTdU8tMDlhYlFJYXc?oc=5",
+     "note": "30일 6건 · 7일 1건 — 최신: [MK 골든크로스 돌파종목 : 제닉(123330) & 에이피알(278470)]"
+    },
+    {
+     "rank": 6,
+     "brand": "",
+     "name": "씨앤씨인터내셔널",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBicmFjYzM1TDlMZC1EUlVua2pXNFFZVUxKRmJTRHVobktxQWJrNVZndWpRWlliaDBQYjJ0S0VCX09HdzVUS1pfLXEwaFAzVUVhd2V4elRhUmpLR3Y3?oc=5",
+     "note": "30일 4건 · 7일 1건 — 최신: [장중수급포착] 씨앤씨인터내셔널, 외국인 5일 연속 순매수행진... 주가 +1.72%"
+    },
+    {
+     "rank": 7,
+     "brand": "",
+     "name": "에이피알",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RNEJocExDeWRHX3FYNV93cWlSeklQX3ZYZVg5ZllZOGFoOFRhVU9XYWJ0d2Vhd1pnMmZ1UUdSNFhmR3JXLW9USThhOXVCem9udkxuUWJ2am1INlJTeUJQUkRKOG52MWVRekpzTnFUdVhtR0pmbFE?oc=5",
+     "note": "30일 2건 · 7일 2건 — 최신: 매입 규모도 확대에도 지급 원칙은 그대로··· 에이피알, 협력사 상생 지속"
+    },
+    {
+     "rank": 8,
+     "brand": "",
+     "name": "CJ올리브영",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhbG8tMThWWEp5bFVkY3YzckVjX1lQQjU1ZFpveDBuRkZPZk0xOHVRQ21ZamZnTWhNOVd4ZE9ZX1AwREEzZEpFY1E2cE9kWkMzU3c?oc=5",
+     "note": "30일 1건 · 7일 1건 — 최신: CJ올리브영, '2026 올리브영 어워즈' 발표…올해 마지막 '올영세일'"
+    },
+    {
+     "rank": 9,
+     "brand": "",
+     "name": "한국화장품제조",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90aW94OEs0Qnp1OURMTVM5VU1vNTZNY1FkVm9saGsxMUdMa1ZwbWpvQVlfTGdxbzhKUjgzanFSS19EcmtrQXdsaGdLV3FlNUFnUXhWZkRIenNHV3RwdUo5M2pDTVplVUY0Znc?oc=5",
+     "note": "30일 1건 · 7일 0건 — 최신: 주가로 읽는 K-뷰티 ODM: 코스메카코리아 '강세'...한국화장품제조·제닉 '주목'"
+    }
+   ]
+  },
+  {
+   "name": "마스크팩 브랜드 뉴스 언급 순위 (최근 30일 기사 제목 기준)",
+   "auto": true,
+   "items": [
+    {
+     "rank": 1,
+     "brand": "",
+     "name": "바이오던스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hSzNPdHE5R2sxZVh2VzY3cjlKaWtHUmZtejNFRUstYktSdVVKNWNkWEhiUkMybmdMMUlGRU9uZXZFQVdsLXlWVGVBLUFLSmgzQXpMMzg2X2szb081T0ZJaDVxZUt3TUFs?oc=5",
+     "note": "30일 5건 · 7일 5건 — 최신: 바이오던스, 올리브영 어워즈 마스크팩 부문 3년 연속 수상"
+    },
+    {
+     "rank": 2,
+     "brand": "",
+     "name": "닥터지",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10YVZMUzhnUFczRGMzX3h4WnFaRUlDbVByZnNiVllJNVV0M0hwUW0xam5xZVJTNEpwdTFQcm9oSXcyMkxERlhZZGxXcW9OWEhIVjA0czhBc01jSDZ4OFh1SUJadkh4Rm9B?oc=5",
+     "note": "30일 4건 · 7일 4건 — 최신: 닥터지, ‘블랙 스네일’ 라인업 확대"
+    },
+    {
+     "rank": 3,
+     "brand": "",
+     "name": "마녀공장",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYVMzMDJ2eXg2NndsWW5zNWwyWGJoRGdPNUoyTlZoQWRxejZ2YjFHbnZoLUVaODc3X0lJR3BRLVdMVlpsem53WFJkZDNOamljS3BQcHJMMEZ6MUZVajYySzVXQUZMNUlSUFRicVFFSkhlV3BsNXp3SEFHNjhPV1cyWmVkWG12eU1fN3Jv?oc=5",
+     "note": "30일 1건 · 7일 1건 — 최신: 마녀공장, 퓨어 소이빈 클렌징 오일 '올리브영 어워즈' 8년 연속 수상"
+    },
+    {
+     "rank": 4,
+     "brand": "",
+     "name": "토리든",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VaXQ5VGlPOXdhU040dWxSQ3dpRmIwMXF1R25sMGtuNzBWOGlrLTVTUDc2cVNUekcwNGlPcUl1eHMxcmFyU3c0WDBYZEllZjJLdG9EZkxYZm5xbTg2MnfSAWNBVV95cUxPSlZ6RURtWVVIZ29VOWpzbWx2bGVxc2hSMGU2a0UxTDJOVUtZcU9wSVlucW5Rd2wtNHRDNnNYYXp1ZkYtb2gwcUdlX1lNWC1icHJWczBUdUxRc3ZTZnVBS3RlQ2c?oc=5",
+     "note": "30일 1건 · 7일 1건 — 최신: 토리든, 2026 올리브영 어워즈 4개 부문 석권"
+    },
+    {
+     "rank": 5,
+     "brand": "",
+     "name": "아누아",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IRGtsNXJGVlJ0V2JIVGFkbHM1Y184VWpReGpPb0xvYUhWREswcVVjbXIxMlVaWVZ5aktpVExPb2x4amt1NklKS3g3THdiQ1ZhVmtnWmlpV3J6dUstdkUyZ2JKZFA4T3c?oc=5",
+     "note": "30일 1건 · 7일 0건 — 최신: 아누아, 日 ‘앳코스메 베스트 코스메 어워드 2026’ 7관왕… 한국 최초 연간 세럼 부문 1위"
+    },
+    {
+     "rank": 6,
+     "brand": "",
+     "name": "리쥬란",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BOTFkUkp4M19WWWQ0VnQxcXRRQjZjOW9IYWZqSFdRbDVibm5QcWR1MUJ4bUNKUFVHZVg4bkVtQW9ycGtvajNVc1lmeWFnc2g4NFdtZ2xhaEVZVjNja1BYNmxSbkZuVllJZWZIYnRuV1YwUQ?oc=5",
+     "note": "30일 1건 · 7일 0건 — 최신: 파마리서치, 리쥬란 코스메틱 美 현지생산 내년 초 가동"
+    }
+   ]
+  }
+ ]
 }
