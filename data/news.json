@@ -1,0 +1,119 @@
+{
+ "updated": null,
+ "items": [
+  {
+   "id": "seed0",
+   "title": "[K뷰티 수출전쟁]③ 대형 ODM사 쏠린 수혜…양극화 심화 우려",
+   "source": "IB토마토",
+   "url": "https://newstomato.com/ReadNews.aspx?no=1305153",
+   "published": null,
+   "categories": [
+    "industry"
+   ],
+   "sample": true
+  },
+  {
+   "id": "seed1",
+   "title": "\"AI가 화장품 기획부터 제조까지\"…ODM·기술로 판 바꿔[K-뷰티 3.0②]",
+   "source": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20260423_0003603554",
+   "published": "2026-04-23",
+   "categories": [
+    "industry"
+   ],
+   "sample": true
+  },
+  {
+   "id": "seed2",
+   "title": "K-뷰티 ODM 업계, 3분기 매출 선방…고객 수주 늘려 성장 고삐",
+   "source": "뉴스1",
+   "url": "https://www.news1.kr/industry/distribution/5971134",
+   "published": null,
+   "categories": [
+    "industry",
+    "competitor"
+   ],
+   "sample": true
+  },
+  {
+   "id": "seed3",
+   "title": "한국콜마, 세종·북미 생산거점 확충…코스맥스도 국내외 증설 속도",
+   "source": "CEO스코어데일리",
+   "url": "https://ceoscoredaily.com/page/view/2026103014192596408",
+   "published": "2026-10-30",
+   "categories": [
+    "competitor"
+   ],
+   "sample": true
+  },
+  {
+   "id": "seed4",
+   "title": "올해 3분기 누적 화장품 수출액 111억 달러…역대 최대",
+   "source": "CEO스코어데일리",
+   "url": "https://ceoscoredaily.com/page/view/2026102916314045384",
+   "published": "2026-10-29",
+   "categories": [
+    "trade"
+   ],
+   "sample": true
+  },
+  {
+   "id": "seed5",
+   "title": "제닉, 하이드로겔 마스크 1위…관세에도 미국에서 폭발적 성장",
+   "source": "다음뉴스",
+   "url": "https://v.daum.net/v/XiSUAPaeSt",
+   "published": null,
+   "categories": [
+    "competitor",
+    "mask"
+   ],
+   "sample": true
+  },
+  {
+   "id": "seed6",
+   "title": "[6월 1주 화장품 주가] 미국 추가관세 리스크로 혼조... 제닉, 5월에 1분기 실적 추월, 주가 홀로 상승",
+   "source": "코스인코리아",
+   "url": "https://cosinkorea.com/mobile/article.html?no=57597",
+   "published": "2026-06-08",
+   "categories": [
+    "competitor",
+    "trade"
+   ],
+   "sample": true
+  },
+  {
+   "id": "seed7",
+   "title": "양사 3분기 매출·영업이익 동반 증가…국내 사업이 성장 견인",
+   "source": "CEO스코어데일리",
+   "url": "https://ceoscoredaily.com/page/view/2026111315080836939",
+   "published": "2026-11-13",
+   "categories": [
+    "competitor"
+   ],
+   "sample": true
+  },
+  {
+   "id": "seed8",
+   "title": "코스맥스·한국콜마, 글로벌 ODM 1·2위…K뷰티 '쌍끌이'",
+   "source": "SBS Biz",
+   "url": "https://biz.sbs.co.kr/amp/article/20000330197",
+   "published": null,
+   "categories": [
+    "industry",
+    "competitor"
+   ],
+   "sample": true
+  },
+  {
+   "id": "seed9",
+   "title": "‘2026 대한민국 대표 화장품 K-OEM·ODM 기업 총람’ 출간",
+   "source": "코스인코리아",
+   "url": "https://www.cosinkorea.com/mobile/article.html?no=57526",
+   "published": null,
+   "categories": [
+    "industry"
+   ],
+   "sample": true
+  }
+ ]
+}
