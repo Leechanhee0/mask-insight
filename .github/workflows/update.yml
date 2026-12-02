@@ -1,9 +1,9 @@
 name: 뉴스 자동 갱신
 on:
   schedule:
-    - cron: "30 22 * * *"
-    - cron: "30 8 * * *"
-  workflow_dispatch: {}
+    - cron: "30 22 * * *"   # 매일 07:30 (한국시간)
+    - cron: "30 8 * * *"    # 매일 17:30 (한국시간)
+  workflow_dispatch: {}      # 수동 실행 버튼
 permissions:
   contents: write
 jobs:
@@ -12,14 +12,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+        with: { python-version: "3.12" }
       - name: 뉴스 수집
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python scripts/update_news.py
       - name: 랭킹 CSV 변환
         run: python scripts/rankings_from_csv.py
+      - name: 공개 랭킹 수집 (화해·아마존 등)
+        run: python scripts/rankings_collect.py
       - name: 뉴스 기반 자동 랭킹
         run: python scripts/rankings_from_news.py
       - name: 변경사항 저장
