@@ -74,17 +74,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 4px;b
 <section class="page" id="p-rank"><div id="rankBox"></div></section>
 </main>
 <aside>
-  <div class="card"><h3>랭킹 바로가기</h3><ul>
-    <li><a target="_blank" rel="noopener" href="https://www.oliveyoung.co.kr/store/main/getBestList.do">올리브영 베스트</a></li>
-    <li><a target="_blank" rel="noopener" href="https://www.daisomall.co.kr/">다이소몰</a></li>
-    <li><a target="_blank" rel="noopener" href="https://www.hwahae.co.kr/rankings">화해 랭킹</a></li>
-    <li><a target="_blank" rel="noopener" href="https://www.amazon.com/Best-Sellers-Beauty/zgbs/beauty">Amazon 뷰티 베스트셀러</a></li>
-  </ul></div>
-  <div class="card"><h3>참고 매체</h3><ul>
-    <li><a target="_blank" rel="noopener" href="https://www.cosinkorea.com/">코스인코리아</a></li>
-    <li><a target="_blank" rel="noopener" href="https://www.cosmorning.com/">코스모닝</a></li>
-    <li><a target="_blank" rel="noopener" href="https://cosmebm.tistory.com/">화장품 BM (랭킹 분석)</a></li>
-  </ul></div>
+  <div id="media"></div>
   <div class="card note" id="about">자동 수집된 기사 제목·링크 모음입니다. 내용은 원문에서 확인하세요.</div>
 </aside>
 </div>
@@ -114,6 +104,7 @@ $('#q').oninput=render;$('#period').onchange=render;
 (async()=>{
  const [c,n,d,r]=await Promise.all([get('config.json'),get('data/news.json'),get('data/digest.json'),get('data/rankings.json')]);
  CFG=c||CFG;NEWS=n||NEWS;
+ $('#media').innerHTML=(CFG.media||[]).map(g=>`<div class="card"><h3>${esc(g.group)}</h3><ul>${g.links.map(l=>`<li><a target="_blank" rel="noopener" href="${esc(l.url)}">${esc(l.name)}</a></li>`).join('')}</ul></div>`).join('');
  $('#updated').textContent=NEWS.updated?'마지막 갱신 '+new Date(NEWS.updated).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'첫 자동 갱신 전 (예시 기사 표시 중)';
  if(d&&d.points&&d.points.length){$('#digest').hidden=false;$('#digestList').innerHTML=d.points.map(p=>`<li>${esc(p)}</li>`).join('');$('#digestNote').textContent='AI가 최근 기사 제목을 바탕으로 요약했습니다.'}
  else{const top=NEWS.items.filter(i=>!i.sample).slice(0,3);if(top.length){$('#digest').hidden=false;$('#digestList').innerHTML=top.map(i=>`<li>${esc(i.title)}</li>`).join('');$('#digestNote').textContent='가장 최근 기사 3건입니다.'}}
