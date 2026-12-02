@@ -61,7 +61,17 @@ def main():
     if ok_queries == 0:
         print("모든 검색이 실패하여 기존 데이터를 유지합니다.", file=sys.stderr); return 1
     hl = cfg.get("highlight", [])
-    for i in items: i["keywords"] = [h for h in hl if h.lower() in i["title"].lower()]
+    # 제외 규칙: exclude_words 포함 기사, 그리고 '포토제닉'처럼 다른 글자 뒤에 붙은 제닉(회사명 아님)
+    ex = [w.lower() for w in cfg.get("exclude_words", [])]
+    emb = re.compile(r"(?<![가-힣A-Za-z])제닉")
+    def junk(t):
+        tl = t.lower()
+        if any(w in tl for w in ex): return True
+        return "제닉" in t and not emb.search(t) and not any(h.lower() in tl for h in hl if h != "제닉")
+    before = len(items); items = [i for i in items if not junk(i["title"])]
+    print(f"제외 규칙으로 {before - len(items)}건 제거")
+    for i in items:
+        i["keywords"] = [h for h in hl if (emb.search(i["title"]) if h == "제닉" else h.lower() in i["title"].lower())]
     def when(i):
         try: return datetime.fromisoformat(i.get("published") or i.get("first_seen"))
         except Exception: return now
