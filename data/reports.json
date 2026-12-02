@@ -1,0 +1,280 @@
+{
+ "reports": [
+  {
+   "id": "2026-W48",
+   "title": "마스크팩·ODM 주간 트렌드 분석 (11/23 ~ 11/29)",
+   "period": "11/23 ~ 11/29",
+   "lead": "지난주 기사 72건 (전주 대비 -25건) · 급부상 닥터지",
+   "ai": false,
+   "generated": "2026-12-03T08:29+09:00",
+   "sections": [
+    {
+     "h": "1) 주간 뉴스 흐름",
+     "type": "table",
+     "cols": [
+      "분야",
+      "지난주",
+      "그 전주",
+      "증감"
+     ],
+     "rows": [
+      [
+       "ODM·업계",
+       9,
+       20,
+       "-11"
+      ],
+      [
+       "마스크팩",
+       9,
+       34,
+       "-25"
+      ],
+      [
+       "제닉·경쟁사",
+       16,
+       22,
+       "-6"
+      ],
+      [
+       "랭킹·트렌드",
+       18,
+       24,
+       "-6"
+      ],
+      [
+       "규제·수출",
+       21,
+       8,
+       "+13"
+      ]
+     ]
+    },
+    {
+     "h": "2) ODM·제조사 언급 변동",
+     "type": "table",
+     "cols": [
+      "순위",
+      "이름",
+      "지난주",
+      "그 전주",
+      "증감"
+     ],
+     "rows": [
+      [
+       1,
+       "코스맥스",
+       6,
+       23,
+       "-17"
+      ],
+      [
+       2,
+       "한국콜마",
+       4,
+       8,
+       "-4"
+      ],
+      [
+       3,
+       "제닉",
+       2,
+       2,
+       "+0"
+      ],
+      [
+       4,
+       "다이소",
+       1,
+       4,
+       "-3"
+      ],
+      [
+       5,
+       "에이피알",
+       1,
+       0,
+       "+1"
+      ],
+      [
+       6,
+       "CJ올리브영",
+       1,
+       0,
+       "+1"
+      ],
+      [
+       7,
+       "코스메카코리아",
+       0,
+       3,
+       "-3"
+      ],
+      [
+       8,
+       "씨앤씨인터내셔널",
+       0,
+       1,
+       "-1"
+      ],
+      [
+       9,
+       "한국화장품제조",
+       0,
+       1,
+       "-1"
+      ]
+     ]
+    },
+    {
+     "h": "2) 마스크팩 브랜드 언급 변동",
+     "type": "table",
+     "cols": [
+      "순위",
+      "이름",
+      "지난주",
+      "그 전주",
+      "증감"
+     ],
+     "rows": [
+      [
+       1,
+       "닥터지",
+       2,
+       0,
+       "+2"
+      ],
+      [
+       2,
+       "마녀공장",
+       1,
+       0,
+       "+1"
+      ],
+      [
+       3,
+       "아누아",
+       0,
+       1,
+       "-1"
+      ],
+      [
+       4,
+       "리쥬란",
+       0,
+       1,
+       "-1"
+      ]
+     ]
+    },
+    {
+     "h": "3-1) 급부상 🚀",
+     "type": "bullets",
+     "items": [
+      "**닥터지** 언급 0→2건 (+2) · 대표 기사: 닥터지, 12월 올영세일서 '블랙 스네일' 최대 52% 할인",
+      "**에이피알** 언급 0→1건 (+1) · 대표 기사: [MK 골든크로스 돌파종목 : 제닉(123330) & 에이피알(278470)]",
+      "**CJ올리브영** 언급 0→1건 (+1) · 대표 기사: CJ올리브영, '2026 올리브영 어워즈' 발표…올해 마지막 '올영세일'",
+      "**마녀공장** 언급 0→1건 (+1) · 대표 기사: 마녀공장, 퓨어 소이빈 클렌징 오일 '올리브영 어워즈' 8년 연속 수상"
+     ]
+    },
+    {
+     "h": "3-2) 변동·하락 📉",
+     "type": "bullets",
+     "items": [
+      "**코스맥스** 언급 23→6건 (-17)",
+      "**한국콜마** 언급 8→4건 (-4)",
+      "**다이소** 언급 4→1건 (-3)",
+      "**코스메카코리아** 언급 3→0건 (-3)",
+      "**씨앤씨인터내셔널** 언급 1→0건 (-1)"
+     ]
+    },
+    {
+     "h": "4) 이번 주 주요 기사",
+     "type": "links",
+     "items": [
+      {
+       "title": "인도네시아, 해외 위탁생산 화장품 신고 요건 강화… 한국 OEM 수주 영향",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IUUd1ckVxTU1KYy1vUkg3NUM5cWpkUDlFSUFaWnBCM0xMdERMdEkwZldFS0ZMb1V6bkQ5QWdSNnYtVGo2amZPRTN2R0ZRaVh5TFVZZC03RFBWa2NiR1JZeWZn?oc=5",
+       "meta": "ODM·업계 · CNC NEWS"
+      },
+      {
+       "title": "브랜드별 처방부터 포장까지…K뷰티 다품종 생산의 현장[르포] - 머니투데이",
+       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE91dEhsaXZCTkt1Um5QZ1ExakdrMzIxNlFxem0xbTlNUTZYZ0FJS0Zlc1VteHc0UVNFOENEWXNQUy1VT0pjZklWME1PVFVfQ2hJa0xHMlR4Y0F5Y3c0amVwVDd1a3oxekltOUQ5ZzN5Z9IBb0FVX3lxTE91dEhsaXZCTkt1Um5QZ1ExakdrMzIxNlFxem0xbTlNUTZYZ0FJS0Zlc1VteHc0UVNFOENEWXNQUy1VT0pjZklWME1PVFVfQ2hJa0xHMlR4Y0F5Y3c0amVwVDd1a3oxekltOUQ5ZzN5Zw?oc=5",
+       "meta": "ODM·업계 · 머니투데이"
+      },
+      {
+       "title": "콜마그룹, 화장품·건기식 제조 경쟁력 입증…품질경영대회 8관왕",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05YlpSeDBUSUZDNVFFdnBUeDlsM21PTlZHc3hmanB5cEEtOEpmVU8zendHNmdoMnRUakNHVnAxRk9JQ0R4MUpnajhVX3lYM0xHWmkybzd3aDZoRWRHbGY3RXBiVWJNZWRtYkVr0gFvQVVfeXFMTlllQWlNX0poOEZneU9OMmdWYnVYTnVsTHZqRm54WHNPOTZWd2hCNDhCOE1DZW12eXZSMll0aDNLOEpoQWpJVmtmVWNKcDNrQWFYa0VSOXh2Nks1anpVM2ExN0tyY1EzXzhITmZBZC1R?oc=5",
+       "meta": "ODM·업계 · 더퍼블릭"
+      },
+      {
+       "title": "닥터지, 12월 올영세일서 '블랙 스네일' 최대 52% 할인",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iY09FTnI2UlBvWWE1UDE2c290OEVrLTloYWhnYjNJQWZiNUVuLTdTcUtEdGotemV1ck00cXZ2bUpLWnpJT1loTl9lSkdXdm84ZnZpSzJDU2QxeXg1a1VfTmJPQjQ?oc=5",
+       "meta": "마스크팩 · 보건신문"
+      },
+      {
+       "title": "닥터지, ‘12월 올영세일’ 참여…블랙 스네일 신제품·베스트셀러 할인",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96VVNIVVpFbW82ak43Zk9hS2ZvWjNLQXh4SF9JUTBHMFhpcFJtZzFTVUNHZE14MHhDTWpJcGdOUXVDTWRNcTVsVTFPekQzQkh6akhoaDNB?oc=5",
+       "meta": "마스크팩 · 지디넷코리아"
+      },
+      {
+       "title": "K-뷰티 수출 빅데이터 리포트⑦: 마스크팩 수출 26% 급증…북미 시장 강세",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oQnlkWnluTWQ4bEhCZEhiUHlQd2w4d2h5S1NmVEVEdzlzVVhWUHhuZklCcXZDNXFSMzV0Vk5JMFpFVEUtRE5XaDM3a3k1SHdsRXhNaFZnNWZ6dVQzYWFqQy1pUXZJTnZVT1E?oc=5",
+       "meta": "마스크팩 · 뷰티경제"
+      },
+      {
+       "title": "미국·중국 공장에도 '세종 DNA'…한국콜마의 글로벌 전략",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IeWJBLWNtVUZyX3lOUHlEVXptTkRPaWlONklVTmM0Nld6N3Nvc01xZUZiMWNOX2kxMXV6MFRpOG1mTXNUM3BRMTItTkJhUC1ER0pKWlNHX0YzZXFXSks2d2FvRWlTbnhWR2fSAW9BVV95cUxPZmlUWUdXMmE1M1pIVWs3eFBSeTFFTmItOXRUYnlzTExPaHBRZ1pIal9ySzNCNjFXc250S0hybGJJWlFMVC1DenRXT0JtN0EtSVdjZmZ6Rm80eHJQLXJEOU9MQl9maFhkc2syeUFyaDg?oc=5",
+       "meta": "제닉·경쟁사 · 머니투데이"
+      },
+      {
+       "title": "코스맥스, 월 생산량 1억개 돌파…공급망 확충 속도",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ1BaNmg2T0QtVy1td1RpaFVBeDV1Zm9OTUFxQjhoZnlMZ2hxNWNvRXhtTFlNOGt5SlNHVGZuQk0teEpNMHNuUDJycHVIaFMwV3ZLQXE1bU1iTGNCejVseVVjUzE2WDRwUGhPS3kyX2FWZGwwOEpsU0JyajFKUkFDZlJ2VzRaZ1JvOHh4YjhnWGdUR1HSAacBQVVfeXFMTTYwb1lkS041cmRBU2o3cDh4VWlSblhCMmJWa1BxZ3NrWTRlSWtqNUJ3NjhtU1oxZUllRW02bHRwdC1fcFNaSk01bmRqTDhfTEhhVk54cWhaZUxHUzktQlBMZlVKeFlFbDl2eGFBazRvRGtxbEFNTzlTLW9yVDBxWHUxdkV3ZUQ2cnptM2wwVnVSS0VkZmZPNzJTcGNtQzQtQUJrN0o0XzA?oc=5",
+       "meta": "제닉·경쟁사 · Chosunbiz"
+      },
+      {
+       "title": "맥쿼리, K-ODM 베팅…화성·나우코스 3000억 딜 클로징",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0NTJYSUVacloxMnQtTjBhSGVRMTVmWUpGUmhNX0hRckhONWRRTUc2cVBRdGFFYmJmQ1NtWFpJcHZhMWNXem1kMGktVWVnSFB6NEt2THhVX3hZbUdGcVd2UllrRkZvaFlh0gFsQVVfeXFMUG5Kd05WVXR5SmpLdUIyd2lWamItcXhFQ1RJOXlQWmtZb2x6SzAxOUFLak1WTmx1RGRXUHR4RDhBODNVdjlCdXh2TkpZTGJQaWY0M1NBdWlJSlpGRV9NaGliX2F3a3hTTlF3WGpL?oc=5",
+       "meta": "제닉·경쟁사 · 블로터"
+      },
+      {
+       "title": "CJ올리브영, '2026 올리브영 어워즈' 발표…올해 마지막 '올영세일'",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhbG8tMThWWEp5bFVkY3YzckVjX1lQQjU1ZFpveDBuRkZPZk0xOHVRQ21ZamZnTWhNOVd4ZE9ZX1AwREEzZEpFY1E2cE9kWkMzU3c?oc=5",
+       "meta": "랭킹·트렌드 · 노컷뉴스"
+      },
+      {
+       "title": "메노킨 ‘30초 버블팩’, 2026 올리브영 어워즈 수상",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10NTRXX2tRZVNFNEViTXp5bVRhUHB2SUotdHI0MjZDVUZtWUl2VnhlMFowNFZ0UVVIV25lbzF0aWtGZU5RcHZPczk0M2lUM3NjUTlnTkNaSnZ3UW1VREJ3VlotNi1mNlHSAWtBVV95cUxOTWY0UDZqaWFUM1c3WU1KZ1pjTjdDQzBBWFMxQ09FeC1DOEFzY2NMRnNLVkJNZ05QUjdrczA4TVhUWm1fdW5TMEhuakxZVWVsb2tMVFRTLVFzcndRZ1RyZXlJRjFhQ2xjY3RTWQ?oc=5",
+       "meta": "랭킹·트렌드 · 이투뉴스"
+      },
+      {
+       "title": "올리브영, 어워즈에 '웰니스' 첫 신설…연말 올영세일 돌입 |",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBod1l0X0RGcnI4UjVKSnpvS3I5ekNEeWkwQXdQNGRONmNEVzY1VFNGeFFGODM3bEluMDJkcXBocHVQNXdHRzZ1R0s3ME00Q2k0c2l6eWlYM2hFeHhyQnhDdzZacldmZVhVODRyOVJoYTY4bHhm?oc=5",
+       "meta": "랭킹·트렌드 · 연합인포맥스"
+      },
+      {
+       "title": "돋보기｜K뷰티, 미국 증시까지 진출…첫 전용 ETF 상장",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1adjlTc04xLXJhQUM4ZkxUb0daX0VhdHJwNWtlTUhld0xJajl0Y00zejNtNFlFcnR6RFl5TUlRMHJuUC1qS29veDRQUV81amF3a0JEbUcyQjNfcU9HUTU0UU5mdHlVT1psV1E?oc=5",
+       "meta": "규제·수출 · OBC 뉴스"
+      },
+      {
+       "title": "'K-뷰티 수출기업' 10년새 4배 증가…미국·일본 등으로 수출 다변화",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zNjJ6bkk0aktRaEk2MzNjZExUTm8wUWFGU3JuSzhmTGFoZklYSEVJYXM0VTVrX2djcnBFUXl5a1lmX0dXajZ6ZTVNZ1ZMNVpISDRiQnlrcDR3Y3V3?oc=5",
+       "meta": "규제·수출 · 뉴스핌"
+      },
+      {
+       "title": "K뷰티 수출 10년… 700억원 이상 판 기업 8곳서 31곳으로",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjNMNE85VnNCSTV2UlJJYnR1SGRrYy1LdlZUTVBaajBGM1dOSk5IQzQ4Qnl5ZDh6WXc0YklsemQxWGFIanA1THZNTXpzUnVNOVpTaERmbmw0bldfc0ZYRm1HWkJ5X3Rvel9YWXc3UTVBMUR2VmFPREdtaTlYWnVFT1NHWkVUcEtaNnZuTUpR?oc=5",
+       "meta": "규제·수출 · 조선일보"
+      }
+     ]
+    },
+    {
+     "h": "5) 최종 요약",
+     "type": "text",
+     "text": "지난주 수집 기사는 72건으로 전주 97건 대비 -25건. 언급이 늘어난 곳은 닥터지, 에이피알, CJ올리브영. 언급이 줄어든 곳은 코스맥스, 한국콜마, 다이소. 자세한 내용은 아래 기사 목록 참고."
+    }
+   ]
+  }
+ ]
+}
