@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:03+09:00",
+ "updated": "2026-12-03T08:33+09:00",
  "items": [
   {
    "title": "화장품 수출 AI 플랫폼 가동…22개국 규제·시장정보 한곳에",
@@ -3041,7 +3041,8 @@
    "published": "2026-11-17T17:00+09:00",
    "id": "be99574d34a7",
    "categories": [
-    "industry"
+    "industry",
+    "mask"
    ],
    "first_seen": "2026-12-02T11:33+09:00",
    "keywords": [
@@ -3779,7 +3780,8 @@
    "published": "2026-11-12T17:00+09:00",
    "id": "156a8aa1320f",
    "categories": [
-    "industry"
+    "industry",
+    "mask"
    ],
    "first_seen": "2026-12-03T08:03+09:00",
    "keywords": [

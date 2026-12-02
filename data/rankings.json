@@ -1,6 +1,161 @@
 {
- "updated": "2026-12-03T08:03+09:00",
+ "updated": "2026-12-03T08:33+09:00",
  "sources": [
+  {
+   "name": "화해 랭킹 (전체 카테고리)",
+   "collected": true,
+   "fetched": null,
+   "status": "수집 실패: 순위 항목을 찾지 못함(0건) - 페이지가 자바스크립트로 그려지거나 구조가 달라졌을 수 있음",
+   "items": []
+  },
+  {
+   "name": "Amazon US 베스트셀러 (뷰티)",
+   "collected": true,
+   "fetched": "2026-12-03T08:33+09:00",
+   "status": "",
+   "items": [
+    {
+     "rank": 1,
+     "brand": "",
+     "name": "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care | Dual-Textured Facial",
+     "note": "",
+     "url": "https://www.amazon.com/Medicube-Zero-Pore-Pads-Dual-Textured/dp/B09V7Z4TJG/ref=zg_bs_g_beauty_d_sccl_1/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 2,
+     "brand": "",
+     "name": "eos Shea Better Body Lotion- Vanilla Cashmere, 24-Hour Moisture, 16 fl oz | Natural Shea B",
+     "note": "",
+     "url": "https://www.amazon.com/eos-Cashmere-Moisture-Lightweight-Non-Greasy/dp/B08KT2Z93D/ref=zg_bs_g_beauty_d_sccl_2/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 3,
+     "brand": "",
+     "name": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel H",
+     "note": "",
+     "url": "https://www.amazon.com/Biodance-Bio-Collagen-Tightening-Hydrating-Molecular/dp/B0B2RM68G2/ref=zg_bs_g_beauty_d_sccl_3/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 4,
+     "brand": "",
+     "name": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Fa",
+     "note": "",
+     "url": "https://www.amazon.com/medicube-overnight-elasticity-hydrating-moisturizing/dp/B0DGTMR754/ref=zg_bs_g_beauty_d_sccl_4/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 5,
+     "brand": "",
+     "name": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patch",
+     "note": "",
+     "url": "https://www.amazon.com/BIODANCE-Collagen-Peptide-Patches-Essentials/dp/B0GD6R7CFJ/ref=zg_bs_g_beauty_d_sccl_5/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 6,
+     "brand": "",
+     "name": "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam | Volufiline, NAD",
+     "note": "",
+     "url": "https://www.amazon.com/medicube-Collagen-Volufiline-Under-Eyes-Forehead/dp/B0GHMZXX8Y/ref=zg_bs_g_beauty_d_sccl_6/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 7,
+     "brand": "",
+     "name": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 1.69fl.oz | medicube Col",
+     "note": "",
+     "url": "https://www.amazon.com/medicube-Collagen-Niacinamide-Freeze-Dried-Hydrolyzed/dp/B0DGPSZVW3/ref=zg_bs_g_beauty_d_sccl_7/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 8,
+     "brand": "",
+     "name": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, De",
+     "note": "",
+     "url": "https://www.amazon.com/Maybelline-Volumizing-Buildable-Lengthening-Multiplying/dp/B08H3JPH74/ref=zg_bs_g_beauty_d_sccl_8/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 9,
+     "brand": "",
+     "name": "Illiyoon Ceramide Ato Concentrate Cream | Moisturizer for Dry & Sensitive Skin, 100hr Last",
+     "note": "",
+     "url": "https://www.amazon.com/Pacific-illiyoon-Ceramide-Concentrate-Moisturizer/dp/B077RTL1HJ/ref=zg_bs_g_beauty_d_sccl_9/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 10,
+     "brand": "",
+     "name": "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloi",
+     "note": "",
+     "url": "https://www.amazon.com/Mighty-Patch-Hydrocolloid-Absorbing-count/dp/B074PVTPBW/ref=zg_bs_g_beauty_d_sccl_10/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 11,
+     "brand": "",
+     "name": "Anua Serum Trio | Facial Serum for Blemish-Prone & Oily-Prone Skin, Lightweight & Hydratin",
+     "note": "",
+     "url": "https://www.amazon.com/Blemish-Prone-Oily-Prone-Lightweight-Hydrating-Hyaluronic/dp/B0DG1DQ2S7/ref=zg_bs_g_beauty_d_sccl_11/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 12,
+     "brand": "",
+     "name": "La Roche-Posay Toleriane Double Repair Face Moisturizer | Daily face cream with glycerin, ",
+     "note": "",
+     "url": "https://www.amazon.com/Roche-Posay-Toleriane-Double-Repair-Moisturizer/dp/B01N9SPQHQ/ref=zg_bs_g_beauty_d_sccl_12/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 13,
+     "brand": "",
+     "name": "Anua PDRN Hyaluronic Acid 100 Moisturizing Cream, 2.02 fl oz | Lightweight, Non-Greasy Hyd",
+     "note": "",
+     "url": "https://www.amazon.com/ANUA-Hyaluronic-Moisturizing-Lightweight-Moisturizer/dp/B0DWFLY18Y/ref=zg_bs_g_beauty_d_sccl_13/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 14,
+     "brand": "",
+     "name": "La Roche-Posay Cicaplast Balm B5, Barrier Repair Cream for Dry Skin | Skin healing cream w",
+     "note": "",
+     "url": "https://www.amazon.com/Roche-Posay-Cicaplast-Baume-Multi-Purpose-Butter/dp/B0060OUV5Y/ref=zg_bs_g_beauty_d_sccl_14/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 15,
+     "brand": "",
+     "name": "Neutrogena Makeup Remover Towelettes, Daily Single Face Towelettes, 20 Ct | Makeup Remover",
+     "note": "",
+     "url": "https://www.amazon.com/Neutrogena-Remover-Towelettes-Micellar-Alcohol-Free/dp/B07GKVBQDG/ref=zg_bs_g_beauty_d_sccl_15/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 16,
+     "brand": "",
+     "name": "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette",
+     "note": "",
+     "url": "https://www.amazon.com/Clean-Skin-Club-Disposable-Sensitive/dp/B07PBXXNCY/ref=zg_bs_g_beauty_d_sccl_16/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 17,
+     "brand": "",
+     "name": "medicube Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 Counts) | PDRN Retinol & ",
+     "note": "",
+     "url": "https://www.amazon.com/medicube-Caffeine-Collagen-appearance-Age-Defying/dp/B0G38FGSKL/ref=zg_bs_g_beauty_d_sccl_17/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 18,
+     "brand": "",
+     "name": "medicube Wrapping Mask Collagen - Overnight Peel Off Facial Mask | Elasticity & Hydration ",
+     "note": "",
+     "url": "https://www.amazon.com/Medicube-Collagen-Wrapping-Elasticity-Hydration/dp/B0BRMYHMS5/ref=zg_bs_g_beauty_d_sccl_18/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 19,
+     "brand": "",
+     "name": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelet",
+     "note": "",
+     "url": "https://www.amazon.com/Neutrogena-Plant-Based-Cleansing-Waterproof-Alcohol-Free/dp/B00U2VQZDS/ref=zg_bs_g_beauty_d_sccl_19/131-9212360-3925842?psc=1"
+    },
+    {
+     "rank": 20,
+     "brand": "",
+     "name": "Sol de Janeiro Jet Set | Travel Shower Kit | $40 value | Travel Size Essentials, TSA-Frien",
+     "note": "",
+     "url": "https://www.amazon.com/Sol-Janeiro-Essentials-TSA-Friendly-Toiletry-Set/dp/B0B4HKNDLQ/ref=zg_bs_g_beauty_d_sccl_20/131-9212360-3925842?psc=1"
+    }
+   ]
+  },
   {
    "name": "ODM·제조사 뉴스 언급 순위 (최근 30일 기사 제목 기준)",
    "auto": true,
