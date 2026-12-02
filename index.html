@@ -49,6 +49,11 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 4px;b
 .rk{margin-bottom:16px;overflow:hidden}.rk h3{margin:0;padding:12px 16px;font-size:14px;background:var(--accent-soft)}
 .rk td{padding:8px 16px}
 </style>
+<style>
+.rep h2{margin:0 0 4px;font-size:20px}.rep .lead{color:#c2410c;font-weight:600;margin:0 0 12px}.rep h3{margin:18px 0 6px;font-size:15px}
+.rep table{width:100%;border-collapse:collapse;font-size:13px}.rep th,.rep td{border-bottom:1px solid #e7e2da;padding:6px 8px;text-align:left;vertical-align:top}.rep th{background:#f5f3ef;font-weight:600}
+.rep ul{margin:4px 0;padding-left:18px}.rep li{margin:3px 0}.rep a{color:inherit}.rep .ai{font-size:12px;color:#7a746b}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -59,6 +64,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 4px;b
 <div class="mainTabs">
   <button class="mt on" data-p="news">뉴스</button>
   <button class="mt" data-p="rank">랭킹</button>
+  <button class="mt" data-p="trend">트렌드 분석</button>
 </div>
 <div class="layout">
 <main>
@@ -72,6 +78,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 4px;b
   <div class="card" id="list"></div>
 </section>
 <section class="page" id="p-rank"><div id="rankBox"></div></section>
+<section class="page" id="p-trend"><div class="tools"><select id="wk"></select></div><div id="trendBox"></div></section>
 </main>
 <aside>
   <div id="media"></div>
@@ -108,10 +115,24 @@ $('#q').oninput=render;$('#period').onchange=render;
  $('#updated').textContent=NEWS.updated?'마지막 갱신 '+new Date(NEWS.updated).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'첫 자동 갱신 전 (예시 기사 표시 중)';
  if(d&&d.points&&d.points.length){$('#digest').hidden=false;$('#digestList').innerHTML=d.points.map(p=>`<li>${esc(p)}</li>`).join('');$('#digestNote').textContent='AI가 최근 기사 제목을 바탕으로 요약했습니다.'}
  else{const top=NEWS.items.filter(i=>!i.sample).slice(0,3);if(top.length){$('#digest').hidden=false;$('#digestList').innerHTML=top.map(i=>`<li>${esc(i.title)}</li>`).join('');$('#digestNote').textContent='가장 최근 기사 3건입니다.'}}
- $('#rankBox').innerHTML=(r&&r.sources&&r.sources.length)?r.sources.map(s=>`<div class="card rk"><h3>${esc(s.name)}</h3><table>${s.items.map(i=>`<tr><td width="40"><b>${i.rank}</b></td><td>${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.name)}</a>`:esc(i.name)}<div class="note">${esc(i.brand)} ${esc(i.note)}</div></td></tr>`).join('')}</table></div>`).join('')+`<p class="note">랭킹 기준일: ${r.updated?new Date(r.updated).toLocaleDateString('ko-KR'):'-'}</p>`
-  :'<div class="card empty">아직 입력된 랭킹이 없습니다.<br>data/rankings.csv 에 주간 랭킹을 입력해 올리면 이 탭에 표시됩니다. (README 참고)</div>';
+ $('#rankBox').innerHTML=(r&&r.sources&&r.sources.length)?r.sources.map(s=>`<div class="card rk"><h3>${esc(s.name)}</h3>${s.status?`<p class="note" style="color:#b45309">${esc(s.status)}</p>`:''}${s.fetched?`<p class="note">수집 ${new Date(s.fetched).toLocaleDateString('ko-KR')}</p>`:''}${s.items.length?'':'<p class="note">표시할 순위가 없습니다.</p>'}<table>${s.items.map(i=>`<tr><td width="40"><b>${i.rank}</b></td><td>${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.name)}</a>`:esc(i.name)}<div class="note">${esc(i.brand)} ${esc(i.note)}</div></td></tr>`).join('')}</table></div>`).join('')+`<p class="note">랭킹 기준일: ${r.updated?new Date(r.updated).toLocaleDateString('ko-KR'):'-'}</p>`
+  :'<div class="card empty">아직 집계된 랭킹이 없습니다.<br>뉴스가 수집되면 브랜드·업체별 언급 순위가 자동으로 표시됩니다. (올리브영 등 직접 입력 랭킹은 data/rankings.csv)</div>';
  render();
 })();
+function renderReport(r){
+ const b=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+ const sec=x=>{let h=`<h3>${esc(x.h)}</h3>`;
+  if(x.type==='table')h+=`<div style="overflow-x:auto"><table><tr>${x.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr>${x.rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table></div>`;
+  else if(x.type==='bullets')h+=`<ul>${x.items.map(i=>`<li>${b(i)}</li>`).join('')}</ul>`;
+  else if(x.type==='links')h+=`<ul>${x.items.map(i=>`<li><a target="_blank" rel="noopener" href="${esc(i.url)}">${esc(i.title)}</a> <span class="note">${esc(i.meta)}</span></li>`).join('')}</ul>`;
+  else h+=`<p>${b(x.text)}</p>`;return h};
+ return `<div class="card rep"><h2>${esc(r.title)}</h2><p class="lead">${esc(r.lead)}</p>${r.sections.map(sec).join('')}<p class="ai">${r.ai?'AI가 기사 제목을 바탕으로 요약했습니다. ':''}작성 ${new Date(r.generated).toLocaleDateString('ko-KR')} · 기사 제목·링크 기반 자동 분석입니다.</p></div>`}
+async function initTrend(){
+ const d=await get('data/reports.json'),R=(d&&d.reports)||[];
+ if(!R.length){$('#wk').hidden=true;$('#trendBox').innerHTML='<div class="card empty">아직 생성된 주간 분석이 없습니다.<br>매주 월요일 오전에 자동으로 작성됩니다. (Actions → 주간 트렌드 분석 → Run workflow 로 바로 만들 수도 있습니다)</div>';return}
+ $('#wk').innerHTML=R.map((r,i)=>`<option value="${i}">${esc(r.period)} (${esc(r.id)})</option>`).join('');
+ const show=()=>{$('#trendBox').innerHTML=renderReport(R[+$('#wk').value])};$('#wk').onchange=show;show()}
+initTrend();
 </script>
 </body>
 </html>
