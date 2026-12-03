@@ -77,8 +77,14 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 4px;b
   </div>
   <div class="card" id="list"></div>
 </section>
-<section class="page" id="p-rank"><div id="rankBox"></div></section>
-<section class="page" id="p-trend"><div class="tools"><select id="wk"></select></div><div id="trendBox"></div></section>
+<section class="page" id="p-rank">
+  <div class="card digest"><h2>랭킹 수집 기준</h2><small>자동 수집과 기준 카테고리가 확인된 쇼핑몰 판매 랭킹만 표시합니다. 뉴스 기사 언급량 순위는 판매 랭킹과 구분해 트렌드 분석에서 참고합니다.</small></div>
+  <div id="rankBox"></div>
+</section>
+<section class="page" id="p-trend">
+  <div class="card digest"><h2>시장 트렌드 · 제닉 영업 인사이트</h2><small>뉴스 제목의 키워드 흐름과 자동 수집된 마스크팩 상품 순위를 구분해 분석합니다. 기사 언급 건수는 실제 판매량을 의미하지 않습니다.</small></div>
+  <div class="tools"><select id="wk"></select></div><div id="trendBox"></div>
+</section>
 </main>
 <aside>
   <div id="media"></div>
@@ -115,8 +121,9 @@ $('#q').oninput=render;$('#period').onchange=render;
  $('#updated').textContent=NEWS.updated?'마지막 갱신 '+new Date(NEWS.updated).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'첫 자동 갱신 전 (예시 기사 표시 중)';
  if(d&&d.points&&d.points.length){$('#digest').hidden=false;$('#digestList').innerHTML=d.points.map(p=>`<li>${esc(p)}</li>`).join('');$('#digestNote').textContent='AI가 최근 기사 제목을 바탕으로 요약했습니다.'}
  else{const top=NEWS.items.filter(i=>!i.sample).slice(0,3);if(top.length){$('#digest').hidden=false;$('#digestList').innerHTML=top.map(i=>`<li>${esc(i.title)}</li>`).join('');$('#digestNote').textContent='가장 최근 기사 3건입니다.'}}
- $('#rankBox').innerHTML=(r&&r.sources&&r.sources.length)?r.sources.map(s=>`<div class="card rk"><h3>${esc(s.name)}</h3>${s.status?`<p class="note" style="color:#b45309">${esc(s.status)}</p>`:''}${s.fetched?`<p class="note">수집 ${new Date(s.fetched).toLocaleDateString('ko-KR')}</p>`:''}${s.items.length?'':'<p class="note">표시할 순위가 없습니다.</p>'}<table>${s.items.map(i=>`<tr><td width="40"><b>${i.rank}</b></td><td>${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.name)}</a>`:esc(i.name)}<div class="note">${esc(i.brand)} ${esc(i.note)}</div></td></tr>`).join('')}</table></div>`).join('')+`<p class="note">랭킹 기준일: ${r.updated?new Date(r.updated).toLocaleDateString('ko-KR'):'-'}</p>`
-  :'<div class="card empty">아직 집계된 랭킹이 없습니다.<br>뉴스가 수집되면 브랜드·업체별 언급 순위가 자동으로 표시됩니다. (올리브영 등 직접 입력 랭킹은 data/rankings.csv)</div>';
+ const platformSources=(r&&r.sources?r.sources:[]).filter(s=>s.platform===true);
+ $('#rankBox').innerHTML=platformSources.length?platformSources.map(s=>`<div class="card rk"><h3>${esc(s.name)}</h3><p class="note">${esc(s.scope||'공개 베스트셀러 카테고리')}</p>${s.status?`<p class="note" style="color:#b45309">${esc(s.status)}</p>`:''}${s.fetched?`<p class="note">마지막 성공 수집 ${new Date(s.fetched).toLocaleString('ko-KR')}</p>`:''}${s.items&&s.items.length?'':'<p class="note">현재 표시할 검증된 순위가 없습니다. 다음 자동 수집 결과를 기다려 주세요.</p>'}<table>${(s.items||[]).map(i=>`<tr><td width="40"><b>${i.rank}</b></td><td>${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.name)}</a>`:esc(i.name)}<div class="note">${esc(i.brand)} ${esc(i.note)}</div></td></tr>`).join('')}</table></div>`).join(''):`<div class="card empty">현재 자동 수집이 확인된 쇼핑몰 랭킹이 없습니다.</div>`;
+
  render();
 })();
 function renderReport(r){
