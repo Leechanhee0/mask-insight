@@ -55,9 +55,9 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 4px;b
 @media(max-width:640px){#rankBox{grid-template-columns:1fr}.rk summary{min-height:58px}}
 </style>
 <style>
-.rep h2{margin:0 0 4px;font-size:20px}.rep .lead{color:#c2410c;font-weight:600;margin:0 0 12px}.rep h3{margin:18px 0 6px;font-size:15px}
-.rep table{width:100%;border-collapse:collapse;font-size:13px}.rep th,.rep td{border-bottom:1px solid #e7e2da;padding:6px 8px;text-align:left;vertical-align:top}.rep th{background:#f5f3ef;font-weight:600}
-.rep ul{margin:4px 0;padding-left:18px}.rep li{margin:3px 0}.rep a{color:inherit}.rep .ai{font-size:12px;color:#7a746b}
+.rep{padding:20px 22px;line-height:1.65}.rep h2{margin:0 0 8px;font-size:21px;letter-spacing:-.03em}.rep .lead{color:#9a4828;font-weight:700;font-size:14px;line-height:1.55;margin:0 0 18px;padding:12px 14px;background:#fbf2ed;border-radius:9px}.rep h3{margin:24px 0 10px;padding-bottom:7px;border-bottom:1px solid #e7e2da;font-size:16px;letter-spacing:-.02em}
+.rep table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.5}.rep th,.rep td{border-bottom:1px solid #e7e2da;padding:9px 10px;text-align:left;vertical-align:top}.rep th{background:#f5f3ef;font-weight:700;white-space:nowrap}.rep tr:nth-child(even) td{background:#fcfbf9}.rep ul{margin:7px 0;padding-left:20px}.rep li{margin:7px 0;padding-left:2px}.rep p{margin:8px 0}.rep a{color:inherit;text-decoration:underline;text-decoration-color:#c9b6a9;text-underline-offset:3px}.rep .ai{font-size:11px;color:#8a8179;margin-top:22px;padding-top:10px;border-top:1px solid #eee8e2}
+@media(max-width:640px){.rep{padding:16px 13px}.rep h2{font-size:18px}.rep th,.rep td{padding:7px 6px;font-size:12px}}
 </style>
 </head>
 <body>
@@ -83,11 +83,9 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 4px;b
   <div class="card" id="list"></div>
 </section>
 <section class="page" id="p-rank">
-  <div class="card digest rankIntro"><h2>쇼핑몰 판매 랭킹</h2><small>채널을 선택하면 상품 순위와 수집 상태를 확인할 수 있습니다. 뉴스 언급량은 판매 랭킹과 별도로 분석합니다.</small></div>
   <div id="rankBox"></div>
 </section>
 <section class="page" id="p-trend">
-  <div class="card digest"><h2>시장 트렌드 · 제닉 영업 인사이트</h2><small>뉴스 제목의 키워드 흐름과 자동 수집된 마스크팩 상품 순위를 구분해 분석합니다. 기사 언급 건수는 실제 판매량을 의미하지 않습니다.</small></div>
   <div class="tools"><select id="wk"></select></div><div id="trendBox"></div>
 </section>
 </main>
@@ -122,7 +120,7 @@ $('#q').oninput=render;$('#period').onchange=render;
 (async()=>{
  const [c,n,d,r]=await Promise.all([get('config.json'),get('data/news.json'),get('data/digest.json'),get('data/rankings.json')]);
  CFG=c||CFG;NEWS=n||NEWS;
- $('#media').innerHTML=(CFG.media||[]).map(g=>`<div class="card"><h3>${esc(g.group)}</h3><ul>${g.links.map(l=>`<li><a target="_blank" rel="noopener" href="${esc(l.url)}">${esc(l.name)}</a></li>`).join('')}</ul></div>`).join('');
+ $('#media').innerHTML=(CFG.media||[]).filter(g=>g.group!=='경쟁사 공식 사이트').map(g=>`<div class="card"><h3>${esc(g.group)}</h3><ul>${g.links.map(l=>`<li><a target="_blank" rel="noopener" href="${esc(l.url)}">${esc(l.name)}</a></li>`).join('')}</ul></div>`).join('');
  $('#updated').textContent=NEWS.updated?'마지막 갱신 '+new Date(NEWS.updated).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'첫 자동 갱신 전 (예시 기사 표시 중)';
  if(d&&d.points&&d.points.length){$('#digest').hidden=false;$('#digestList').innerHTML=d.points.map(p=>`<li>${esc(p)}</li>`).join('');$('#digestNote').textContent='AI가 최근 기사 제목을 바탕으로 요약했습니다.'}
  else{const top=NEWS.items.filter(i=>!i.sample).slice(0,3);if(top.length){$('#digest').hidden=false;$('#digestList').innerHTML=top.map(i=>`<li>${esc(i.title)}</li>`).join('');$('#digestNote').textContent='가장 최근 기사 3건입니다.'}}
