@@ -1,5 +1,11 @@
 name: 뉴스 자동 갱신
 on:
+  push:
+    paths:
+      - "config.json"
+      - "scripts/rankings_collect.py"
+      - "scripts/rankings_from_csv.py"
+      - ".github/workflows/update.yml"
   schedule:
     - cron: "30 22 * * *"   # 매일 07:30 (한국시간)
     - cron: "30 8 * * *"    # 매일 17:30 (한국시간)
