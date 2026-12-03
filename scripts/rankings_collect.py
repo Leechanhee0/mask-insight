@@ -68,6 +68,74 @@ def absolute_url(href, base):
         return href
     return base.rstrip("/") + "/" + href.lstrip("/")
 
+def jsonld_products(page, base, source):
+    scripts = re.findall(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', page, re.I | re.S)
+    found = []
+    def walk(value):
+        if isinstance(value, dict):
+            typ = value.get("@type", [])
+            if isinstance(typ, str): typ = [typ]
+            if "ItemList" in typ or value.get("itemListElement"):
+                rows = value.get("itemListElement", [])
+                for index, row in enumerate(rows, 1):
+                    if not isinstance(row, dict): continue
+                    item = row.get("item", row)
+                    if not isinstance(item, dict): continue
+                    name = clean(str(item.get("name") or item.get("headline") or ""))
+                    url = item.get("url") or item.get("@id") or row.get("url") or ""
+                    if name and url:
+                        position = row.get("position", index)
+                        found.append((int(position), name, absolute_url(str(url), base)))
+            for child in value.values(): walk(child)
+        elif isinstance(value, list):
+            for child in value: walk(child)
+    for raw in scripts:
+        try: walk(json.loads(html.unescape(raw)))
+        except Exception: continue
+    keywords = [str(x).lower() for x in source.get("include_keywords", [])]
+    out = []
+    for position, name, url in sorted(found, key=lambda x: x[0]):
+        if keywords and not any(word in name.lower() for word in keywords): continue
+        out.append({"rank": position, "brand": "", "name": name, "note": source.get("basis", ""), "url": url})
+        if len(out) >= int(source.get("limit", 30)): break
+    return out
+
+def hwahae_products(page, base, source):
+    # 화해 공개 랭킹 페이지의 Next.js 초기 데이터에 포함된 상품 레코드를 우선 사용합니다.
+    scripts = re.findall(r'<script[^>]*id=["\']__NEXT_DATA__["\'][^>]*>(.*?)</script>', page, re.I | re.S)
+    candidates = []
+    def walk(value):
+        if isinstance(value, dict):
+            name = value.get("productName") or value.get("product_name") or value.get("goodsName") or value.get("name")
+            product_id = value.get("productId") or value.get("product_id") or value.get("goodsId") or value.get("id")
+            if name and product_id:
+                title = clean(str(name))
+                url = value.get("productUrl") or value.get("product_url") or value.get("url")
+                if not url:
+                    url = f"https://www.hwahae.co.kr/products/{product_id}"
+                rank = value.get("rank") or value.get("position") or (len(candidates) + 1)
+                candidates.append((int(rank), title, absolute_url(str(url), base)))
+            for child in value.values(): walk(child)
+        elif isinstance(value, list):
+            for child in value: walk(child)
+    for raw in scripts:
+        try: walk(json.loads(html.unescape(raw)))
+        except Exception: continue
+    # Some page revisions expose only product IDs in the server-rendered theme data.
+    if not candidates:
+        ids = []
+        for raw in re.findall(r'"item"\s*:\s*\[([0-9,\s]+)\]', page):
+            ids.extend(re.findall(r'\d+', raw))
+        for product_id in dict.fromkeys(ids):
+            candidates.append((len(candidates) + 1, f"화해 상품 {product_id}", f"https://www.hwahae.co.kr/products/{product_id}"))
+    keywords = [str(x).lower() for x in source.get("include_keywords", [])]
+    out = []
+    for position, name, url in sorted(candidates, key=lambda x: x[0]):
+        if keywords and not any(word in name.lower() for word in keywords): continue
+        out.append({"rank": position, "brand": "", "name": name, "note": source.get("basis", ""), "url": url})
+        if len(out) >= int(source.get("limit", 20)): break
+    return out
+
 def parse_products(page, base, source):
     parser = AnchorParser()
     parser.feed(page)
@@ -121,7 +189,12 @@ for source in cfg.get("ranking_sources", []):
         lower = page.lower()
         if any(flag in lower for flag in ("captcha", "robot check", "automated access denied", "access denied")):
             raise RuntimeError("사이트에서 자동 접근을 차단했습니다.")
-        items = parse_products(page, final_url, source)
+        if source.get("parser") == "jsonld":
+            items = jsonld_products(page, final_url, source)
+        elif source.get("parser") == "hwahae":
+            items = hwahae_products(page, final_url, source)
+        else:
+            items = parse_products(page, final_url, source)
         if len(items) < 3:
             debug_parser = AnchorParser()
             debug_parser.feed(page)
