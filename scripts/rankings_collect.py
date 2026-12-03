@@ -168,13 +168,19 @@ def parse_products(page, base, source):
         seen.add(product_key)
         source_position += 1
         title = clean(" ".join(anchor["text"] + anchor["alts"]))
+        brand = ""
+        if source.get("id") == "yesstyle":
+            title = re.sub(r"\\s+US\\$.*$", "", title).strip()
+            title = re.sub(r"\\s+#\\s*\\d+\\s+.*$", "", title).strip()
+            if " - " in title:
+                brand, title = title.split(" - ", 1)
         if len(title) < 4:
             continue
         if keywords and not any(word in title.lower() for word in keywords):
             continue
         out.append({
             "rank": source_position,
-            "brand": "",
+            "brand": brand,
             "name": title,
             "note": source.get("basis", ""),
             "url": absolute_url(href, base)
