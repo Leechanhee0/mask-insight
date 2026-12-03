@@ -226,31 +226,16 @@
   "_제외설명": "exclude_words: 제목에 이 단어가 있으면 기사를 제외합니다. 필요한 단어를 추가하세요.",
   "ranking_sources": [
     {
-      "id": "hwahae",
-      "name": "화해 랭킹 (전체 카테고리)",
-      "enabled": true,
-      "url": "https://www.hwahae.co.kr/rankings?theme=category",
-      "link_pattern": "/products/(\\d+)",
-      "limit": 20,
-      "_안내": "마스크팩 랭킹을 보려면 브라우저에서 화해 > 랭킹 > 마스크팩 카테고리를 열고 주소창 URL을 여기에 붙여넣으세요."
-    },
-    {
       "id": "amazon",
-      "name": "Amazon US 베스트셀러 (뷰티)",
+      "name": "Amazon US 마스크팩 베스트셀러",
       "enabled": true,
-      "url": "https://www.amazon.com/Best-Sellers-Beauty-Personal-Care/zgbs/beauty",
+      "platform": true,
+      "scope": "Amazon US · Beauty & Personal Care > Skin Care > Face > Masks",
+      "url": "https://www.amazon.com/Best-Sellers-Beauty-Personal-Care-Face-Masks/zgbs/beauty/11060451",
       "link_pattern": "/dp/([A-Z0-9]{10})",
-      "limit": 20,
-      "_안내": "마스크 카테고리 URL(Best Sellers > Beauty > Skin Care > Face > Masks)을 브라우저에서 열어 붙여넣으면 마스크팩만 나옵니다. 아마존은 봇 차단이 잦아 실패할 수 있습니다."
-    },
-    {
-      "id": "daiso",
-      "name": "다이소몰 랭킹",
-      "enabled": false,
-      "url": "https://www.daisomall.co.kr/ds/rank/rankMain",
-      "link_pattern": "pdNo=(\\d+)",
-      "limit": 20,
-      "_안내": "다이소몰은 화면이 자바스크립트로 그려져 단순 수집이 어려울 수 있습니다. 실행해 보고 실패하면 꺼 두세요."
+      "include_keywords": ["mask", "patch", "hydrogel", "sheet"],
+      "limit": 30,
+      "_안내": "미국 아마존의 얼굴 마스크 카테고리 베스트셀러를 자동 수집합니다. 상품 상세 페이지가 아닌 카테고리 순위 기준입니다."
     }
   ]
 }
