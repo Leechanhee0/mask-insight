@@ -290,7 +290,7 @@
       "parser": "generic",
       "scope": "국내 · 화해 > 마스크/팩 > 급상승 랭킹",
       "url": "https://www.hwahae.co.kr/rankings?english_name=trending&theme_id=5223",
-      "product_link_pattern": "/goods/([0-9]+)",
+      "product_link_pattern": "/goods/(?:[^/?#]+/)?([0-9]+)",
       "include_keywords": [
         "마스크",
         "팩",
@@ -309,7 +309,7 @@
       "parser": "generic",
       "scope": "국내 · 글로우픽 > 페이스마스크 > 트렌드 랭킹",
       "url": "https://www.glowpick.com/categories/38",
-      "product_link_pattern": "/(?:products|product)/([0-9]+)",
+      "product_link_pattern": "/products/([0-9]+)/details",
       "include_keywords": [
         "마스크",
         "팩",
