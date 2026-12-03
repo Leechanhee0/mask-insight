@@ -277,6 +277,23 @@
       ],
       "limit": 20,
       "basis": "화해 마스크/팩 카테고리 순위"
+    },
+    {
+      "id": "stylekorean",
+      "name": "StyleKorean MASK 베스트셀러",
+      "enabled": true,
+      "platform": true,
+      "parser": "generic",
+      "scope": "글로벌 · StyleKorean > MASK > BESTSELLERS MD's PICK",
+      "url": "https://www.stylekorean.com/promotion/4700",
+      "product_link_pattern": "/product/[^/]+/([0-9]+)",
+      "include_keywords": [
+        "mask",
+        "patch",
+        "sheet"
+      ],
+      "limit": 6,
+      "basis": "StyleKorean MASK 베스트셀러 MD's Pick 상위 상품"
     }
   ]
 }
