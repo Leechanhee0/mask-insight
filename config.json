@@ -283,21 +283,41 @@
       "basis": "시트마스크 카테고리 베스트셀러 정렬 순서"
     },
     {
-      "id": "stylevana",
-      "name": "Stylevana Sheet Masks 인기 상품",
+      "id": "hwahae",
+      "name": "화해 마스크/팩 급상승 랭킹",
       "enabled": true,
       "platform": true,
       "parser": "generic",
-      "scope": "글로벌 · Stylevana > Skincare > Masks > Sheet Masks",
-      "url": "https://www.stylevana.com/en_US/skincare/masks/sheet-masks.html",
-      "product_link_pattern": "/([^/?#]+\\.html)(?:[?#]|$)",
+      "scope": "국내 · 화해 > 마스크/팩 > 급상승 랭킹",
+      "url": "https://www.hwahae.co.kr/rankings?english_name=trending&theme_id=5223",
+      "product_link_pattern": "/goods/([0-9]+)",
       "include_keywords": [
-        "mask",
-        "patch",
-        "sheet"
+        "마스크",
+        "팩",
+        "패치",
+        "패드",
+        "모델링"
       ],
-      "limit": 30,
-      "basis": "시트마스크 카테고리 상품 노출 순서 (Best Sellers 표시 여부 병기)"
+      "limit": 20,
+      "basis": "화해 마스크/팩 급상승 순위"
+    },
+    {
+      "id": "glowpick",
+      "name": "글로우픽 페이스마스크 랭킹",
+      "enabled": true,
+      "platform": true,
+      "parser": "generic",
+      "scope": "국내 · 글로우픽 > 페이스마스크 > 트렌드 랭킹",
+      "url": "https://www.glowpick.com/categories/38",
+      "product_link_pattern": "/(?:products|product)/([0-9]+)",
+      "include_keywords": [
+        "마스크",
+        "팩",
+        "패치",
+        "패드"
+      ],
+      "limit": 20,
+      "basis": "글로우픽 페이스마스크 트렌드 랭킹"
     }
   ]
 }
