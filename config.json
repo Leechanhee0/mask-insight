@@ -262,12 +262,12 @@
     },
     {
       "id": "hwahae",
-      "name": "화해 마스크/팩 급상승 랭킹",
+      "name": "화해 마스크/팩 카테고리 랭킹",
       "enabled": true,
       "platform": true,
       "parser": "hwahae",
-      "scope": "국내 · 화해 > 마스크/팩 > 급상승 랭킹",
-      "url": "https://www.hwahae.co.kr/rankings?english_name=trending&theme_id=5223",
+      "scope": "국내 · 화해 > 마스크/팩 > 전체 카테고리",
+      "url": "https://www.hwahae.co.kr/rankings?english_name=category&theme_id=25",
       "include_keywords": [
         "마스크",
         "팩",
@@ -276,24 +276,7 @@
         "모델링"
       ],
       "limit": 20,
-      "basis": "화해 마스크/팩 급상승 순위"
-    },
-    {
-      "id": "glowpick",
-      "name": "글로우픽 페이스마스크 랭킹",
-      "enabled": true,
-      "platform": true,
-      "parser": "jsonld",
-      "scope": "국내 · 글로우픽 > 페이스마스크 > 트렌드 랭킹",
-      "url": "https://www.glowpick.com/categories/38",
-      "include_keywords": [
-        "마스크",
-        "팩",
-        "패치",
-        "패드"
-      ],
-      "limit": 20,
-      "basis": "글로우픽 페이스마스크 트렌드 랭킹"
+      "basis": "화해 마스크/팩 카테고리 순위"
     }
   ]
 }
