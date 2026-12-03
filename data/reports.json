@@ -2,72 +2,152 @@
  "reports": [
   {
    "id": "2026-W48",
-   "title": "화장품 ODM · 마스크팩 시장 인사이트 · 제닉 영업 관점",
-   "period": "11/23 ~ 11/29 · 12/03 시장자료 반영",
-   "lead": "K-뷰티 수출 확대 속 ODM 경쟁은 생산 안정성·제형 차별화·글로벌 대응 역량으로 이동",
+   "title": "화장품 ODM · 마스크팩 시장 인사이트 · 제닉 영업 관점 (11/23 ~ 11/29)",
+   "period": "11/23 ~ 11/29",
+   "lead": "K-뷰티 ODM 경쟁은 생산 안정성·제형 차별화·글로벌 규제 대응을 함께 요구하는 단계로 이동",
    "ai": false,
-   "generated": "2026-12-03T10:40+09:00",
+   "generated": "2026-12-03T11:07+09:00",
    "sections": [
     {
      "h": "1) ODM 산업: 수주 경쟁에서 생산 운영 경쟁으로",
      "type": "text",
-     "text": "K-뷰티의 해외 주문 확대는 ODM에 성장 기회를 주는 동시에 생산능력·수율·납기·품질 일관성이라는 제조업 기본기를 경쟁력의 중심으로 끌어올리고 있습니다. 2026년 12월 초 업계 보도에서도 주문 증가에 대응하기 위한 국내외 생산라인 증설 경쟁이 다뤄졌습니다. 앞으로는 공장 규모보다 다품종·단납기 주문을 얼마나 안정적으로 양산으로 전환하는지, 증설한 설비를 얼마나 빠르게 정상 수율로 끌어올리는지가 중요합니다."
+     "text": "K-뷰티의 해외 주문 확대는 ODM에 성장 기회를 주는 동시에 생산능력·수율·납기·품질 일관성이라는 제조업 기본기를 경쟁력의 중심으로 끌어올리고 있습니다. 수주가 늘어도 생산라인이 부족하거나 초기 수율이 낮으면 납기 지연과 원가 상승으로 이어집니다. 앞으로는 다품종·단납기 주문을 안정적으로 소화하는 공정 표준화, 자동화, 수율 관리, 원료 조달 및 품질 일관성이 경쟁력을 가를 가능성이 큽니다."
     },
     {
-     "h": "2) 마스크팩 시장: 하이드로겔의 프리미엄화",
-     "type": "text",
-     "text": "마스크팩은 기본 시트에 에센스를 담는 제품에서 밀착감·쿨링감·장시간 부착·사용 후 피부 표현까지 설계하는 제품으로 진화하고 있습니다. 2026년 1~7월 국내 마스크팩 수출은 전년 동기 대비 25.8% 증가했고, 하이드로겔 제품은 프리미엄 가격대와 높은 제조 난도가 함께 부각됐습니다. 수요 확대의 수혜는 단순히 하이드로겔을 만들 수 있는 업체가 아니라 겔 조성·두께·수분 유지·박리성·양산 수율을 안정적으로 관리할 수 있는 제조사에 집중될 가능성이 큽니다."
+     "h": "제조업 관점에서 달라지는 경쟁력",
+     "type": "bullets",
+     "items": [
+      "브랜드는 제품 아이디어뿐 아니라 출시 일정과 안정적인 공급을 함께 요구합니다. 제조사는 개발 리드타임, 양산 전환 속도, 수율, 품질 클레임 대응까지 제안해야 합니다.",
+      "생산능력 증설 자체가 차별화가 되기는 어렵습니다. 설비 투자 이후 실제 가동률과 수율을 빠르게 안정화하는 역량이 수익성을 좌우합니다.",
+      "고객사 제안 시 단가뿐 아니라 예상 생산 리드타임, 최소 발주 수량, 품질 관리 포인트, 원료·부자재 수급 안정성을 함께 설명해야 합니다."
+     ]
     },
     {
-     "h": "3) 성분 트렌드: 유행 성분에서 제형·근거 결합으로",
+     "h": "2) 마스크팩 시장: 제형이 곧 제품 경쟁력이 되는 흐름",
      "type": "text",
-     "text": "콜라겐·PDRN·펩타이드 등 기능성 이미지를 전달하기 쉬운 성분이 상품 콘셉트에 반복적으로 등장합니다. 그러나 성분명만으로는 제품 간 차별화가 오래가기 어렵습니다. 브랜드가 원하는 것은 성분 자체보다 그 성분을 어떤 제형에 담고, 어떤 사용감과 피부 표현을 제공하며, 어떤 안정성·효능 자료로 설명할 수 있는가입니다. ODM의 개발 가치는 원료 조합을 넘어 처방 안정성, 제형 궁합, 사용성 검증까지 연결하는 데 있습니다."
+     "text": "마스크팩은 기본 시트에 에센스를 함침하는 제품에서 밀착감·쿨링감·장시간 부착·사용 후 피부 표현까지 설계하는 제품으로 진화하고 있습니다. 하이드로겔은 제형 자체가 차별화 요소가 될 수 있지만 겔 조성·두께·수분 유지·피부 밀착·박리성·양산 수율을 함께 맞춰야 하는 제조 난도가 높은 영역입니다. 현재 상위 상품명에서도 시트마스크 표현 13개, 하이드로겔·젤 표현 3개가 확인되어 전통 시트와 젤·겔 제형이 함께 시장을 구성하는 모습입니다."
+    },
+    {
+     "h": "마스크팩 제품 기획에서 볼 포인트",
+     "type": "bullets",
+     "items": [
+      "하이드로겔은 ‘고급 시트’라는 표현을 넘어 밀착력, 에센스 전달감, 쿨링감, 부착 시간, 사용 후 잔여감 등 소비자 체감 요소로 콘셉트를 구체화해야 합니다.",
+      "시트마스크는 대중적인 반복 구매·멀티팩 전략에 적합하고, 하이드로겔·아이패치·부분 패치류는 집중 케어와 프리미엄 라인으로 포지셔닝할 여지가 있습니다.",
+      "에센스 점도, 함침량, 시트 커팅, 밀착성, 포장 안정성, 보존 안정성까지 하나의 제품 경험으로 설계해야 합니다."
+     ]
+    },
+    {
+     "h": "3) 성분 트렌드: 유행 성분보다 설계 완성도가 중요",
+     "type": "text",
+     "text": "콜라겐·PDRN·펩타이드처럼 기능성 이미지를 전달하기 쉬운 성분이 상품 콘셉트에 반복적으로 활용되고 있습니다. 다만 성분명만으로 차별화가 오래가기는 어렵습니다. 실제 경쟁력은 배합 목적, 제형과의 궁합, 사용 직후 체감, 안정성 데이터, 표현 가능한 효능 근거를 얼마나 설득력 있게 연결하느냐로 이동합니다. 현재 상위 상품명·설명에서는 콜라겐 8개, PDRN 5개가 확인되며, 이는 시장 커뮤니케이션 신호이지 실제 판매 원인이나 효능의 우열을 입증하는 수치는 아닙니다."
+    },
+    {
+     "h": "ODM 개발 관점의 시사점",
+     "type": "bullets",
+     "items": [
+      "성분을 단독으로 제안하기보다 ‘성분 + 제형 + 사용 순간 + 기대 피부 표현’을 한 세트로 설계해야 합니다.",
+      "원료 함량, 원료사 자료, 완제품 안정성, 인체적용시험 또는 사용성 평가 가능 여부를 초기 개발 단계에서 확인해야 과장 광고와 처방 변경 리스크를 줄일 수 있습니다.",
+      "유행 성분은 빠르게 모방될 수 있으므로 차별화 포인트를 원료명에만 두지 말고 제형 구현력과 사용감, 패키지·사용 편의성으로 확장해야 합니다."
+     ]
     },
     {
      "h": "4) K-뷰티 성장 구조: 인디브랜드와 해외 채널이 ODM 수요를 넓힌다",
      "type": "text",
-     "text": "인디브랜드가 온라인과 해외 리테일을 통해 성장하고 ODM이 개발·생산을 맡는 분업 구조가 확대되고 있습니다. 브랜드는 자체 공장 투자 없이 빠르게 신제품을 출시하고 시장 반응에 따라 SKU를 키울 수 있습니다. ODM에는 초기 소량 테스트, 빠른 샘플 대응, 다품종 생산, 성장 이후 증산까지 이어지는 고객사 성장 단계별 대응력이 요구됩니다. 북미뿐 아니라 유럽 등으로 판매 지역이 넓어질수록 국가별 규제·라벨·품질 문서 대응도 제품 개발의 일부가 됩니다."
+     "text": "인디브랜드가 온라인 플랫폼과 해외 리테일 채널을 통해 성장하고 ODM이 개발·생산을 맡는 분업 구조가 확대되고 있습니다. 브랜드는 자체 공장 투자 없이 빠르게 신제품을 출시하고 시장 반응에 따라 SKU를 키울 수 있습니다. ODM에는 초기 소량 테스트, 빠른 샘플 대응, 다품종 생산, 성장 이후 증산까지 이어지는 고객사 성장 단계별 대응력이 요구됩니다. 판매 지역이 북미에서 유럽·일본 등으로 넓어질수록 국가별 규제·라벨·품질 문서 대응도 제품 개발의 일부가 됩니다."
     },
     {
-     "h": "5) 제닉 영업에서 바로 활용할 제안 방향",
+     "h": "영업에서 읽어야 할 변화",
      "type": "bullets",
      "items": [
-      "하이드로겔은 밀착감·쿨링감·부착 시간·박리성·수율 등 소비자가 체감하는 특성과 양산 안정성을 함께 제시",
-      "콜라겐·PDRN·펩타이드 콘셉트는 성분명 나열을 피하고 제형·사용감·안정성·효능 근거를 결합한 샘플 기획으로 차별화",
-      "초기 인디브랜드에는 소량 테스트와 빠른 샘플 대응, 성장 브랜드에는 증산 계획·품질 일관성·해외 규제 대응을 중심으로 제안",
-      "상담 초기에 목표 국가·유통 채널·소비자가·초기 발주량·희망 출시일·필수 효능 표현을 확인해 처방과 생산 조건을 함께 설계"
+      "초기 브랜드에는 빠른 샘플 대응, 소량 테스트, 핵심 SKU 집중, 합리적인 원가 구조가 중요합니다. 성장 브랜드에는 안정적인 증산, 국가별 라벨·규제 대응, 공급 일정 관리가 중요합니다.",
+      "목표 국가별 선호 제형과 가격대, 성분 표현, 표시·광고 규정이 다르므로 동일 처방을 그대로 수출하기보다 시장별 제품 사양 검토가 필요합니다.",
+      "ODM은 제조 견적 제공을 넘어 타깃 국가·유통 채널·가격대에 맞춰 제형과 패키지, 생산 전략을 함께 제안해야 합니다."
      ]
     },
     {
-     "h": "6) 시장 변화의 근거 자료",
+     "h": "5) 수출 확대의 이면: 규제·품질 대응이 ODM의 기본 경쟁력",
+     "type": "text",
+     "text": "수출국과 유통 채널이 다양해질수록 제품 개발 단계부터 규제·품질 요건을 반영해야 합니다. 원료 적합성, 전성분 및 표시 문안, 효능 표현 근거, 안정성 자료, 제조 이력과 추적성은 출시 직전 확인하는 서류가 아니라 처방과 제품 콘셉트를 정할 때부터 관리해야 하는 개발 조건입니다."
+    },
+    {
+     "h": "놓치기 쉬운 리스크",
+     "type": "bullets",
+     "items": [
+      "유행 성분이나 기능성 표현을 먼저 확정한 뒤 근거 자료를 찾으면 수출국별 표시·광고 기준에 맞지 않아 콘셉트를 수정해야 할 수 있습니다.",
+      "원료 대체, 부자재 변경, 생산 공장 변경이 발생하면 안정성·품질·납기 영향까지 함께 검토해야 합니다.",
+      "상담 초기부터 목표 국가, 판매 채널, 가격대, 제품 클레임, 필요한 인증·자료를 확인하는 것이 재작업을 줄입니다."
+     ]
+    },
+    {
+     "h": "6) 제닉 영업에서 바로 활용할 제안 방향",
+     "type": "bullets",
+     "items": [
+      "하이드로겔·젤 마스크는 밀착감·쿨링감·부착 시간·박리성·수율 등 소비자가 체감하는 특성과 양산 안정성을 함께 제시",
+      "콜라겐·PDRN·펩타이드 콘셉트는 성분명 나열을 피하고 제형·사용감·안정성·효능 근거를 결합한 샘플 기획으로 차별화",
+      "초기 인디브랜드에는 소량 테스트와 빠른 샘플 대응, 성장 브랜드에는 증산 계획·품질 일관성·해외 규제 대응을 중심으로 제안",
+      "고객사 상담 시 목표 국가·유통 채널·소비자가·초기 발주량·희망 출시일·필수 효능 표현을 먼저 확인해 처방과 생산 조건을 함께 설계"
+     ]
+    },
+    {
+     "h": "7) 최근 시장 변화 관련 기사",
      "type": "links",
      "items": [
       {
-       "title": "K-뷰티 수출 신기록 행진에…ODM 업계, 생산 공장 증설 속도전",
-       "url": "https://www.yna.co.kr/amp/view/AKR20261202075000030",
-       "meta": "연합뉴스 · 2026-12-02"
+       "title": "'K-뷰티 심장' 한국콜마 공장 가보니…\"고마워, 식약처\"",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3OWtSM2dFVm9XSmRiZ2ZsQ0p5VFlWUGMyNWo4a0kwbF81S2EwX0Y2T2wzVVRFQ2xQaHdQMnIyaWQyZ1UxSERGVzNxU3FCb2ZxajlmWFFQYV96Z2diYWdlRtIBeEFVX3lxTE1hemhISmNKUFRobUlOVU1mY0FzR1NIMDZ1R2RLQVlITHg1QU1QeGRZa0N6ZTlRQWY4UGxxX1lzc1J2bmt0S3NRUEduWGF3Q01fMHI4YWptMmpIaU8tN09FUzZ1RUp0TXFjcG1vYTlaRFJ3QlRSWU1Ydw?oc=5",
+       "meta": "뉴시스 · 2026-12-02"
       },
       {
-       "title": "K-뷰티의 성장과 새로운 기회: 화장품 산업의 밸류체인 재편",
-       "url": "https://www.deloitte.com/kr/ko/Industries/consumer-products/perspectives/k-beauty-value-chain-pharma-entry.html",
-       "meta": "Deloitte Korea · 2026-10-21"
+       "title": "밀려드는 K뷰티 주문…화장품 ODM 증설 경쟁 ‘활활’",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fWXhYT0JnTzlSbjNuc1Nic0FvWTVQWldfVW44ZW1iUEpqbXJpNzZIZzRHTUZZZmxxdjJwb0piT0ppZmZ6dlJlU08tMGRmeWotMGxDdnl3?oc=5",
+       "meta": "매일경제 · 2026-12-02"
       },
       {
-       "title": "없어서 못 팔아: K-뷰티 효자로 부상한 하이드로겔 마스크팩",
-       "url": "https://www.newsis.com/view/NISX20260825_0003761715",
-       "meta": "뉴시스 · 2026-08-25"
+       "title": "K-뷰티 수출 호황에 ODM업계 공장 증설 가속화",
+       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zc1lyeWthWHRwTVNnWDVTX0ZvcWtlLWl4d2d2a2UxNTdyZzBTLWF6SHRaSU5hZFppS2p1TDVSNE1BQ2ZDZkJhaUJnTGdNTEZfeXR3RzF2NEN4blc0eGY0bHhKdWpDT1JjUVE?oc=5",
+       "meta": "천지일보 · 2026-12-02"
       },
       {
-       "title": "K-beauty boom fuels ODM rush but only giants thrive",
-       "url": "https://www.koreajoongangdaily.com/business/kbeauty-boom-fuels-odm-rush-but-only-giants-thrive/12749614",
-       "meta": "Korea JoongAng Daily · 2026-07-02"
+       "title": "쏟아지는 K뷰티 주문에 공장 늘린다…화장품 ODM업계 증설 경쟁",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HUktLejMtY3MxeHIzSlhiZGhEcS03OG9qcm5OTHdsRDgxdlBUYUVlSnprRXlaY2JqVFBvUUNJODBaQlRXcUJPbkZsOXpsZm9tMDJFeQ?oc=5",
+       "meta": "이투데이 · 2026-12-02"
+      },
+      {
+       "title": "화장품 수출 AI 플랫폼 가동…22개국 규제·시장정보 한곳에",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3blk4S0NHRVVhRlcwZ0t0aGJ3MlVZZWlwekNuMEhXX1A3Um9NNW9VMDZpU2cxZU9mQnYtXzVsUkE4aHphUWVxT1R1TGVhV3RDZjZNUjhHVEpfblJ2bzI5X3VPRHk3MGFs?oc=5",
+       "meta": "헬스이슈앤뉴스 · 2026-12-02"
+      },
+      {
+       "title": "[현장] ‘K뷰티 산실’ 찾은 오유경 식약처장…한국콜마 “해외 인증 지원 필요”",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HZnppTmRCdUlMMkh3UFpzRm1kOVBETmdlOXRHTURvUFBlOVB6aFNhZ2tMU0VGa2FKelN3UTlVNHlsa25ib3lXSU1UbEFYTTJfMWx6aA?oc=5",
+       "meta": "이투데이 · 2026-12-02"
+      },
+      {
+       "title": "K뷰티, 美 아마존 '블프' TOP 10 싹쓸이…유럽서도 돌풍",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3YnljX0RTTlA0TWJTTDJyMHN0S05vaTl2OHBfYW90dXVGaVRnYWRKZVVxRmFpUFpLS25RaGpPWWxuOE5iWk83SWNrelJaV1R3ZFFPQ3NwOWxPUUhRcFBv?oc=5",
+       "meta": "MTN 머니투데이방송 · 2026-12-02"
+      },
+      {
+       "title": "비노트, 글로벌 크리에이터 ‘에이미’ 협업 아마존 공략",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3UHMxbzhiLVBJSXpTN09KMVZzTWNNVVlzSGxIM1N6Zy01YU9DN1JyeEVReElSLWdSRG9ockxvNkw5NUpaeGs5MWN4NXNiMExWaXE0RWoyQ2ZrWFM5LTBIVkhkTkdOVF9ObGpv?oc=5",
+       "meta": "주간신문씨엠엔 · 2026-12-02"
+      },
+      {
+       "title": "2026 Cosmetic Industry Insights Report | 국내외 화장품 포장규제 동향 | Deloitte Korea",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ0hROFFYM0k1Z1lPVlpBS25XeGZ2Sm9HLXdwYmFleTJxLURFRExwdFBKb2tIRENYRGFXUEZ3Q1FVMVQwV1J0dG40UlAzSVVIZ1duQnZHZ0FhYWxKSnk5d21PS0NtMkxBdmlSejNxTVRJVlFES2F4UHp0UEZvUkRXa3d0VUJ0RVRwUXNBVDFzOFk?oc=5",
+       "meta": "Deloitte · 2026-12-02"
+      },
+      {
+       "title": "화장품 수출 규제·시장정보 한곳에…복지부, ‘코스뷰에이아이’ 운영",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aVkZjb3NBNFNKZzlxWXNqZzdWRjBFbTJMLTJjVm5iQS1IWmVITFhGYks1R1k0eWg2VWlaN3RLQmFrRjRjV2JZUFcwVkJLV3NhOTc0S2ZlWVduQW10aFF2YW5UQQ?oc=5",
+       "meta": "코스인코리아닷컴 · 2026-12-02"
       }
      ]
     },
     {
-     "h": "7) 시장 흐름 종합 해석",
+     "h": "8) 시장 흐름 종합 해석",
      "type": "text",
-     "text": "지금 화장품 ODM 시장은 K-뷰티 수출 성장에 따른 수주 확대 국면이지만, 모든 제조사가 같은 수혜를 얻는 구조는 아닙니다. 생산능력뿐 아니라 수율·납기·품질·해외 규제 대응을 갖춘 업체로 주문이 집중될 가능성이 큽니다. 마스크팩에서는 하이드로겔 같은 차별화 제형이 프리미엄 시장을 넓히고 있으며, 콜라겐·PDRN 등 성분 트렌드는 제형 구현력과 효능 근거가 결합될 때 지속적인 경쟁력이 될 수 있습니다. 제닉 영업은 하이드로겔 생산 경험을 단순 제조 스펙이 아니라 고객사의 출시 속도와 글로벌 공급 안정성을 높이는 사업적 가치로 설명하는 방향이 중요합니다."
+     "text": "K-뷰티 수출 확대는 ODM에 더 많은 주문 기회를 만들고 있지만, 동시에 생산능력·수율·납기·품질 일관성의 중요성을 높이고 있습니다. 마스크팩은 하이드로겔 등 사용 경험을 차별화하는 제형과 기능성 성분 콘셉트가 함께 부각되며, 단순 원료 유행보다 제형 구현력과 효능 근거가 중요해지는 흐름입니다. 인디브랜드의 해외 진출이 늘수록 ODM은 소량 테스트부터 글로벌 양산까지 대응하고 국가별 규제·표시 요건을 개발 초기부터 반영해야 합니다. 제닉 영업에서는 하이드로겔 제조 역량을 중심으로 고객사 단계별 생산 전략과 차별화 콘셉트를 함께 제안하는 접근이 유효합니다."
     }
    ]
   }
