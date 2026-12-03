@@ -27,7 +27,7 @@ def fetch(url):
         "Accept-Language": "en-US,en;q=0.9,ja;q=0.8,ko;q=0.7",
         "Accept-Encoding": "gzip"
     })
-    with urllib.request.urlopen(req, timeout=35) as response:
+    with urllib.request.urlopen(req, timeout=15) as response:
         raw = response.read()
         if response.headers.get("Content-Encoding") == "gzip":
             raw = gzip.decompress(raw)
