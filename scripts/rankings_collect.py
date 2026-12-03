@@ -101,53 +101,49 @@ def jsonld_products(page, base, source):
     return out
 
 def hwahae_products(page, base, source):
-    # 화해 공개 랭킹 페이지의 Next.js 초기 데이터에 포함된 상품 레코드를 우선 사용합니다.
+    # 화해 공개 랭킹 페이지의 __NEXT_DATA__에서 실제 상품 레코드만 추출합니다.
     scripts = re.findall(r'<script[^>]*id=["\']__NEXT_DATA__["\'][^>]*>(.*?)</script>', page, re.I | re.S)
     candidates = []
     def walk(value):
         if isinstance(value, dict):
-            name = value.get("productName") or value.get("product_name") or value.get("goodsName") or value.get("name")
-            product_id = value.get("productId") or value.get("product_id") or value.get("goodsId") or value.get("id")
+            name = value.get("productName") or value.get("product_name")
+            product_id = value.get("productId") or value.get("product_id")
             if name and product_id:
                 title = clean(str(name))
                 url = value.get("productUrl") or value.get("product_url") or value.get("url")
                 if not url:
                     url = f"https://www.hwahae.co.kr/products/{product_id}"
                 rank = value.get("rank") or value.get("position") or (len(candidates) + 1)
-                candidates.append((int(rank), title, absolute_url(str(url), base)))
+                try: rank = int(rank)
+                except Exception: rank = len(candidates) + 1
+                candidates.append((rank, title, absolute_url(str(url), base)))
             for child in value.values(): walk(child)
         elif isinstance(value, list):
             for child in value: walk(child)
     for raw in scripts:
         try: walk(json.loads(html.unescape(raw)))
         except Exception: continue
-    # Some page revisions expose only product IDs in the server-rendered theme data.
-    if not candidates:
-        ids = []
-        for raw in re.findall(r'"item"\s*:\s*\[([0-9,\s]+)\]', page):
-            ids.extend(re.findall(r'\d+', raw))
-        for product_id in dict.fromkeys(ids):
-            for detail_url in (f"https://www.hwahae.co.kr/products/{product_id}", f"https://www.hwahae.co.kr/goods/{product_id}"):
-                try:
-                    detail, final_detail_url = fetch(detail_url)
-                    meta = re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:title|title)["\'][^>]+content=["\']([^"\']+)', detail, re.I)
-                    title = clean(meta.group(1)) if meta else ""
-                    if not title:
-                        title_match = re.search(r'<title[^>]*>(.*?)</title>', detail, re.I | re.S)
-                        title = clean(title_match.group(1)) if title_match else ""
-                    if title and not any(block in title.lower() for block in ("access denied", "captcha", "verify")):
-                        title = re.sub(r"\s*[|｜-]\s*화해.*$", "", title).strip()
-                        candidates.append((len(candidates) + 1, title, final_detail_url))
-                        break
-                except Exception:
-                    continue
+    # Never turn category-tree IDs into fake product ranks.
     keywords = [str(x).lower() for x in source.get("include_keywords", [])]
     out = []
     for position, name, url in sorted(candidates, key=lambda x: x[0]):
         if keywords and not any(word in name.lower() for word in keywords): continue
         out.append({"rank": position, "brand": "", "name": name, "note": source.get("basis", ""), "url": url})
         if len(out) >= int(source.get("limit", 20)): break
+    if len(out) < 3:
+        script_ids = re.findall(r'<script[^>]+(?:id|type)=["\']([^"\']+)["\']', page, re.I)
+        diagnostic = {
+            "page_chars": len(page),
+            "next_data_scripts": len(scripts),
+            "productName_mentions": len(re.findall(r'productName|product_name', page, re.I)),
+            "goods_links": len(re.findall(r'/goods/', page)),
+            "product_links": len(re.findall(r'/products?/', page)),
+            "script_attrs": script_ids[:12],
+            "html_start": page[:500]
+        }
+        raise RuntimeError(f"화해 상품 랭킹 데이터를 3건 이상 확인하지 못했습니다 ({len(out)}건); 진단={json.dumps(diagnostic, ensure_ascii=False)}")
     return out
+
 
 def parse_products(page, base, source):
     parser = AnchorParser()
