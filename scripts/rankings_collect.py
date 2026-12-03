@@ -123,6 +123,11 @@ def hwahae_products(page, base, source):
     for raw in scripts:
         try: walk(json.loads(html.unescape(raw)))
         except Exception: continue
+    # Some revisions publish the ranked products as JSON-LD ItemList.
+    if len(candidates) < 3:
+        structured = jsonld_products(page, base, source)
+        if len(structured) >= 3:
+            return structured
     # Never turn category-tree IDs into fake product ranks.
     keywords = [str(x).lower() for x in source.get("include_keywords", [])]
     out = []
