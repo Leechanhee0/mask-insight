@@ -1,219 +1,464 @@
 {
- "updated": "2026-12-03T10:27+09:00",
+ "updated": "2026-12-03T10:29+09:00",
  "sources": [
   {
    "id": "amazon",
    "name": "Amazon US 마스크팩 베스트셀러",
    "platform": true,
-   "scope": "Amazon US · Beauty & Personal Care > Facial Masks",
+   "scope": "미국 · Amazon Beauty > Facial Masks · 마스크 카테고리 베스트셀러",
+   "basis": "카테고리 베스트셀러 순위",
    "collected": true,
-   "fetched": "2026-12-03T10:27+09:00",
+   "fetched": "2026-12-03T10:29+09:00",
    "status": "",
    "items": [
     {
      "rank": 1,
      "brand": "",
-     "name": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Ko",
-     "note": "",
-     "url": "https://www.amazon.com/Biodance-Bio-Collagen-Tightening-Hydrating-Molecular/dp/B0B2RM68G2/ref=zg_bs_g_11061121_d_sccl_1/144-6099123-4350421?psc=1"
+     "name": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gi",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/Biodance-Bio-Collagen-Tightening-Hydrating-Molecular/dp/B0B2RM68G2/ref=zg_bs_g_11061121_d_sccl_1/140-6841735-8042829?psc=1"
     },
     {
      "rank": 2,
      "brand": "",
-     "name": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydration, Firming, Moisturizing & Elasticity Care, Korean S",
-     "note": "",
-     "url": "https://www.amazon.com/medicube-overnight-elasticity-hydrating-moisturizing/dp/B0DGTMR754/ref=zg_bs_g_11061121_d_sccl_2/144-6099123-4350421?psc=1"
+     "name": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydra",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/medicube-overnight-elasticity-hydrating-moisturizing/dp/B0DGTMR754/ref=zg_bs_g_11061121_d_sccl_2/140-6841735-8042829?psc=1"
     },
     {
      "rank": 3,
      "brand": "",
-     "name": "medicube Wrapping Mask Collagen - Overnight Peel Off Facial Mask | Elasticity & Hydration Care, Reduces Sagging & Dullness - Hydrolyzed Collagen For Glowing Skin, Korean Skin Care,",
-     "note": "",
-     "url": "https://www.amazon.com/Medicube-Collagen-Wrapping-Elasticity-Hydration/dp/B0BRMYHMS5/ref=zg_bs_g_11061121_d_sccl_3/144-6099123-4350421?psc=1"
+     "name": "medicube Wrapping Mask Collagen - Overnight Peel Off Facial Mask | Elasticity & Hydration Care, Reduces Sagging & Dullness -",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/Medicube-Collagen-Wrapping-Elasticity-Hydration/dp/B0BRMYHMS5/ref=zg_bs_g_11061121_d_sccl_3/140-6841735-8042829?psc=1"
     },
     {
      "rank": 4,
      "brand": "",
-     "name": "COSRX PDRN Exosome Korean Face Mask for Glass Skin, Peel off, 1.69 Fl Oz | Skinplaning Glaze Mask, Collagen Overnight Wrapping Mask for Smoother Glowing Skin, Elasticity & Hydratio",
-     "note": "",
-     "url": "https://www.amazon.com/COSRX-Wrapping-Peel-Off-Overnight-Elasticity/dp/B0FWK57DL4/ref=zg_bs_g_11061121_d_sccl_4/144-6099123-4350421?psc=1"
+     "name": "COSRX PDRN Exosome Korean Face Mask for Glass Skin, Peel off, 1.69 Fl Oz | Skinplaning Glaze Mask, Collagen Overnight Wrappin",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/COSRX-Wrapping-Peel-Off-Overnight-Elasticity/dp/B0FWK57DL4/ref=zg_bs_g_11061121_d_sccl_4/140-6841735-8042829?psc=1"
     },
     {
      "rank": 5,
      "brand": "",
-     "name": "MEDIHEAL Rose PDRN Essential Face Sheet Mask, Healthy Glow (10ea) | with Adenosine, Ceramide | For Tightened Pores & Glowing Skin | Plastic-Free Vegan Sheet | Korean Skincare",
-     "note": "",
-     "url": "https://www.amazon.com/MEDIHEAL-Essential-Adenosine-Tightened-Plastic-Free/dp/B0DWX8N3ML/ref=zg_bs_g_11061121_d_sccl_5/144-6099123-4350421?psc=1"
+     "name": "MEDIHEAL Rose PDRN Essential Face Sheet Mask, Healthy Glow (10ea) | with Adenosine, Ceramide | For Tightened Pores & Glowing",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/MEDIHEAL-Essential-Adenosine-Tightened-Plastic-Free/dp/B0DWX8N3ML/ref=zg_bs_g_11061121_d_sccl_5/140-6841735-8042829?psc=1"
     },
     {
      "rank": 6,
      "brand": "",
-     "name": "medicube PDRN Pink Peptide Ampoule Sheet Mask 6EA | Sheet Mask for Uneven Skin Tone Care, Glow & Hydration - Korean Skincare, 23ml x 6ea",
-     "note": "",
-     "url": "https://www.amazon.com/medicube-PDRN-Peptide-Ampoule-Sheet/dp/B0G11L8F7C/ref=zg_bs_g_11061121_d_sccl_6/144-6099123-4350421?psc=1"
+     "name": "medicube PDRN Pink Peptide Ampoule Sheet Mask 6EA | Sheet Mask for Uneven Skin Tone Care, Glow & Hydration - Korean Skincare,",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/medicube-PDRN-Peptide-Ampoule-Sheet/dp/B0G11L8F7C/ref=zg_bs_g_11061121_d_sccl_6/140-6841735-8042829?psc=1"
     },
     {
      "rank": 7,
      "brand": "",
-     "name": "SpaLife Beauty Holiday Treats Christmas Face Mask Bundle | Korean Facial Mask | Hydrating, Soothing and Moisturizing Sheet Mask Set | Gifts & Stocking Stuffers for Women | 12 Pack",
-     "note": "",
-     "url": "https://www.amazon.com/SpaLife-Holiday-Treats-Christmas-Assorted/dp/B07V6T5SB1/ref=zg_bs_g_11061121_d_sccl_7/144-6099123-4350421?psc=1"
+     "name": "SpaLife Beauty Holiday Treats Christmas Face Mask Bundle | Korean Facial Mask | Hydrating, Soothing and Moisturizing Sheet Ma",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/SpaLife-Holiday-Treats-Christmas-Assorted/dp/B07V6T5SB1/ref=zg_bs_g_11061121_d_sccl_7/140-6841735-8042829?psc=1"
     },
     {
      "rank": 8,
      "brand": "",
-     "name": "ZealSea Natural Face Mask Skincare for Women & Girls Kids, Spa Party Gifts | Self-Care Before Makeup, After School, at Teen Sleepovers & Family Spa Nights - 7-Variety Sheet Mask Se",
-     "note": "",
-     "url": "https://www.amazon.com/ZealSea-Face-Skincare-Self-Care-Sleepovers/dp/B0967HYR5M/ref=zg_bs_g_11061121_d_sccl_8/144-6099123-4350421?psc=1"
+     "name": "ZealSea Natural Face Mask Skincare for Women & Girls Kids, Spa Party Gifts | Self-Care Before Makeup, After School, at Teen S",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/ZealSea-Face-Skincare-Self-Care-Sleepovers/dp/B0967HYR5M/ref=zg_bs_g_11061121_d_sccl_8/140-6841735-8042829?psc=1"
     },
     {
      "rank": 9,
      "brand": "",
-     "name": "SUNGBOON EDITOR Deep Collagen Overnight Mask, Hydrating, Wrinkle care, 4ea | 2.16M PPB Collagen, 9 Peptides, Overnight Hydration, Elasticity Care, Sensitive Skin, Korean Skincare, ",
-     "note": "",
-     "url": "https://www.amazon.com/SUNGBOON-EDITOR-Anti-Wrinkle-molecular-moisturizing/dp/B0CJFFR574/ref=zg_bs_g_11061121_d_sccl_9/144-6099123-4350421?psc=1"
+     "name": "SUNGBOON EDITOR Deep Collagen Overnight Mask, Hydrating, Wrinkle care, 4ea | 2.16M PPB Collagen, 9 Peptides, Overnight Hydrat",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/SUNGBOON-EDITOR-Anti-Wrinkle-molecular-moisturizing/dp/B0CJFFR574/ref=zg_bs_g_11061121_d_sccl_9/140-6841735-8042829?psc=1"
     },
     {
      "rank": 10,
      "brand": "",
-     "name": "Celavi Korean Face Mask Sheet Set, Facial Spa Masks for Women, 12 Pack | 12 Korean skin care sheet masks, 12 hydrating essence formulas. Spa gift for women and teens. Collagen, alo",
-     "note": "",
-     "url": "https://www.amazon.com/Celavi-Korean-Sheet-Facial-Masks/dp/B07FPJHPX1/ref=zg_bs_g_11061121_d_sccl_10/144-6099123-4350421?psc=1"
+     "name": "Celavi Korean Face Mask Sheet Set, Facial Spa Masks for Women, 12 Pack | 12 Korean skin care sheet masks, 12 hydrating essenc",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/Celavi-Korean-Sheet-Facial-Masks/dp/B07FPJHPX1/ref=zg_bs_g_11061121_d_sccl_10/140-6841735-8042829?psc=1"
     },
     {
      "rank": 11,
      "brand": "",
-     "name": "medicube Collagen Overnight Wrapping Mask & Jelly Brush for Lasting Glow | Complete Overnight Firming Routine, Smooth, Even Application for Plumping & Glass Glow, Korean Skincare, ",
-     "note": "",
-     "url": "https://www.amazon.com/Medicube-Collagen-Night-Wrapping-Facial/dp/B0D3GSS93N/ref=zg_bs_g_11061121_d_sccl_11/144-6099123-4350421?psc=1"
+     "name": "medicube Collagen Overnight Wrapping Mask & Jelly Brush for Lasting Glow | Complete Overnight Firming Routine, Smooth, Even A",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/Medicube-Collagen-Night-Wrapping-Facial/dp/B0D3GSS93N/ref=zg_bs_g_11061121_d_sccl_11/140-6841735-8042829?psc=1"
     },
     {
      "rank": 12,
      "brand": "",
-     "name": "medicube Zero Pore Blackhead Mud Mask - Pore Cleansing & Gentle Exfoliating | Clay Mask with AHA BHA PHA, Pore Minimizing & Cooling Care, 3 Min Quick Dry, Korean Skincare, 3.52 oz.",
-     "note": "",
-     "url": "https://www.amazon.com/Medicube-Zero-Pore-Blackhead-Facial/dp/B0D1G7XF9X/ref=zg_bs_g_11061121_d_sccl_12/144-6099123-4350421?psc=1"
+     "name": "medicube Zero Pore Blackhead Mud Mask - Pore Cleansing & Gentle Exfoliating | Clay Mask with AHA BHA PHA, Pore Minimizing & C",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/Medicube-Zero-Pore-Blackhead-Facial/dp/B0D1G7XF9X/ref=zg_bs_g_11061121_d_sccl_12/140-6841735-8042829?psc=1"
     },
     {
      "rank": 13,
      "brand": "",
-     "name": "SKINTIFIC Deep Pore Cleansing Blackhead Remover Face Mask Stick, Mud Mask with Natural Alaska Volcano Clay, Gentle Exfoliating, Smoothing Skin, Non-Drying, Skincare Facial Mask",
-     "note": "",
-     "url": "https://www.amazon.com/SKINTIFIC-Volcano-Cleansing-Blackhead-Removal/dp/B0CR926ZJ9/ref=zg_bs_g_11061121_d_sccl_13/144-6099123-4350421?psc=1"
+     "name": "SKINTIFIC Deep Pore Cleansing Blackhead Remover Face Mask Stick, Mud Mask with Natural Alaska Volcano Clay, Gentle Exfoliatin",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/SKINTIFIC-Volcano-Cleansing-Blackhead-Removal/dp/B0CR926ZJ9/ref=zg_bs_g_11061121_d_sccl_13/140-6841735-8042829?psc=1"
     },
     {
      "rank": 14,
      "brand": "",
-     "name": "BYOMA Bio-Collagen Face Mask - Peel-Off Mask for Glass Skin in 20 Minutes | Instant radiance, Visibly Improved Elasticity, Firms, Reduces Appearance of Fine Lines and Wrinkles - Ci",
-     "note": "",
-     "url": "https://www.amazon.com/BYOMA-Bio-Collagen-Radiance-Facial-Mask/dp/B0GC7VD8XV/ref=zg_bs_g_11061121_d_sccl_14/144-6099123-4350421?psc=1"
+     "name": "BYOMA Bio-Collagen Face Mask - Peel-Off Mask for Glass Skin in 20 Minutes | Instant radiance, Visibly Improved Elasticity, Fi",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/BYOMA-Bio-Collagen-Radiance-Facial-Mask/dp/B0GC7VD8XV/ref=zg_bs_g_11061121_d_sccl_14/140-6841735-8042829?psc=1"
     },
     {
      "rank": 15,
      "brand": "",
-     "name": "SKIN1004 [Hudson's Pick] Poremizing Clay Stick Mask, Pore Care, 0.95 oz | Pore Minimizer with Himalayan Pink Salt & Centella for Excess Oil & Sebum, Travel Size, Korean Skin Care, ",
-     "note": "",
-     "url": "https://www.amazon.com/SKIN1004-Madagascar-Centella-Poremizing-Quick/dp/B0C8Y1TSKZ/ref=zg_bs_g_11061121_d_sccl_15/144-6099123-4350421?psc=1"
+     "name": "SKIN1004 [Hudson's Pick] Poremizing Clay Stick Mask, Pore Care, 0.95 oz | Pore Minimizer with Himalayan Pink Salt & Centella",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/SKIN1004-Madagascar-Centella-Poremizing-Quick/dp/B0C8Y1TSKZ/ref=zg_bs_g_11061121_d_sccl_15/140-6841735-8042829?psc=1"
     },
     {
      "rank": 16,
      "brand": "",
-     "name": "COSRX Advanced Snail Mucin Glass Glow Hydrogel Face Masks Skincare 3 EA | Collagen Face Mask, Travel Essentials & Self Care Gifts for Women, Overnight Face Mask, Korean Skin Care",
-     "note": "",
-     "url": "https://www.amazon.com/COSRX-Advanced-Hydrogel-Essentials-Overnight/dp/B0DM1VTB62/ref=zg_bs_g_11061121_d_sccl_16/144-6099123-4350421?psc=1"
+     "name": "COSRX Advanced Snail Mucin Glass Glow Hydrogel Face Masks Skincare 3 EA | Collagen Face Mask, Travel Essentials & Self Care G",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/COSRX-Advanced-Hydrogel-Essentials-Overnight/dp/B0DM1VTB62/ref=zg_bs_g_11061121_d_sccl_16/140-6841735-8042829?psc=1"
     },
     {
      "rank": 17,
      "brand": "",
-     "name": "Quasi Bio-Collagen Face Mask Overnight – Hydrating Korean Sheet Mask – Niacinamide & Low Molecular Collagen – Firming & Smoothing Skincare for All Skin Types – 4 Masks",
-     "note": "",
-     "url": "https://www.amazon.com/Quasi-Bio-Collagen-Face-Mask-Overnight/dp/B0FKCJMB75/ref=zg_bs_g_11061121_d_sccl_17/144-6099123-4350421?psc=1"
+     "name": "Quasi Bio-Collagen Face Mask Overnight – Hydrating Korean Sheet Mask – Niacinamide & Low Molecular Collagen – Firming & Smoot",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/Quasi-Bio-Collagen-Face-Mask-Overnight/dp/B0FKCJMB75/ref=zg_bs_g_11061121_d_sccl_17/140-6841735-8042829?psc=1"
     },
     {
      "rank": 18,
      "brand": "",
-     "name": "VT COSMETICS CICA Daily Soothing Mask, 30 Sheet | For Sensitive Skin, Centella Asiatica & Triple Hyaluronic Acid, Hydrating Korean Sheet Mask",
-     "note": "",
-     "url": "https://www.amazon.com/VT-COSMETICS-Daily-Soothing-Mask/dp/B083X5R6VR/ref=zg_bs_g_11061121_d_sccl_18/144-6099123-4350421?psc=1"
+     "name": "VT COSMETICS CICA Daily Soothing Mask, 30 Sheet | For Sensitive Skin, Centella Asiatica & Triple Hyaluronic Acid, Hydrating K",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/VT-COSMETICS-Daily-Soothing-Mask/dp/B083X5R6VR/ref=zg_bs_g_11061121_d_sccl_18/140-6841735-8042829?psc=1"
     },
     {
      "rank": 19,
      "brand": "",
-     "name": "QUIA Collagen Overnight Wrapping Mask - Wake Up to Plumper, Firmer Skin | Peel-Off Korean Beauty Mask for Fine Lines and Dull Skin- Improves Elasticity and Hydration- Sensitive Ski",
-     "note": "",
-     "url": "https://www.amazon.com/QUIA-Overnight-Collagen-Wrapping-Mask/dp/B0DXDGDZ1C/ref=zg_bs_g_11061121_d_sccl_19/144-6099123-4350421?psc=1"
+     "name": "QUIA Collagen Overnight Wrapping Mask - Wake Up to Plumper, Firmer Skin | Peel-Off Korean Beauty Mask for Fine Lines and Dull",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/QUIA-Overnight-Collagen-Wrapping-Mask/dp/B0DXDGDZ1C/ref=zg_bs_g_11061121_d_sccl_19/140-6841735-8042829?psc=1"
     },
     {
      "rank": 20,
      "brand": "",
-     "name": "DERMAL Korean Sheet Mask Variety Pack, 24 Unique Collagen Essence Masks | 24 individually wrapped essence masks - collagen, hyaluronic, vitamin, snail, aloe, green tea, pearl, char",
-     "note": "",
-     "url": "https://www.amazon.com/DERMAL-Combo-Pack-Korea-Facial/dp/B0722LVW3B/ref=zg_bs_g_11061121_d_sccl_20/144-6099123-4350421?psc=1"
+     "name": "DERMAL Korean Sheet Mask Variety Pack, 24 Unique Collagen Essence Masks | 24 individually wrapped essence masks - collagen, h",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/DERMAL-Combo-Pack-Korea-Facial/dp/B0722LVW3B/ref=zg_bs_g_11061121_d_sccl_20/140-6841735-8042829?psc=1"
     },
     {
      "rank": 21,
      "brand": "",
-     "name": "Bio-Collagen Facial Mask 8 EA, Hydrating & Soothing Hydrogel Face Mask | Overnight Collagen Face Mask for Glass Skin & Elasticity, Korean Skin Care",
-     "note": "",
-     "url": "https://www.amazon.com/TEAWOO-Rice-Collagen-Overnight-Facial/dp/B0GK1WLZBH/ref=zg_bs_g_11061121_d_sccl_21/144-6099123-4350421?psc=1"
+     "name": "Bio-Collagen Facial Mask 8 EA, Hydrating & Soothing Hydrogel Face Mask | Overnight Collagen Face Mask for Glass Skin & Elasti",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/TEAWOO-Rice-Collagen-Overnight-Facial/dp/B0GK1WLZBH/ref=zg_bs_g_11061121_d_sccl_21/140-6841735-8042829?psc=1"
     },
     {
      "rank": 22,
      "brand": "",
      "name": "TONYMOLY I'm Face Sheet Masks - Hydrating & Soothing Korean Skincare",
-     "note": "",
-     "url": "https://www.amazon.com/TONYMOLY-revitalizes-paraben-free-botanical-sensitive/dp/B07RFQBXPW/ref=zg_bs_g_11061121_d_sccl_22/144-6099123-4350421?psc=1"
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/TONYMOLY-revitalizes-paraben-free-botanical-sensitive/dp/B07RFQBXPW/ref=zg_bs_g_11061121_d_sccl_22/140-6841735-8042829?psc=1"
     },
     {
      "rank": 23,
      "brand": "",
      "name": "Dr.Jart+ Cryo Rubber Cooling Korean Face Mask with Serum Ampoule| Korean Skin Care | Travel Size",
-     "note": "",
-     "url": "https://www.amazon.com/Dr-Jart-Moisturizing-Cooling-Hyaluronic-Peptides/dp/B0FX3BBXYR/ref=zg_bs_g_11061121_d_sccl_23/144-6099123-4350421?psc=1"
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/Dr-Jart-Moisturizing-Cooling-Hyaluronic-Peptides/dp/B0FX3BBXYR/ref=zg_bs_g_11061121_d_sccl_23/140-6841735-8042829?psc=1"
     },
     {
      "rank": 24,
      "brand": "",
-     "name": "TONYMOLY x Squishmallows Korean Sheet Face Mask Variety 4 Pack, Kids & Teen | Calendula soothes, honey and vitamin C hydrate, lotus and niacinamide brighten, and snail mucin with c",
-     "note": "",
-     "url": "https://www.amazon.com/TONYMOLY-Squishmallows-Hydrating-Hydrate-Skincare/dp/B0DB16WCH3/ref=zg_bs_g_11061121_d_sccl_24/144-6099123-4350421?psc=1"
+     "name": "TONYMOLY x Squishmallows Korean Sheet Face Mask Variety 4 Pack, Kids & Teen | Calendula soothes, honey and vitamin C hydrate,",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/TONYMOLY-Squishmallows-Hydrating-Hydrate-Skincare/dp/B0DB16WCH3/ref=zg_bs_g_11061121_d_sccl_24/140-6841735-8042829?psc=1"
     },
     {
      "rank": 25,
      "brand": "",
-     "name": "Aztec Secret– Indian Healing Clay 16 Oz – Deep Pore Cleansing Facial & Body Mask – The Original 100% Natural Calcium Bentonite Clay – New Version 2",
-     "note": "",
-     "url": "https://www.amazon.com/Aztec-Secret-Cleansing-Original-Bentonite/dp/B081FK6L1G/ref=zg_bs_g_11061121_d_sccl_25/144-6099123-4350421?psc=1"
-    },
-    {
-     "rank": 26,
-     "brand": "",
-     "name": "14 Pack Fruit Face Masks Skincare for Kids, Sheet Hydrating Facial Mask | Suitable All Skin Types, Bulk Collagen Face Mask for Women Skin Care, Birthday Party Spa Gifts for Teens G",
-     "note": "",
-     "url": "https://www.amazon.com/Skincare-Hydrating-Facial-Collagen-Birthday/dp/B0DXF85NY7/ref=zg_bs_g_11061121_d_sccl_27/144-6099123-4350421?psc=1"
+     "name": "Aztec Secret– Indian Healing Clay 16 Oz – Deep Pore Cleansing Facial & Body Mask – The Original 100% Natural Calcium Bentonit",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/Aztec-Secret-Cleansing-Original-Bentonite/dp/B081FK6L1G/ref=zg_bs_g_11061121_d_sccl_25/140-6841735-8042829?psc=1"
     },
     {
      "rank": 27,
      "brand": "",
-     "name": "Caudalie Instant Detox Mask, Pore Minimizing Pink Clay Face Mask | Visibly eliminates excess sebum and visibly tightens pores in as little as 10 minutes for clear-looking, more lum",
-     "note": "",
-     "url": "https://www.amazon.com/Caudalie-Instant-Detox-Clay-Mask/dp/B0CZTXZYKN/ref=zg_bs_g_11061121_d_sccl_28/144-6099123-4350421?psc=1"
+     "name": "14 Pack Fruit Face Masks Skincare for Kids, Sheet Hydrating Facial Mask | Suitable All Skin Types, Bulk Collagen Face Mask fo",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/Skincare-Hydrating-Facial-Collagen-Birthday/dp/B0DXF85NY7/ref=zg_bs_g_11061121_d_sccl_27/140-6841735-8042829?psc=1"
     },
     {
      "rank": 28,
      "brand": "",
-     "name": "Water Sleeping Mask: Hydrating Korean Overnight Face Mask with Hyaluronic Acid Blend & Niacinamide, for Deep Hydration, Glowing Skin & Barrier Support | Korean Skin Care",
-     "note": "",
-     "url": "https://www.amazon.com/LANEIGE-Water-Sleeping-Mask-Brightening/dp/B0F7ZJQP4K/ref=zg_bs_g_11061121_d_sccl_29/144-6099123-4350421?psc=1"
+     "name": "Caudalie Instant Detox Mask, Pore Minimizing Pink Clay Face Mask | Visibly eliminates excess sebum and visibly tightens pores",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/Caudalie-Instant-Detox-Clay-Mask/dp/B0CZTXZYKN/ref=zg_bs_g_11061121_d_sccl_28/140-6841735-8042829?psc=1"
     },
     {
      "rank": 29,
      "brand": "",
-     "name": "medicube PDRN Pink Tension Up Sheet Mask - 3-Step Contouring Mask | Full-Face Firming Care with Salmon PDRN, NAD & Caffeine - Korean Skincare, 34g x 4ea, Tightening Band",
-     "note": "",
-     "url": "https://www.amazon.com/medicube-Tension-Sheet-3-Step-Contouring/dp/B0G38HDCJF/ref=zg_bs_g_11061121_d_sccl_30/144-6099123-4350421?psc=1"
+     "name": "Water Sleeping Mask: Hydrating Korean Overnight Face Mask with Hyaluronic Acid Blend & Niacinamide, for Deep Hydration, Glowi",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/LANEIGE-Water-Sleeping-Mask-Brightening/dp/B0F7ZJQP4K/ref=zg_bs_g_11061121_d_sccl_29/140-6841735-8042829?psc=1"
+    },
+    {
+     "rank": 30,
+     "brand": "",
+     "name": "medicube PDRN Pink Tension Up Sheet Mask - 3-Step Contouring Mask | Full-Face Firming Care with Salmon PDRN, NAD & Caffeine -",
+     "note": "카테고리 베스트셀러 순위",
+     "url": "https://www.amazon.com/medicube-Tension-Sheet-3-Step-Contouring/dp/B0G38HDCJF/ref=zg_bs_g_11061121_d_sccl_30/140-6841735-8042829?psc=1"
     }
    ]
+  },
+  {
+   "id": "qoo10_jp",
+   "name": "Qoo10 Japan 뷰티 랭킹",
+   "platform": true,
+   "scope": "일본 · Qoo10 Beauty Ranking 200 · 마스크/패치 상품만 추출",
+   "basis": "뷰티 전체 랭킹 내 마스크 관련 상품의 원래 순위",
+   "collected": true,
+   "fetched": null,
+   "status": "수집 실패: 마스크 상품 순위를 3건 이상 확인하지 못했습니다 (0건)",
+   "items": []
+  },
+  {
+   "id": "yesstyle",
+   "name": "YesStyle Sheet Masks 베스트셀러",
+   "platform": true,
+   "scope": "글로벌 · YesStyle Beauty > Sheet Masks · Bestsellers 정렬",
+   "basis": "시트마스크 카테고리 베스트셀러 정렬 순서",
+   "collected": true,
+   "fetched": "2026-12-03T10:29+09:00",
+   "status": "",
+   "items": [
+    {
+     "rank": 1,
+     "brand": "",
+     "name": "NINELESS - My Fit Sheet Mask - 7 Types US$ 0.98 US$ 3.80 2,395 74% OFF # 1 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/nineless-my-fit-sheet-mask-7-types-no-1-azelaic-acid/info.html/pid.1136792645"
+    },
+    {
+     "rank": 2,
+     "brand": "",
+     "name": "APLB - Glutathione Niacinamide Sheet Mask US$ 0.98 US$ 4.30 13,609 77% OFF # 2 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/aplb-glutathione-niacinamide-sheet-mask-25ml/info.html/pid.1124536886"
+    },
+    {
+     "rank": 3,
+     "brand": "",
+     "name": "medicube - Collagen Lifting Mask US$ 3.00 US$ 6.00 2,185 50% OFF # 3 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/medicube-collagen-lifting-mask-27g/info.html/pid.1124066765"
+    },
+    {
+     "rank": 4,
+     "brand": "",
+     "name": "APLB - Collagen EGF Peptide Sheet Mask US$ 0.98 US$ 4.30 5,727 77% OFF # 4 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/aplb-collagen-egf-peptide-sheet-mask-25ml/info.html/pid.1133472805"
+    },
+    {
+     "rank": 5,
+     "brand": "",
+     "name": "APLB - Retinol Vitamin C Vitamin E Sheet Mask US$ 0.98 US$ 4.30 4,244 77% OFF # 5 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/aplb-retinol-vitamin-c-vitamin-e-sheet-mask-25ml/info.html/pid.1133472802"
+    },
+    {
+     "rank": 6,
+     "brand": "",
+     "name": "FLASH SALE medicube - PDRN Pink Collagen Gel Mask Set US$ 21.90 US$ 35.00 1,886 37% OFF # 6 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/medicube-pdrn-pink-collagen-gel-mask-set-28g-x-4-sheets/info.html/pid.1134047328"
+    },
+    {
+     "rank": 7,
+     "brand": "",
+     "name": "APLB - Tranexamic Acid Niacinamide Sheet Mask US$ 0.98 US$ 4.30 3,393 77% OFF # 7 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/aplb-tranexamic-acid-niacinamide-sheet-mask-25ml/info.html/pid.1133472809"
+    },
+    {
+     "rank": 8,
+     "brand": "",
+     "name": "SKIN1004 - Madagascar Centella Watergel Sheet Ampoule Mask US$ 1.99 US$ 4.90 1,134 59% OFF # 8 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/skin1004-madagascar-centella-watergel-sheet-ampoule-mask-25ml-x-1/info.html/pid.1107199854"
+    },
+    {
+     "rank": 9,
+     "brand": "",
+     "name": "medicube - Zero Pore Cooling Mask US$ 3.00 US$ 6.00 679 50% OFF # 9 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/medicube-zero-pore-cooling-mask-27g/info.html/pid.1124066763"
+    },
+    {
+     "rank": 10,
+     "brand": "",
+     "name": "ROUND LAB - Mugwort Calming Mask US$ 2.00 US$ 4.00 446 50% OFF # 10 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/round-lab-mugwort-calming-mask-25ml-x-1-sheet/info.html/pid.1086574614"
+    },
+    {
+     "rank": 11,
+     "brand": "",
+     "name": "SKINFOOD - Sous Vide Mask Sheet - 10 Types US$ 0.98 US$ 3.30 715 70% OFF # 11 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/skinfood-sous-vide-mask-sheet-10-types-10-lotus-root/info.html/pid.1093254125"
+    },
+    {
+     "rank": 12,
+     "brand": "",
+     "name": "medicube - Deep Peptide Radiance Mask US$ 3.00 US$ 6.00 389 50% OFF # 12 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/medicube-deep-peptide-radiance-mask-27ml/info.html/pid.1124066761"
+    },
+    {
+     "rank": 13,
+     "brand": "",
+     "name": "THE FACE SHOP - Real Nature Face Mask - 20 Types US$ 2.00 US$ 3.50 5,521 42% OFF # 13 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/the-face-shop-real-nature-face-mask-20-types-calendula/info.html/pid.1061020764"
+    },
+    {
+     "rank": 14,
+     "brand": "",
+     "name": "ROUND LAB - Soybean Nourishing Mask US$ 1.50 US$ 4.70 471 68% OFF # 14 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/round-lab-soybean-nourishing-mask-27ml-x-1-sheet/info.html/pid.1123980093"
+    },
+    {
+     "rank": 15,
+     "brand": "",
+     "name": "SKIN1004 - Madagascar Centella Hyalu-Cica Hydrating Mask US$ 1.99 US$ 4.10 368 51% OFF # 15 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-hydrating-mask-23ml-x-1-sheet/info.html/pid.1133320123"
+    },
+    {
+     "rank": 16,
+     "brand": "",
+     "name": "FLASH SALE SKIN1004 - Madagascar Centella Tea-Trica Relaxing Mask US$ 1.99 US$ 4.90 204 59% OFF # 16 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/skin1004-madagascar-centella-tea-trica-relaxing-mask-24ml-x-1-sheet/info.html/pid.1133320125"
+    },
+    {
+     "rank": 17,
+     "brand": "",
+     "name": "Beauty of Joseon - Centella Asiatica Calming Mask US$ 1.75 US$ 2.50 2,197 30% OFF # 17 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/beauty-of-joseon-centella-asiatica-calming-mask-25ml-x-1-pc/info.html/pid.1087081998"
+    },
+    {
+     "rank": 18,
+     "brand": "",
+     "name": "medicube - Collagen Lifting Mask Bundle Set US$ 14.70 US$ 30.00 51% OFF # 18 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/medicube-collagen-lifting-mask-bundle-set-27g-x-5-sheets/info.html/pid.1130787361"
+    },
+    {
+     "rank": 19,
+     "brand": "",
+     "name": "medicube - Deep Vita C Glutathione Brightening Mask US$ 3.00 US$ 6.00 318 50% OFF # 19 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/medicube-deep-vita-c-glutathione-brightening-mask-20g/info.html/pid.1132297956"
+    },
+    {
+     "rank": 20,
+     "brand": "",
+     "name": "SKIN1004 - Madagascar Centella Poremizing Clarifying Mask US$ 1.99 US$ 4.10 558 51% OFF # 20 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/skin1004-madagascar-centella-poremizing-clarifying-mask-23ml-x-1-sheet/info.html/pid.1131992176"
+    },
+    {
+     "rank": 21,
+     "brand": "",
+     "name": "Isntree - Onion Newpair Soothing Mask US$ 0.98 US$ 4.90 1,432 80% OFF # 21 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/isntree-onion-newpair-soothing-mask-25g-x-1-sheet/info.html/pid.1132263889"
+    },
+    {
+     "rank": 22,
+     "brand": "",
+     "name": "MOST POPULAR Biodance - Bio-Collagen Real Deep Mask Set US$ 19.00 3,044 # 22 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/biodance-bio-collagen-real-deep-mask-set-34g-x-4-sheets/info.html/pid.1131989391"
+    },
+    {
+     "rank": 23,
+     "brand": "",
+     "name": "ROUND LAB - 1025 Dokdo Hydrating Water Gel Mask US$ 2.25 US$ 4.50 1,167 50% OFF # 23 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/round-lab-1025-dokdo-hydrating-water-gel-mask-30ml-x-1-sheet/info.html/pid.1123980124"
+    },
+    {
+     "rank": 24,
+     "brand": "",
+     "name": "Price Drop KSECRET - SEOUL 1988 Retinal Active Shot Mask Sheet : Retinal Liposome + Calendula Flower US$ 0.98 US$ 4.60 45 78% OFF # 24 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/ksecret-seoul-1988-retinal-active-shot-mask-sheet-retinal-liposome/info.html/pid.1138034138"
+    },
+    {
+     "rank": 25,
+     "brand": "",
+     "name": "SKIN1004 - Madagascar Centella Tone Brightening Glow Mask US$ 1.99 US$ 4.90 249 59% OFF # 25 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/skin1004-madagascar-centella-tone-brightening-glow-mask-25ml-x-1-sheet/info.html/pid.1131992179"
+    },
+    {
+     "rank": 27,
+     "brand": "",
+     "name": "Abib - Collagen Gel Mask - 3 Types US$ 4.00 US$ 6.00 1,673 33% OFF # 27 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/abib-collagen-gel-mask-3-types-heartleaf-jelly/info.html/pid.1115954507"
+    },
+    {
+     "rank": 28,
+     "brand": "",
+     "name": "medicube - PDRN Pink Vita Coating Mask US$ 3.00 US$ 5.00 1,111 40% OFF # 28 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/medicube-pdrn-pink-vita-coating-mask-22g-x-1-sheet/info.html/pid.1137487197"
+    },
+    {
+     "rank": 29,
+     "brand": "",
+     "name": "APLB - Glutathione Niacinamide Sheet Mask Bundle Set US$ 6.37 US$ 10.80 41% OFF # 29 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/aplb-glutathione-niacinamide-sheet-mask-bundle-set-25ml-x-5-sheets/info.html/pid.1132528517"
+    },
+    {
+     "rank": 30,
+     "brand": "",
+     "name": "Ishizawa-Lab - Keana Rice Mask US$ 10.08 US$ 12.60 1,408 20% OFF # 30 jp-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/ishizawa-lab-keana-rice-mask-10-pcs/info.html/pid.1057506174"
+    },
+    {
+     "rank": 31,
+     "brand": "",
+     "name": "MISSHA - Airy Fit Sheet Mask - 13 Types US$ 2.00 US$ 3.40 793 41% OFF # 31 kr-flag",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/missha-airy-fit-sheet-mask-13-types-19g/info.html/pid.1066278396"
+    }
+   ]
+  },
+  {
+   "id": "stylevana",
+   "name": "Stylevana Sheet Masks 인기 상품",
+   "platform": true,
+   "scope": "글로벌 · Stylevana > Skincare > Masks > Sheet Masks",
+   "basis": "시트마스크 카테고리 상품 노출 순서 (Best Sellers 표시 여부 병기)",
+   "collected": true,
+   "fetched": null,
+   "status": "수집 실패: HTTP Error 403: Forbidden",
+   "items": []
   },
   {
    "name": "ODM·제조사 뉴스 언급 순위 (최근 30일 기사 제목 기준)",

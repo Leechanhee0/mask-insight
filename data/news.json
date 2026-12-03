@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:26+09:00",
+ "updated": "2026-12-03T10:29+09:00",
  "items": [
   {
    "title": "다이소·면세점 판촉 강화하는 김정문알로에…‘큐어’ 고객층 넓힐까",
@@ -2625,7 +2625,8 @@
    "published": "2026-11-18T17:00+09:00",
    "id": "ec0f50477d14",
    "categories": [
-    "mask"
+    "mask",
+    "competitor"
    ],
    "first_seen": "2026-12-02T11:33+09:00",
    "keywords": [
@@ -3058,7 +3059,8 @@
    "published": "2026-11-18T08:15+09:00",
    "id": "6e3729e017b4",
    "categories": [
-    "competitor"
+    "competitor",
+    "mask"
    ],
    "first_seen": "2026-12-03T10:26+09:00",
    "keywords": [
