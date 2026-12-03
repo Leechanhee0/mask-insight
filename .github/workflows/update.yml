@@ -36,5 +36,13 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
+          mkdir -p /tmp/mask-insight-generated
+          cp -a data/. /tmp/mask-insight-generated/
+          git fetch origin main
+          git reset --hard origin/main
+          cp -a /tmp/mask-insight-generated/. data/
           git add data
-          git diff --cached --quiet || (git commit -m "자동 갱신 $(date -u +%F\ %H:%M)" && git pull --rebase origin main && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "자동 갱신 $(date -u +%F\ %H:%M)"
+            git push origin HEAD:main
+          fi
