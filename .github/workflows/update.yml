@@ -1,4 +1,7 @@
 name: 뉴스 자동 갱신
+concurrency:
+  group: mask-insight-ranking-refresh
+  cancel-in-progress: false
 on:
   push:
     paths:
@@ -33,5 +36,6 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
+          git pull --rebase origin main
           git add data
-          git diff --cached --quiet || (git commit -m "자동 갱신 $(date -u +%F\ %H:%M)" && git pull --rebase origin main && git push)
+          git diff --cached --quiet || (git commit -m "자동 갱신 $(date -u +%F\ %H:%M)" && git push)
