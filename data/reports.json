@@ -4,32 +4,366 @@
    "id": "2026-W48",
    "title": "마스크팩 시장 트렌드 · 제닉 ODM 영업 인사이트 (11/23 ~ 11/29)",
    "period": "11/23 ~ 11/29",
-   "lead": "지난주 기사 72건 · 제형 신호: 시트마스크 1건, 아이패치 1건, 하이드로겔 1건 · 성분 신호: 펩타이드 2건, 세라마이드 1건, 콜라겐 1건",
+   "lead": "지난주 기사 72건 · 자동 수집 3개 채널 상위 상품 30개 분석 · 반복 키워드: 시트마스크, 콜라겐, 보습·수분, PDRN",
    "ai": false,
    "generated": "2026-12-03T10:26+09:00",
    "sections": [
     {
-     "h": "1) 글로벌 마스크팩 상품 랭킹",
+     "h": "1) 쇼핑몰별 마스크팩 상위 상품",
      "type": "table",
      "cols": [
+      "채널",
       "현재 순위",
       "상품명",
-      "직전 수집 순위",
+      "직전 순위",
       "변동"
      ],
      "rows": [
       [
-       "-",
-       "검증된 Amazon 마스크 카테고리 순위가 아직 없습니다.",
-       "-",
-       "-"
+       "Amazon US 마스크팩 베스트셀러",
+       1,
+       "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gi",
+       1,
+       "유지"
+      ],
+      [
+       "Amazon US 마스크팩 베스트셀러",
+       2,
+       "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydra",
+       2,
+       "유지"
+      ],
+      [
+       "Amazon US 마스크팩 베스트셀러",
+       3,
+       "medicube Wrapping Mask Collagen - Overnight Peel Off Facial Mask | Elasticity & Hydration Care, Reduces Sagging & Dullness -",
+       3,
+       "유지"
+      ],
+      [
+       "Amazon US 마스크팩 베스트셀러",
+       4,
+       "COSRX PDRN Exosome Korean Face Mask for Glass Skin, Peel off, 1.69 Fl Oz | Skinplaning Glaze Mask, Collagen Overnight Wrappin",
+       4,
+       "유지"
+      ],
+      [
+       "Amazon US 마스크팩 베스트셀러",
+       5,
+       "MEDIHEAL Rose PDRN Essential Face Sheet Mask, Healthy Glow (10ea) | with Adenosine, Ceramide | For Tightened Pores & Glowing",
+       5,
+       "유지"
+      ],
+      [
+       "Amazon US 마스크팩 베스트셀러",
+       6,
+       "medicube PDRN Pink Peptide Ampoule Sheet Mask 6EA | Sheet Mask for Uneven Skin Tone Care, Glow & Hydration - Korean Skincare,",
+       6,
+       "유지"
+      ],
+      [
+       "Amazon US 마스크팩 베스트셀러",
+       7,
+       "SpaLife Beauty Holiday Treats Christmas Face Mask Bundle | Korean Facial Mask | Hydrating, Soothing and Moisturizing Sheet Ma",
+       7,
+       "유지"
+      ],
+      [
+       "Amazon US 마스크팩 베스트셀러",
+       8,
+       "ZealSea Natural Face Mask Skincare for Women & Girls Kids, Spa Party Gifts | Self-Care Before Makeup, After School, at Teen S",
+       8,
+       "유지"
+      ],
+      [
+       "Amazon US 마스크팩 베스트셀러",
+       9,
+       "SUNGBOON EDITOR Deep Collagen Overnight Mask, Hydrating, Wrinkle care, 4ea | 2.16M PPB Collagen, 9 Peptides, Overnight Hydrat",
+       9,
+       "유지"
+      ],
+      [
+       "Amazon US 마스크팩 베스트셀러",
+       10,
+       "Celavi Korean Face Mask Sheet Set, Facial Spa Masks for Women, 12 Pack | 12 Korean skin care sheet masks, 12 hydrating essenc",
+       10,
+       "유지"
+      ],
+      [
+       "YesStyle Sheet Masks 베스트셀러",
+       1,
+       "My Fit Sheet Mask - 7 Types",
+       1,
+       "유지"
+      ],
+      [
+       "YesStyle Sheet Masks 베스트셀러",
+       2,
+       "Glutathione Niacinamide Sheet Mask",
+       2,
+       "유지"
+      ],
+      [
+       "YesStyle Sheet Masks 베스트셀러",
+       3,
+       "Collagen Lifting Mask",
+       3,
+       "유지"
+      ],
+      [
+       "YesStyle Sheet Masks 베스트셀러",
+       4,
+       "Collagen EGF Peptide Sheet Mask",
+       4,
+       "유지"
+      ],
+      [
+       "YesStyle Sheet Masks 베스트셀러",
+       5,
+       "Retinol Vitamin C Vitamin E Sheet Mask",
+       5,
+       "유지"
+      ],
+      [
+       "YesStyle Sheet Masks 베스트셀러",
+       6,
+       "PDRN Pink Collagen Gel Mask Set",
+       6,
+       "유지"
+      ],
+      [
+       "YesStyle Sheet Masks 베스트셀러",
+       7,
+       "Tranexamic Acid Niacinamide Sheet Mask",
+       7,
+       "유지"
+      ],
+      [
+       "YesStyle Sheet Masks 베스트셀러",
+       8,
+       "Madagascar Centella Watergel Sheet Ampoule Mask",
+       8,
+       "유지"
+      ],
+      [
+       "YesStyle Sheet Masks 베스트셀러",
+       9,
+       "Zero Pore Cooling Mask",
+       9,
+       "유지"
+      ],
+      [
+       "YesStyle Sheet Masks 베스트셀러",
+       10,
+       "Mugwort Calming Mask",
+       10,
+       "유지"
+      ],
+      [
+       "화해 마스크/팩 급상승 랭킹",
+       1,
+       "릴리프 하이드레이션 라이트 마스크 25ml (5매입)",
+       1,
+       "유지"
+      ],
+      [
+       "화해 마스크/팩 급상승 랭킹",
+       2,
+       "[임박특가] 다이브인 모델링 팩 리필 기획 (5매) (사용기한 2027-09-29)",
+       2,
+       "유지"
+      ],
+      [
+       "화해 마스크/팩 급상승 랭킹",
+       3,
+       "피디알엔 히알루론산 캡슐 100 세럼 마스크 10매",
+       3,
+       "유지"
+      ],
+      [
+       "화해 마스크/팩 급상승 랭킹",
+       4,
+       "[only화해] 진정약초 모델링팩 330g 기획 (+보습앰플 100ml +팩도구세트)",
+       4,
+       "유지"
+      ],
+      [
+       "화해 마스크/팩 급상승 랭킹",
+       5,
+       "[only화해] 올리브 시카 카밍 앰플 마스크 20매 기획 (+핑크 마스크 2매 증정)",
+       5,
+       "유지"
+      ],
+      [
+       "화해 마스크/팩 급상승 랭킹",
+       6,
+       "1번 시카 갈아만든 초록패드 70매",
+       6,
+       "유지"
+      ],
+      [
+       "화해 마스크/팩 급상승 랭킹",
+       7,
+       "티트리 트러블 진정 패드 리필 기획 세트 200매 (+패드 10매 증정)",
+       7,
+       "유지"
+      ],
+      [
+       "화해 마스크/팩 급상승 랭킹",
+       8,
+       "다이브인 저분자 히알루론산 멀티패드 160ml 80매 (2개묶음)",
+       8,
+       "유지"
+      ],
+      [
+       "화해 마스크/팩 급상승 랭킹",
+       10,
+       "[클리어런스 특가 / 유통기한 27.11.11까지] 화이트 글로우 앰플 마스크 10매",
+       10,
+       "유지"
+      ],
+      [
+       "화해 마스크/팩 급상승 랭킹",
+       11,
+       "[only화해][NEW]다이브인 히알루론산 마스크 30매 기획(+세럼10ml+마스크2매)",
+       11,
+       "유지"
       ]
      ]
     },
     {
-     "h": "랭킹 수집 기준",
+     "h": "수집 기준",
      "type": "text",
-     "text": "이번 주에는 비교 가능한 자동 수집 상품 랭킹이 없습니다. 순위 데이터가 확보되기 전까지 상품 순위나 판매량을 추정하지 않습니다."
+     "text": "채널별 최신 성공 수집 시점 — Amazon US 마스크팩 베스트셀러: 2026-12-03T10:40+09:00 · YesStyle Sheet Masks 베스트셀러: 2026-12-03T10:40+09:00 · 화해 마스크/팩 급상승 랭킹: 2026-12-03T10:40+09:00. 각 채널의 카테고리/정렬 기준이 달라 채널 간 순위를 직접 비교하지 않습니다. 순위는 판매 수량이나 매출액이 아닙니다."
+    },
+    {
+     "h": "2) 상위 상품에서 반복되는 특징",
+     "type": "table",
+     "cols": [
+      "구분",
+      "반복 키워드",
+      "상위 상품 포함",
+      "확인 채널"
+     ],
+     "rows": [
+      [
+       "성분",
+       "PDRN",
+       "6/30개",
+       "Amazon US 마스크팩 베스트셀러, YesStyle Sheet Masks 베스트셀러, 화해 마스크/팩 급상승 랭킹"
+      ],
+      [
+       "성분",
+       "콜라겐",
+       "8/30개",
+       "Amazon US 마스크팩 베스트셀러, YesStyle Sheet Masks 베스트셀러"
+      ],
+      [
+       "성분",
+       "펩타이드",
+       "3/30개",
+       "Amazon US 마스크팩 베스트셀러, YesStyle Sheet Masks 베스트셀러"
+      ],
+      [
+       "성분",
+       "엑소좀",
+       "1/30개",
+       "Amazon US 마스크팩 베스트셀러"
+      ],
+      [
+       "성분",
+       "히알루론산",
+       "3/30개",
+       "화해 마스크/팩 급상승 랭킹"
+      ],
+      [
+       "성분",
+       "세라마이드",
+       "1/30개",
+       "Amazon US 마스크팩 베스트셀러"
+      ],
+      [
+       "성분",
+       "글루타치온",
+       "1/30개",
+       "YesStyle Sheet Masks 베스트셀러"
+      ],
+      [
+       "성분",
+       "시카·병풀",
+       "3/30개",
+       "YesStyle Sheet Masks 베스트셀러, 화해 마스크/팩 급상승 랭킹"
+      ],
+      [
+       "성분",
+       "레티놀·레티날",
+       "1/30개",
+       "YesStyle Sheet Masks 베스트셀러"
+      ],
+      [
+       "제형",
+       "하이드로겔·젤",
+       "3/30개",
+       "Amazon US 마스크팩 베스트셀러, YesStyle Sheet Masks 베스트셀러"
+      ],
+      [
+       "제형",
+       "시트마스크",
+       "13/30개",
+       "Amazon US 마스크팩 베스트셀러, YesStyle Sheet Masks 베스트셀러"
+      ],
+      [
+       "제형",
+       "래핑·필오프",
+       "2/30개",
+       "Amazon US 마스크팩 베스트셀러"
+      ],
+      [
+       "제형",
+       "모델링",
+       "2/30개",
+       "화해 마스크/팩 급상승 랭킹"
+      ],
+      [
+       "사용 방식",
+       "슬리핑·오버나이트",
+       "5/30개",
+       "Amazon US 마스크팩 베스트셀러"
+      ],
+      [
+       "효능 표현",
+       "보습·수분",
+       "7/30개",
+       "Amazon US 마스크팩 베스트셀러, 화해 마스크/팩 급상승 랭킹"
+      ],
+      [
+       "효능 표현",
+       "탄력·주름",
+       "3/30개",
+       "Amazon US 마스크팩 베스트셀러"
+      ],
+      [
+       "효능 표현",
+       "광채·톤",
+       "5/30개",
+       "Amazon US 마스크팩 베스트셀러"
+      ],
+      [
+       "효능 표현",
+       "모공·피지",
+       "2/30개",
+       "Amazon US 마스크팩 베스트셀러, YesStyle Sheet Masks 베스트셀러"
+      ]
+     ]
+    },
+    {
+     "h": "3) 랭킹 분포가 나타내는 시장 신호",
+     "type": "bullets",
+     "items": [
+      "관찰된 반복 요소: 시트마스크(13개), 콜라겐(8개), 보습·수분(7개), PDRN(6개), 슬리핑·오버나이트(5개). 상품명·수집 설명에 실제로 등장한 표현을 기준으로 집계",
+      "여러 채널·상품에서 같은 성분이나 제형이 반복되면 브랜드들이 해당 콘셉트를 상품 전면에 내세우고 있다는 신호로 볼 수 있음",
+      "상품명 키워드만으로 소비자의 구매 이유나 성분의 실제 함량·효능을 확정할 수 없음. 제품 상세페이지와 전성분으로 후속 확인 필요"
+     ]
     },
     {
      "h": "2) 제형 트렌드",
@@ -239,10 +573,11 @@
      "h": "5) 제닉 ODM 영업 적용 포인트",
      "type": "bullets",
      "items": [
+      "랭킹 벤치마크: 시트마스크(13개 상품), 콜라겐(8개 상품), 보습·수분(7개 상품), PDRN(6개 상품), 슬리핑·오버나이트(5개 상품) 키워드를 활용해 제형·성분 조합 및 고객사 타깃별 제품 콘셉트 검토",
       "제형 제안 검토: 시트마스크(1건), 아이패치(1건), 하이드로겔(1건) 관련 고객사 문의·신제품 동향을 우선 확인",
       "성분 제안 검토: 펩타이드(2건), 세라마이드(1건), 콜라겐(1건) 관련 효능 콘셉트와 원료 수급·안정성 확인",
-      "랭킹 기반 제안은 보류: 검증된 상품 순위가 확보된 뒤 상위 제품의 제형·성분·구성을 비교",
-      "주의: 기사 언급량은 시장 판매량이 아니며, 쇼핑몰 순위도 실제 판매 수량을 공개하지 않는 한 매출 규모로 환산하지 않음"
+      "주의: 기사 언급량은 시장 판매량이 아니며, 쇼핑몰 순위도 실제 판매 수량을 공개하지 않는 한 매출 규모로 환산하지 않음",
+      "제닉 제안 방향: 반복 노출된 제형·성분 조합을 제닉의 하이드로겔 제조 역량 및 구현 가능한 제형과 대조해 차별화 샘플·처방 제안 후보 도출"
      ]
     },
     {
@@ -304,7 +639,7 @@
     {
      "h": "7) 주간 요약",
      "type": "text",
-     "text": "지난주 수집 기사 72건, 전주 97건. 기사 제목 기준 제형 언급은 시트마스크 1건, 아이패치 1건, 하이드로겔 1건, 성분 언급은 펩타이드 2건, 세라마이드 1건, 콜라겐 1건. 마스크 상품 랭킹 데이터 미확보. 제닉 영업에서는 확인된 제형·성분 키워드를 고객사 신제품 기획 및 처방 제안의 가설로 활용하고, 실제 수요는 고객사 문의와 시장 자료로 추가 검증하는 것이 적절합니다."
+     "text": "지난주 수집 기사 72건, 전주 97건. 기사 제목 기준 제형 언급은 시트마스크 1건, 아이패치 1건, 하이드로겔 1건, 성분 언급은 펩타이드 2건, 세라마이드 1건, 콜라겐 1건. 3개 채널에서 상위 상품 30개 확인. 랭킹 상품명에서 반복되는 성분·제형·효능 표현은 시장의 상품 기획 신호로 보고, 고객사 수요와 제품 상세정보로 추가 검증하는 것이 적절합니다."
     }
    ]
   }
