@@ -46,8 +46,13 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 4px;b
 .mainTabs{display:flex;gap:18px;border-bottom:1px solid var(--line);margin-bottom:16px}
 .mt{padding:8px 2px;border:0;background:none;color:var(--sub);font-size:15px;font-weight:600;cursor:pointer;border-bottom:3px solid transparent;font-family:inherit}
 .mt.on{color:var(--ink);border-color:var(--accent)}
-.rk{margin-bottom:16px;overflow:hidden}.rk h3{margin:0;padding:12px 16px;font-size:14px;background:var(--accent-soft)}
-.rk td{padding:8px 16px}
+.rankIntro{padding:11px 14px;margin-bottom:12px}.rankIntro h2{margin:0 0 3px;font-size:13px}.rankIntro small{font-size:12px}
+#rankBox{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+.rk{margin:0;overflow:hidden;min-width:0}.rk summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;align-items:center;gap:10px;min-height:64px}.rk summary::-webkit-details-marker{display:none}
+.rk summary:after{content:'＋';margin-left:auto;color:var(--sub);font-size:16px}.rk[open] summary:after{content:'－'}
+.rk .rankName{font-size:14px;font-weight:700;line-height:1.3}.rk .rankMeta{font-size:11px;color:var(--sub);margin-top:3px}.rk .rankCount{margin-left:auto;white-space:nowrap;font-size:11px;color:var(--sub);background:var(--chip);padding:3px 7px;border-radius:6px}
+.rk .rankBody{padding:0 12px 12px}.rk .rankBody .note{margin:4px 2px;font-size:11px}.rk table{font-size:12px}.rk td{padding:6px 5px}.rk td:first-child{width:30px;color:var(--accent);font-weight:700}
+@media(max-width:640px){#rankBox{grid-template-columns:1fr}.rk summary{min-height:58px}}
 </style>
 <style>
 .rep h2{margin:0 0 4px;font-size:20px}.rep .lead{color:#c2410c;font-weight:600;margin:0 0 12px}.rep h3{margin:18px 0 6px;font-size:15px}
@@ -78,7 +83,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px 4px;b
   <div class="card" id="list"></div>
 </section>
 <section class="page" id="p-rank">
-  <div class="card digest"><h2>랭킹 수집 기준</h2><small>자동 수집과 기준 카테고리가 확인된 쇼핑몰 판매 랭킹만 표시합니다. 뉴스 기사 언급량 순위는 판매 랭킹과 구분해 트렌드 분석에서 참고합니다.</small></div>
+  <div class="card digest rankIntro"><h2>쇼핑몰 판매 랭킹</h2><small>채널을 선택하면 상품 순위와 수집 상태를 확인할 수 있습니다. 뉴스 언급량은 판매 랭킹과 별도로 분석합니다.</small></div>
   <div id="rankBox"></div>
 </section>
 <section class="page" id="p-trend">
@@ -122,7 +127,7 @@ $('#q').oninput=render;$('#period').onchange=render;
  if(d&&d.points&&d.points.length){$('#digest').hidden=false;$('#digestList').innerHTML=d.points.map(p=>`<li>${esc(p)}</li>`).join('');$('#digestNote').textContent='AI가 최근 기사 제목을 바탕으로 요약했습니다.'}
  else{const top=NEWS.items.filter(i=>!i.sample).slice(0,3);if(top.length){$('#digest').hidden=false;$('#digestList').innerHTML=top.map(i=>`<li>${esc(i.title)}</li>`).join('');$('#digestNote').textContent='가장 최근 기사 3건입니다.'}}
  const platformSources=(r&&r.sources?r.sources:[]).filter(s=>s.platform===true);
- $('#rankBox').innerHTML=platformSources.length?platformSources.map(s=>`<div class="card rk"><h3>${esc(s.name)}</h3><p class="note">${esc(s.scope||'공개 베스트셀러 카테고리')}</p>${s.status?`<p class="note" style="color:#b45309">${esc(s.status)}</p>`:''}${s.fetched?`<p class="note">마지막 성공 수집 ${new Date(s.fetched).toLocaleString('ko-KR')}</p>`:''}${s.items&&s.items.length?'':'<p class="note">현재 표시할 검증된 순위가 없습니다. 다음 자동 수집 결과를 기다려 주세요.</p>'}<table>${(s.items||[]).map(i=>`<tr><td width="40"><b>${i.rank}</b></td><td>${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.name)}</a>`:esc(i.name)}<div class="note">${esc(i.brand)} ${esc(i.note)}</div></td></tr>`).join('')}</table></div>`).join(''):`<div class="card empty">현재 자동 수집이 확인된 쇼핑몰 랭킹이 없습니다.</div>`;
+ $('#rankBox').innerHTML=platformSources.length?platformSources.map(s=>{const items=s.items||[],count=items.length;return `<details class="card rk"><summary><div><div class="rankName">${esc(s.name)}</div><div class="rankMeta">${esc(s.scope||'공개 베스트셀러 카테고리')}</div></div><span class="rankCount">${count?count+'개 상품':'수집 대기'}</span></summary><div class="rankBody">${s.status?`<p class="note" style="color:#b45309">${esc(s.status)}</p>`:''}${s.fetched?`<p class="note">마지막 성공 수집 ${new Date(s.fetched).toLocaleString('ko-KR')}</p>`:''}${count?'':'<p class="note">검증된 순위가 없습니다. 다음 자동 수집 결과를 기다려 주세요.</p>'}<table>${items.map(i=>`<tr><td>${i.rank}</td><td>${i.url?`<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.name)}</a>`:esc(i.name)}<div class="note">${esc(i.brand)} ${esc(i.note)}</div></td></tr>`).join('')}</table></div></details>`}).join(''):`<div class="card empty">현재 자동 수집이 확인된 쇼핑몰 랭킹이 없습니다.</div>`;
 
  render();
 })();
