@@ -123,7 +123,11 @@ for source in cfg.get("ranking_sources", []):
             raise RuntimeError("사이트에서 자동 접근을 차단했습니다.")
         items = parse_products(page, final_url, source)
         if len(items) < 3:
-            raise RuntimeError(f"마스크 상품 순위를 3건 이상 확인하지 못했습니다 ({len(items)}건)")
+            debug_parser = AnchorParser()
+            debug_parser.feed(page)
+            host = re.sub(r"^https?://", "", final_url).split("/")[0]
+            samples = [a["href"] for a in debug_parser.rows if host in a["href"] or a["href"].startswith("/")]
+            raise RuntimeError(f"마스크 상품 순위를 3건 이상 확인하지 못했습니다 ({len(items)}건); 링크 샘플={samples[:12]}")
         snapshot = {
             "name": source["name"], "scope": scope,
             "items": items, "fetched": NOW,
