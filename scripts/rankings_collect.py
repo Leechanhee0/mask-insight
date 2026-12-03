@@ -170,8 +170,8 @@ def parse_products(page, base, source):
         title = clean(" ".join(anchor["text"] + anchor["alts"]))
         brand = ""
         if source.get("id") == "yesstyle":
-            title = re.sub(r"\\s+US\\$.*$", "", title).strip()
-            title = re.sub(r"\\s+#\\s*\\d+\\s+.*$", "", title).strip()
+            title = re.sub(r"\s+US\$.*$", "", title).strip()
+            title = re.sub(r"\s+#\s*\d+\s+.*$", "", title).strip()
             if " - " in title:
                 brand, title = title.split(" - ", 1)
         if len(title) < 4:
