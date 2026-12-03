@@ -127,7 +127,20 @@ def hwahae_products(page, base, source):
         for raw in re.findall(r'"item"\s*:\s*\[([0-9,\s]+)\]', page):
             ids.extend(re.findall(r'\d+', raw))
         for product_id in dict.fromkeys(ids):
-            candidates.append((len(candidates) + 1, f"화해 상품 {product_id}", f"https://www.hwahae.co.kr/products/{product_id}"))
+            for detail_url in (f"https://www.hwahae.co.kr/products/{product_id}", f"https://www.hwahae.co.kr/goods/{product_id}"):
+                try:
+                    detail, final_detail_url = fetch(detail_url)
+                    meta = re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:title|title)["\'][^>]+content=["\']([^"\']+)', detail, re.I)
+                    title = clean(meta.group(1)) if meta else ""
+                    if not title:
+                        title_match = re.search(r'<title[^>]*>(.*?)</title>', detail, re.I | re.S)
+                        title = clean(title_match.group(1)) if title_match else ""
+                    if title and not any(block in title.lower() for block in ("access denied", "captcha", "verify")):
+                        title = re.sub(r"\s*[|｜-]\s*화해.*$", "", title).strip()
+                        candidates.append((len(candidates) + 1, title, final_detail_url))
+                        break
+                except Exception:
+                    continue
     keywords = [str(x).lower() for x in source.get("include_keywords", [])]
     out = []
     for position, name, url in sorted(candidates, key=lambda x: x[0]):
