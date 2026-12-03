@@ -230,12 +230,74 @@
       "name": "Amazon US 마스크팩 베스트셀러",
       "enabled": true,
       "platform": true,
-      "scope": "Amazon US · Beauty & Personal Care > Facial Masks",
+      "parser": "amazon",
+      "scope": "미국 · Amazon Beauty > Facial Masks · 마스크 카테고리 베스트셀러",
       "url": "https://www.amazon.com/Best-Sellers-Beauty-Facial-Masks/zgbs/beauty/11061121",
-      "link_pattern": "/dp/([A-Z0-9]{10})",
-      "include_keywords": ["mask", "patch", "hydrogel", "sheet"],
+      "product_link_pattern": "/dp/([A-Z0-9]{10})",
+      "include_keywords": [
+        "mask",
+        "patch",
+        "hydrogel",
+        "sheet"
+      ],
       "limit": 30,
-      "_안내": "미국 아마존의 얼굴 마스크 카테고리 베스트셀러를 자동 수집합니다. 상품 상세 페이지가 아닌 카테고리 순위 기준입니다."
+      "basis": "카테고리 베스트셀러 순위"
+    },
+    {
+      "id": "qoo10_jp",
+      "name": "Qoo10 Japan 뷰티 랭킹",
+      "enabled": true,
+      "platform": true,
+      "parser": "generic",
+      "scope": "일본 · Qoo10 Beauty Ranking 200 · 마스크/패치 상품만 추출",
+      "url": "https://www.qoo10.jp/gmkt.inc/Bestsellers/Default.aspx?g=2",
+      "product_link_pattern": "(?:/g/|goodsno=|goodscode=)([0-9]+)",
+      "include_keywords": [
+        "mask",
+        "patch",
+        "パック",
+        "マスク",
+        "シート",
+        "팩",
+        "마스크",
+        "패치"
+      ],
+      "limit": 30,
+      "basis": "뷰티 전체 랭킹 내 마스크 관련 상품의 원래 순위"
+    },
+    {
+      "id": "yesstyle",
+      "name": "YesStyle Sheet Masks 베스트셀러",
+      "enabled": true,
+      "platform": true,
+      "parser": "generic",
+      "scope": "글로벌 · YesStyle Beauty > Sheet Masks · Bestsellers 정렬",
+      "url": "https://www.yesstyle.com/en/beauty-sheet-masks/list.html/bcc.15562_bpt.46",
+      "product_link_pattern": "pid\\.([0-9]+)",
+      "include_keywords": [
+        "mask",
+        "patch",
+        "sheet"
+      ],
+      "limit": 30,
+      "basis": "시트마스크 카테고리 베스트셀러 정렬 순서"
+    },
+    {
+      "id": "stylevana",
+      "name": "Stylevana Sheet Masks 인기 상품",
+      "enabled": true,
+      "platform": true,
+      "parser": "generic",
+      "scope": "글로벌 · Stylevana > Skincare > Masks > Sheet Masks",
+      "url": "https://www.stylevana.com/en_US/skincare/masks/sheet-masks.html",
+      "product_link_pattern": "/([^/?#]+\\.html)(?:[?#]|$)",
+      "include_keywords": [
+        "mask",
+        "patch",
+        "sheet"
+      ],
+      "limit": 30,
+      "basis": "시트마스크 카테고리 상품 노출 순서 (Best Sellers 표시 여부 병기)"
     }
   ]
 }
