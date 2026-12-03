@@ -1,5 +1,5 @@
 {
- "updated": null,
+ "updated": "2026-12-03T10:27+09:00",
  "sources": [
   {
    "id": "amazon",
@@ -7,9 +7,330 @@
    "platform": true,
    "scope": "Amazon US · Beauty & Personal Care > Facial Masks",
    "collected": true,
-   "fetched": null,
-   "status": "카테고리 변경 완료 · 새 카테고리의 첫 자동 수집 대기 중",
-   "items": []
+   "fetched": "2026-12-03T10:27+09:00",
+   "status": "",
+   "items": [
+    {
+     "rank": 1,
+     "brand": "",
+     "name": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Ko",
+     "note": "",
+     "url": "https://www.amazon.com/Biodance-Bio-Collagen-Tightening-Hydrating-Molecular/dp/B0B2RM68G2/ref=zg_bs_g_11061121_d_sccl_1/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 2,
+     "brand": "",
+     "name": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydration, Firming, Moisturizing & Elasticity Care, Korean S",
+     "note": "",
+     "url": "https://www.amazon.com/medicube-overnight-elasticity-hydrating-moisturizing/dp/B0DGTMR754/ref=zg_bs_g_11061121_d_sccl_2/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 3,
+     "brand": "",
+     "name": "medicube Wrapping Mask Collagen - Overnight Peel Off Facial Mask | Elasticity & Hydration Care, Reduces Sagging & Dullness - Hydrolyzed Collagen For Glowing Skin, Korean Skin Care,",
+     "note": "",
+     "url": "https://www.amazon.com/Medicube-Collagen-Wrapping-Elasticity-Hydration/dp/B0BRMYHMS5/ref=zg_bs_g_11061121_d_sccl_3/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 4,
+     "brand": "",
+     "name": "COSRX PDRN Exosome Korean Face Mask for Glass Skin, Peel off, 1.69 Fl Oz | Skinplaning Glaze Mask, Collagen Overnight Wrapping Mask for Smoother Glowing Skin, Elasticity & Hydratio",
+     "note": "",
+     "url": "https://www.amazon.com/COSRX-Wrapping-Peel-Off-Overnight-Elasticity/dp/B0FWK57DL4/ref=zg_bs_g_11061121_d_sccl_4/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 5,
+     "brand": "",
+     "name": "MEDIHEAL Rose PDRN Essential Face Sheet Mask, Healthy Glow (10ea) | with Adenosine, Ceramide | For Tightened Pores & Glowing Skin | Plastic-Free Vegan Sheet | Korean Skincare",
+     "note": "",
+     "url": "https://www.amazon.com/MEDIHEAL-Essential-Adenosine-Tightened-Plastic-Free/dp/B0DWX8N3ML/ref=zg_bs_g_11061121_d_sccl_5/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 6,
+     "brand": "",
+     "name": "medicube PDRN Pink Peptide Ampoule Sheet Mask 6EA | Sheet Mask for Uneven Skin Tone Care, Glow & Hydration - Korean Skincare, 23ml x 6ea",
+     "note": "",
+     "url": "https://www.amazon.com/medicube-PDRN-Peptide-Ampoule-Sheet/dp/B0G11L8F7C/ref=zg_bs_g_11061121_d_sccl_6/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 7,
+     "brand": "",
+     "name": "SpaLife Beauty Holiday Treats Christmas Face Mask Bundle | Korean Facial Mask | Hydrating, Soothing and Moisturizing Sheet Mask Set | Gifts & Stocking Stuffers for Women | 12 Pack",
+     "note": "",
+     "url": "https://www.amazon.com/SpaLife-Holiday-Treats-Christmas-Assorted/dp/B07V6T5SB1/ref=zg_bs_g_11061121_d_sccl_7/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 8,
+     "brand": "",
+     "name": "ZealSea Natural Face Mask Skincare for Women & Girls Kids, Spa Party Gifts | Self-Care Before Makeup, After School, at Teen Sleepovers & Family Spa Nights - 7-Variety Sheet Mask Se",
+     "note": "",
+     "url": "https://www.amazon.com/ZealSea-Face-Skincare-Self-Care-Sleepovers/dp/B0967HYR5M/ref=zg_bs_g_11061121_d_sccl_8/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 9,
+     "brand": "",
+     "name": "SUNGBOON EDITOR Deep Collagen Overnight Mask, Hydrating, Wrinkle care, 4ea | 2.16M PPB Collagen, 9 Peptides, Overnight Hydration, Elasticity Care, Sensitive Skin, Korean Skincare, ",
+     "note": "",
+     "url": "https://www.amazon.com/SUNGBOON-EDITOR-Anti-Wrinkle-molecular-moisturizing/dp/B0CJFFR574/ref=zg_bs_g_11061121_d_sccl_9/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 10,
+     "brand": "",
+     "name": "Celavi Korean Face Mask Sheet Set, Facial Spa Masks for Women, 12 Pack | 12 Korean skin care sheet masks, 12 hydrating essence formulas. Spa gift for women and teens. Collagen, alo",
+     "note": "",
+     "url": "https://www.amazon.com/Celavi-Korean-Sheet-Facial-Masks/dp/B07FPJHPX1/ref=zg_bs_g_11061121_d_sccl_10/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 11,
+     "brand": "",
+     "name": "medicube Collagen Overnight Wrapping Mask & Jelly Brush for Lasting Glow | Complete Overnight Firming Routine, Smooth, Even Application for Plumping & Glass Glow, Korean Skincare, ",
+     "note": "",
+     "url": "https://www.amazon.com/Medicube-Collagen-Night-Wrapping-Facial/dp/B0D3GSS93N/ref=zg_bs_g_11061121_d_sccl_11/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 12,
+     "brand": "",
+     "name": "medicube Zero Pore Blackhead Mud Mask - Pore Cleansing & Gentle Exfoliating | Clay Mask with AHA BHA PHA, Pore Minimizing & Cooling Care, 3 Min Quick Dry, Korean Skincare, 3.52 oz.",
+     "note": "",
+     "url": "https://www.amazon.com/Medicube-Zero-Pore-Blackhead-Facial/dp/B0D1G7XF9X/ref=zg_bs_g_11061121_d_sccl_12/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 13,
+     "brand": "",
+     "name": "SKINTIFIC Deep Pore Cleansing Blackhead Remover Face Mask Stick, Mud Mask with Natural Alaska Volcano Clay, Gentle Exfoliating, Smoothing Skin, Non-Drying, Skincare Facial Mask",
+     "note": "",
+     "url": "https://www.amazon.com/SKINTIFIC-Volcano-Cleansing-Blackhead-Removal/dp/B0CR926ZJ9/ref=zg_bs_g_11061121_d_sccl_13/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 14,
+     "brand": "",
+     "name": "BYOMA Bio-Collagen Face Mask - Peel-Off Mask for Glass Skin in 20 Minutes | Instant radiance, Visibly Improved Elasticity, Firms, Reduces Appearance of Fine Lines and Wrinkles - Ci",
+     "note": "",
+     "url": "https://www.amazon.com/BYOMA-Bio-Collagen-Radiance-Facial-Mask/dp/B0GC7VD8XV/ref=zg_bs_g_11061121_d_sccl_14/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 15,
+     "brand": "",
+     "name": "SKIN1004 [Hudson's Pick] Poremizing Clay Stick Mask, Pore Care, 0.95 oz | Pore Minimizer with Himalayan Pink Salt & Centella for Excess Oil & Sebum, Travel Size, Korean Skin Care, ",
+     "note": "",
+     "url": "https://www.amazon.com/SKIN1004-Madagascar-Centella-Poremizing-Quick/dp/B0C8Y1TSKZ/ref=zg_bs_g_11061121_d_sccl_15/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 16,
+     "brand": "",
+     "name": "COSRX Advanced Snail Mucin Glass Glow Hydrogel Face Masks Skincare 3 EA | Collagen Face Mask, Travel Essentials & Self Care Gifts for Women, Overnight Face Mask, Korean Skin Care",
+     "note": "",
+     "url": "https://www.amazon.com/COSRX-Advanced-Hydrogel-Essentials-Overnight/dp/B0DM1VTB62/ref=zg_bs_g_11061121_d_sccl_16/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 17,
+     "brand": "",
+     "name": "Quasi Bio-Collagen Face Mask Overnight – Hydrating Korean Sheet Mask – Niacinamide & Low Molecular Collagen – Firming & Smoothing Skincare for All Skin Types – 4 Masks",
+     "note": "",
+     "url": "https://www.amazon.com/Quasi-Bio-Collagen-Face-Mask-Overnight/dp/B0FKCJMB75/ref=zg_bs_g_11061121_d_sccl_17/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 18,
+     "brand": "",
+     "name": "VT COSMETICS CICA Daily Soothing Mask, 30 Sheet | For Sensitive Skin, Centella Asiatica & Triple Hyaluronic Acid, Hydrating Korean Sheet Mask",
+     "note": "",
+     "url": "https://www.amazon.com/VT-COSMETICS-Daily-Soothing-Mask/dp/B083X5R6VR/ref=zg_bs_g_11061121_d_sccl_18/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 19,
+     "brand": "",
+     "name": "QUIA Collagen Overnight Wrapping Mask - Wake Up to Plumper, Firmer Skin | Peel-Off Korean Beauty Mask for Fine Lines and Dull Skin- Improves Elasticity and Hydration- Sensitive Ski",
+     "note": "",
+     "url": "https://www.amazon.com/QUIA-Overnight-Collagen-Wrapping-Mask/dp/B0DXDGDZ1C/ref=zg_bs_g_11061121_d_sccl_19/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 20,
+     "brand": "",
+     "name": "DERMAL Korean Sheet Mask Variety Pack, 24 Unique Collagen Essence Masks | 24 individually wrapped essence masks - collagen, hyaluronic, vitamin, snail, aloe, green tea, pearl, char",
+     "note": "",
+     "url": "https://www.amazon.com/DERMAL-Combo-Pack-Korea-Facial/dp/B0722LVW3B/ref=zg_bs_g_11061121_d_sccl_20/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 21,
+     "brand": "",
+     "name": "Bio-Collagen Facial Mask 8 EA, Hydrating & Soothing Hydrogel Face Mask | Overnight Collagen Face Mask for Glass Skin & Elasticity, Korean Skin Care",
+     "note": "",
+     "url": "https://www.amazon.com/TEAWOO-Rice-Collagen-Overnight-Facial/dp/B0GK1WLZBH/ref=zg_bs_g_11061121_d_sccl_21/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 22,
+     "brand": "",
+     "name": "TONYMOLY I'm Face Sheet Masks - Hydrating & Soothing Korean Skincare",
+     "note": "",
+     "url": "https://www.amazon.com/TONYMOLY-revitalizes-paraben-free-botanical-sensitive/dp/B07RFQBXPW/ref=zg_bs_g_11061121_d_sccl_22/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 23,
+     "brand": "",
+     "name": "Dr.Jart+ Cryo Rubber Cooling Korean Face Mask with Serum Ampoule| Korean Skin Care | Travel Size",
+     "note": "",
+     "url": "https://www.amazon.com/Dr-Jart-Moisturizing-Cooling-Hyaluronic-Peptides/dp/B0FX3BBXYR/ref=zg_bs_g_11061121_d_sccl_23/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 24,
+     "brand": "",
+     "name": "TONYMOLY x Squishmallows Korean Sheet Face Mask Variety 4 Pack, Kids & Teen | Calendula soothes, honey and vitamin C hydrate, lotus and niacinamide brighten, and snail mucin with c",
+     "note": "",
+     "url": "https://www.amazon.com/TONYMOLY-Squishmallows-Hydrating-Hydrate-Skincare/dp/B0DB16WCH3/ref=zg_bs_g_11061121_d_sccl_24/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 25,
+     "brand": "",
+     "name": "Aztec Secret– Indian Healing Clay 16 Oz – Deep Pore Cleansing Facial & Body Mask – The Original 100% Natural Calcium Bentonite Clay – New Version 2",
+     "note": "",
+     "url": "https://www.amazon.com/Aztec-Secret-Cleansing-Original-Bentonite/dp/B081FK6L1G/ref=zg_bs_g_11061121_d_sccl_25/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 26,
+     "brand": "",
+     "name": "14 Pack Fruit Face Masks Skincare for Kids, Sheet Hydrating Facial Mask | Suitable All Skin Types, Bulk Collagen Face Mask for Women Skin Care, Birthday Party Spa Gifts for Teens G",
+     "note": "",
+     "url": "https://www.amazon.com/Skincare-Hydrating-Facial-Collagen-Birthday/dp/B0DXF85NY7/ref=zg_bs_g_11061121_d_sccl_27/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 27,
+     "brand": "",
+     "name": "Caudalie Instant Detox Mask, Pore Minimizing Pink Clay Face Mask | Visibly eliminates excess sebum and visibly tightens pores in as little as 10 minutes for clear-looking, more lum",
+     "note": "",
+     "url": "https://www.amazon.com/Caudalie-Instant-Detox-Clay-Mask/dp/B0CZTXZYKN/ref=zg_bs_g_11061121_d_sccl_28/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 28,
+     "brand": "",
+     "name": "Water Sleeping Mask: Hydrating Korean Overnight Face Mask with Hyaluronic Acid Blend & Niacinamide, for Deep Hydration, Glowing Skin & Barrier Support | Korean Skin Care",
+     "note": "",
+     "url": "https://www.amazon.com/LANEIGE-Water-Sleeping-Mask-Brightening/dp/B0F7ZJQP4K/ref=zg_bs_g_11061121_d_sccl_29/144-6099123-4350421?psc=1"
+    },
+    {
+     "rank": 29,
+     "brand": "",
+     "name": "medicube PDRN Pink Tension Up Sheet Mask - 3-Step Contouring Mask | Full-Face Firming Care with Salmon PDRN, NAD & Caffeine - Korean Skincare, 34g x 4ea, Tightening Band",
+     "note": "",
+     "url": "https://www.amazon.com/medicube-Tension-Sheet-3-Step-Contouring/dp/B0G38HDCJF/ref=zg_bs_g_11061121_d_sccl_30/144-6099123-4350421?psc=1"
+    }
+   ]
+  },
+  {
+   "name": "ODM·제조사 뉴스 언급 순위 (최근 30일 기사 제목 기준)",
+   "auto": true,
+   "items": [
+    {
+     "rank": 1,
+     "brand": "",
+     "name": "코스맥스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ZZ1dfNEMyVDNzQWJHYW9RZnJVeWlXREVQamVqRmJPX054VWpYVGlwNVZXMWo2RHN4bnVzdFpsanIxMnlWVWFTaW1SZE5jNnBDUFdyeHo3Wm9Ka0Y4Yy1LWNIBYEFVX3lxTE5ZZ1dfNEMyVDNzQWJHYW9RZnJVeWlXREVQamVqRmJPX054VWpYVGlwNVZXMWo2RHN4bnVzdFpsanIxMnlWVWFTaW1SZE5jNnBDUFdyeHo3Wm9Ka0Y4Yy1LWA?oc=5",
+     "note": "30일 50건 · 7일 7건 — 최신: 코스맥스, 로레알 북아시아 '지속가능성 최우수 협력사' 선정"
+    },
+    {
+     "rank": 2,
+     "brand": "",
+     "name": "한국콜마",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HZnppTmRCdUlMMkh3UFpzRm1kOVBETmdlOXRHTURvUFBlOVB6aFNhZ2tMU0VGa2FKelN3UTlVNHlsa25ib3lXSU1UbEFYTTJfMWx6aA?oc=5",
+     "note": "30일 37건 · 7일 9건 — 최신: [현장] ‘K뷰티 산실’ 찾은 오유경 식약처장…한국콜마 “해외 인증 지원 필요”"
+    },
+    {
+     "rank": 3,
+     "brand": "",
+     "name": "코스메카코리아",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01a1g2X3psblVIbkpfMnlIYW1iZ1I0M2FvS2JXZXZ0Q0ZKVENiVDVOcXl0TVp0cDBST21Dd3BGd3dZbmZtTU9MODJmUkozbDNxajNoZlNzTC1oRTF5MmVpVDhtaDZjSUlwczl1VTRuUQ?oc=5",
+     "note": "30일 21건 · 7일 2건 — 최신: “주문 몰렸는데 이익률 ‘뚝’…코스메카코리아, 외주 재작업·원가 부담에 발목”"
+    },
+    {
+     "rank": 4,
+     "brand": "",
+     "name": "다이소",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QVC13YUFOS1dFeVZvUFB0RVZDMnlGaDRiaWJHeWt2S0VleWJCa09aMjNWMEVZZnFmbmNUc096a2Nnb09nbmowUlB0OFJvZ1Z1bC0zcWozOGxHTUtMb0Q2SVBrU2lkMjFRTDZwYw?oc=5",
+     "note": "30일 7건 · 7일 1건 — 최신: 다이소·면세점 판촉 강화하는 김정문알로에…‘큐어’ 고객층 넓힐까"
+    },
+    {
+     "rank": 5,
+     "brand": "",
+     "name": "제닉",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01RzJ3bzI1MTVmWmdhOHRpblRhRlJNR1RHSl8zX3FrVVVSQ2NYSEc4c25BYlBrWnBPSGI5VzdEQUROb1A1UjhTdU8tMDlhYlFJYXc?oc=5",
+     "note": "30일 6건 · 7일 0건 — 최신: [MK 골든크로스 돌파종목 : 제닉(123330) & 에이피알(278470)]"
+    },
+    {
+     "rank": 6,
+     "brand": "",
+     "name": "씨앤씨인터내셔널",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBicmFjYzM1TDlMZC1EUlVua2pXNFFZVUxKRmJTRHVobktxQWJrNVZndWpRWlliaDBQYjJ0S0VCX09HdzVUS1pfLXEwaFAzVUVhd2V4elRhUmpLR3Y3?oc=5",
+     "note": "30일 4건 · 7일 1건 — 최신: [장중수급포착] 씨앤씨인터내셔널, 외국인 5일 연속 순매수행진... 주가 +1.72%"
+    },
+    {
+     "rank": 7,
+     "brand": "",
+     "name": "에이피알",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RNEJocExDeWRHX3FYNV93cWlSeklQX3ZYZVg5ZllZOGFoOFRhVU9XYWJ0d2Vhd1pnMmZ1UUdSNFhmR3JXLW9USThhOXVCem9udkxuUWJ2am1INlJTeUJQUkRKOG52MWVRekpzTnFUdVhtR0pmbFE?oc=5",
+     "note": "30일 2건 · 7일 1건 — 최신: 매입 규모도 확대에도 지급 원칙은 그대로··· 에이피알, 협력사 상생 지속"
+    },
+    {
+     "rank": 8,
+     "brand": "",
+     "name": "CJ올리브영",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhbG8tMThWWEp5bFVkY3YzckVjX1lQQjU1ZFpveDBuRkZPZk0xOHVRQ21ZamZnTWhNOVd4ZE9ZX1AwREEzZEpFY1E2cE9kWkMzU3c?oc=5",
+     "note": "30일 1건 · 7일 1건 — 최신: CJ올리브영, '2026 올리브영 어워즈' 발표…올해 마지막 '올영세일'"
+    },
+    {
+     "rank": 9,
+     "brand": "",
+     "name": "한국화장품제조",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90aW94OEs0Qnp1OURMTVM5VU1vNTZNY1FkVm9saGsxMUdMa1ZwbWpvQVlfTGdxbzhKUjgzanFSS19EcmtrQXdsaGdLV3FlNUFnUXhWZkRIenNHV3RwdUo5M2pDTVplVUY0Znc?oc=5",
+     "note": "30일 1건 · 7일 0건 — 최신: 주가로 읽는 K-뷰티 ODM: 코스메카코리아 '강세'...한국화장품제조·제닉 '주목'"
+    }
+   ]
+  },
+  {
+   "name": "마스크팩 브랜드 뉴스 언급 순위 (최근 30일 기사 제목 기준)",
+   "auto": true,
+   "items": [
+    {
+     "rank": 1,
+     "brand": "",
+     "name": "바이오던스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hSzNPdHE5R2sxZVh2VzY3cjlKaWtHUmZtejNFRUstYktSdVVKNWNkWEhiUkMybmdMMUlGRU9uZXZFQVdsLXlWVGVBLUFLSmgzQXpMMzg2X2szb081T0ZJaDVxZUt3TUFs?oc=5",
+     "note": "30일 5건 · 7일 5건 — 최신: 바이오던스, 올리브영 어워즈 마스크팩 부문 3년 연속 수상"
+    },
+    {
+     "rank": 2,
+     "brand": "",
+     "name": "닥터지",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10YVZMUzhnUFczRGMzX3h4WnFaRUlDbVByZnNiVllJNVV0M0hwUW0xam5xZVJTNEpwdTFQcm9oSXcyMkxERlhZZGxXcW9OWEhIVjA0czhBc01jSDZ4OFh1SUJadkh4Rm9B?oc=5",
+     "note": "30일 4건 · 7일 4건 — 최신: 닥터지, ‘블랙 스네일’ 라인업 확대"
+    },
+    {
+     "rank": 3,
+     "brand": "",
+     "name": "토리든",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VaXQ5VGlPOXdhU040dWxSQ3dpRmIwMXF1R25sMGtuNzBWOGlrLTVTUDc2cVNUekcwNGlPcUl1eHMxcmFyU3c0WDBYZEllZjJLdG9EZkxYZm5xbTg2MnfSAWNBVV95cUxPSlZ6RURtWVVIZ29VOWpzbWx2bGVxc2hSMGU2a0UxTDJOVUtZcU9wSVlucW5Rd2wtNHRDNnNYYXp1ZkYtb2gwcUdlX1lNWC1icHJWczBUdUxRc3ZTZnVBS3RlQ2c?oc=5",
+     "note": "30일 1건 · 7일 1건 — 최신: 토리든, 2026 올리브영 어워즈 4개 부문 석권"
+    },
+    {
+     "rank": 4,
+     "brand": "",
+     "name": "마녀공장",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYVMzMDJ2eXg2NndsWW5zNWwyWGJoRGdPNUoyTlZoQWRxejZ2YjFHbnZoLUVaODc3X0lJR3BRLVdMVlpsem53WFJkZDNOamljS3BQcHJMMEZ6MUZVajYySzVXQUZMNUlSUFRicVFFSkhlV3BsNXp3SEFHNjhPV1cyWmVkWG12eU1fN3Jv?oc=5",
+     "note": "30일 1건 · 7일 0건 — 최신: 마녀공장, 퓨어 소이빈 클렌징 오일 '올리브영 어워즈' 8년 연속 수상"
+    },
+    {
+     "rank": 5,
+     "brand": "",
+     "name": "아누아",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IRGtsNXJGVlJ0V2JIVGFkbHM1Y184VWpReGpPb0xvYUhWREswcVVjbXIxMlVaWVZ5aktpVExPb2x4amt1NklKS3g3THdiQ1ZhVmtnWmlpV3J6dUstdkUyZ2JKZFA4T3c?oc=5",
+     "note": "30일 1건 · 7일 0건 — 최신: 아누아, 日 ‘앳코스메 베스트 코스메 어워드 2026’ 7관왕… 한국 최초 연간 세럼 부문 1위"
+    },
+    {
+     "rank": 6,
+     "brand": "",
+     "name": "리쥬란",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BOTFkUkp4M19WWWQ0VnQxcXRRQjZjOW9IYWZqSFdRbDVibm5QcWR1MUJ4bUNKUFVHZVg4bkVtQW9ycGtvajNVc1lmeWFnc2g4NFdtZ2xhaEVZVjNja1BYNmxSbkZuVllJZWZIYnRuV1YwUQ?oc=5",
+     "note": "30일 1건 · 7일 0건 — 최신: 파마리서치, 리쥬란 코스메틱 美 현지생산 내년 초 가동"
+    }
+   ]
   }
  ]
 }
