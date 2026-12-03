@@ -65,230 +65,74 @@ def rank_key(item):
     match = re.search(r"/dp/([A-Z0-9]{10})", item.get("url", ""), re.I)
     return match.group(1).upper() if match else norm(item.get("name", ""))
 
-# 1) 채널별 최신 상품 랭킹과 직전 수집 대비 변화
-# 같은 채널의 성공 스냅샷끼리만 비교하며, 순위는 판매 수량/매출액으로 해석하지 않습니다.
+# 랭킹은 시장 패턴 파악에만 활용하며, 순위표는 랭킹 탭에서 확인합니다.
 snapshots = [s for s in history.get("snapshots", []) if s.get("items")]
-by_source = {}
-for snap in snapshots:
+latest_by_source, top_products = {}, []
+for snap in sorted(snapshots, key=lambda s: s.get("fetched", "")):
     sid = snap.get("source_id") or snap.get("name") or "unknown"
-    by_source.setdefault(sid, []).append(snap)
+    latest_by_source[sid] = snap
+for sid, snap in latest_by_source.items():
+    for p in sorted(snap.get("items", []), key=lambda x: x.get("rank", 999))[:10]:
+        top_products.append({"source": snap.get("name") or sid, **p})
 
-latest_by_source = {}
-prior_by_source = {}
-rank_rows = []
-rank_movers = []
-top_products = []
-for sid, group in by_source.items():
-    group.sort(key=lambda s: s.get("fetched", ""))
-    latest = group[-1]
-    prior = group[-2] if len(group) > 1 else None
-    latest_by_source[sid] = latest
-    prior_by_source[sid] = prior
-    old_positions = {rank_key(p): p.get("rank") for p in (prior or {}).get("items", [])}
-    source_name = latest.get("name") or sid
-    for product in sorted(latest.get("items", []), key=lambda p: p.get("rank", 999))[:10]:
-        key = rank_key(product)
-        old_rank = old_positions.get(key)
-        new_rank = product.get("rank")
-        if old_rank is None:
-            movement = "신규/이력 없음"
-        else:
-            delta = old_rank - new_rank
-            movement = f"▲ {delta}" if delta > 0 else (f"▼ {abs(delta)}" if delta < 0 else "유지")
-            if delta:
-                rank_movers.append((delta, source_name, product.get("name", ""), old_rank, new_rank))
-        rank_rows.append([source_name, new_rank, product.get("name", ""), old_rank if old_rank is not None else "-", movement])
-        top_products.append({"source": source_name, **product})
+feature_terms = {
+    "콜라겐": ["collagen", "콜라겐"], "PDRN": ["PDRN"], "펩타이드": ["peptide", "펩타이드"],
+    "하이드로겔·젤": ["hydrogel", "hydro gel", "jelly gel", "gel mask", "하이드로겔"],
+    "시트마스크": ["sheet mask", "sheet-mask", "시트마스크", "시트 마스크"],
+    "슬리핑·오버나이트": ["overnight", "sleeping mask", "슬리핑"],
+    "보습·수분": ["hydrating", "hydration", "moisture", "보습", "수분"],
+}
+feature_counts = {}
+for label, terms in feature_terms.items():
+    feature_counts[label] = sum(1 for p in top_products if any(t.lower() in f"{p.get('name','')} {p.get('note','')}".lower() for t in terms))
 
-if rank_rows:
-    sections = [{
-        "h": "1) 쇼핑몰별 마스크팩 상위 상품",
-        "type": "table",
-        "cols": ["채널", "현재 순위", "상품명", "직전 순위", "변동"],
-        "rows": rank_rows
-    }]
-    source_notes = [
-        f"{s.get('name') or sid}: {s.get('fetched', '수집일 미상')}"
-        for sid, s in latest_by_source.items()
-    ]
-    sections.append({
-        "h": "수집 기준",
-        "type": "text",
-        "text": "채널별 최신 성공 수집 시점 — " + " · ".join(source_notes) +
-                ". 각 채널의 카테고리/정렬 기준이 달라 채널 간 순위를 직접 비교하지 않습니다. 순위는 판매 수량이나 매출액이 아닙니다."
-    })
-else:
-    sections = [{
-        "h": "1) 쇼핑몰별 마스크팩 상위 상품",
-        "type": "text",
-        "text": "현재 확인된 자동 수집 랭킹 스냅샷이 없습니다. 수집이 확인된 채널부터 순위 분석에 반영합니다."
-    }]
+recent_cutoff = now - timedelta(days=30)
+recent_items = [x for x in items if when(x) and recent_cutoff <= when(x) <= now]
+recent_items.sort(key=when, reverse=True)
+def find_articles(terms, limit=4):
+    found = []
+    for item in recent_items:
+        if contains_any(item.get("title", ""), terms):
+            found.append(item)
+        if len(found) >= limit:
+            break
+    return found
 
-# 1-A) 상품명/설명에 실제 표시된 키워드의 반복 패턴을 집계합니다.
-rank_features = [
-    ("성분", "PDRN", ["PDRN", "피디알엔"]),
-    ("성분", "콜라겐", ["collagen", "콜라겐"]),
-    ("성분", "펩타이드", ["peptide", "펩타이드"]),
-    ("성분", "엑소좀", ["exosome", "엑소좀"]),
-    ("성분", "히알루론산", ["hyaluronic", "히알루론산"]),
-    ("성분", "세라마이드", ["ceramide", "세라마이드"]),
-    ("성분", "글루타치온", ["glutathione", "글루타치온"]),
-    ("성분", "시카·병풀", ["centella", "cica", "시카", "병풀"]),
-    ("성분", "레티놀·레티날", ["retinol", "retinal", "레티놀", "레티날"]),
-    ("제형", "하이드로겔·젤", ["hydrogel", "hydro gel", "jelly gel", "gel mask", "하이드로겔", "젤 마스크"]),
-    ("제형", "시트마스크", ["sheet mask", "sheet-mask", "시트 마스크", "시트마스크"]),
-    ("제형", "래핑·필오프", ["wrapping mask", "peel-off", "peel off", "래핑", "필오프"]),
-    ("제형", "모델링", ["modeling mask", "modeling pack", "모델링"]),
-    ("제형", "클레이·머드", ["clay mask", "mud mask", "clay stick", "클레이", "머드"]),
-    ("사용 방식", "슬리핑·오버나이트", ["overnight", "sleeping mask", "슬리핑", "오버나이트"]),
-    ("효능 표현", "보습·수분", ["hydrating", "hydration", "moisturizing", "moisture", "수분", "보습"]),
-    ("효능 표현", "탄력·주름", ["firming", "elasticity", "plumping", "wrinkle", "탄력", "주름"]),
-    ("효능 표현", "광채·톤", ["glow", "brightening", "radiance", "glass skin", "광채", "브라이트닝"]),
-    ("효능 표현", "모공·피지", ["pore", "blackhead", "sebum", "모공", "피지"]),
+capacity_articles = find_articles(["증설", "생산능력", "생산라인", "주문", "수주", "가동률", "공급", "공장", "수율", "납기"])
+global_articles = find_articles(["수출", "북미", "미국", "유럽", "일본", "글로벌", "해외", "아마존"])
+regulatory_articles = find_articles(["규제", "인증", "안전성", "관세", "표시", "광고", "통관", "평가"])
+
+sections = [
+ {"h":"1) ODM 산업: 수주 경쟁에서 생산 운영 경쟁으로","type":"text","text":"K-뷰티의 해외 주문 확대는 ODM에 성장 기회를 주는 동시에 생산능력·수율·납기·품질 일관성이라는 제조업 기본기를 경쟁력의 중심으로 끌어올리고 있습니다. 수주가 늘어도 생산라인이 부족하거나 초기 수율이 낮으면 납기 지연과 원가 상승으로 이어집니다. 앞으로는 다품종·단납기 주문을 안정적으로 소화하는 공정 표준화, 자동화, 수율 관리, 원료 조달 및 품질 일관성이 경쟁력을 가를 가능성이 큽니다."},
+ {"h":"제조업 관점에서 달라지는 경쟁력","type":"bullets","items":["브랜드는 제품 아이디어뿐 아니라 출시 일정과 안정적인 공급을 함께 요구합니다. 제조사는 개발 리드타임, 양산 전환 속도, 수율, 품질 클레임 대응까지 제안해야 합니다.","생산능력 증설 자체가 차별화가 되기는 어렵습니다. 설비 투자 이후 실제 가동률과 수율을 빠르게 안정화하는 역량이 수익성을 좌우합니다.","고객사 제안 시 단가뿐 아니라 예상 생산 리드타임, 최소 발주 수량, 품질 관리 포인트, 원료·부자재 수급 안정성을 함께 설명해야 합니다."]},
+ {"h":"2) 마스크팩 시장: 제형이 곧 제품 경쟁력이 되는 흐름","type":"text","text":f"마스크팩은 기본 시트에 에센스를 함침하는 제품에서 밀착감·쿨링감·장시간 부착·사용 후 피부 표현까지 설계하는 제품으로 진화하고 있습니다. 하이드로겔은 제형 자체가 차별화 요소가 될 수 있지만 겔 조성·두께·수분 유지·피부 밀착·박리성·양산 수율을 함께 맞춰야 하는 제조 난도가 높은 영역입니다. 현재 상위 상품명에서도 시트마스크 표현 {feature_counts['시트마스크']}개, 하이드로겔·젤 표현 {feature_counts['하이드로겔·젤']}개가 확인되어 전통 시트와 젤·겔 제형이 함께 시장을 구성하는 모습입니다."},
+ {"h":"마스크팩 제품 기획에서 볼 포인트","type":"bullets","items":["하이드로겔은 ‘고급 시트’라는 표현을 넘어 밀착력, 에센스 전달감, 쿨링감, 부착 시간, 사용 후 잔여감 등 소비자 체감 요소로 콘셉트를 구체화해야 합니다.","시트마스크는 대중적인 반복 구매·멀티팩 전략에 적합하고, 하이드로겔·아이패치·부분 패치류는 집중 케어와 프리미엄 라인으로 포지셔닝할 여지가 있습니다.","에센스 점도, 함침량, 시트 커팅, 밀착성, 포장 안정성, 보존 안정성까지 하나의 제품 경험으로 설계해야 합니다."]},
+ {"h":"3) 성분 트렌드: 유행 성분보다 설계 완성도가 중요","type":"text","text":f"콜라겐·PDRN·펩타이드처럼 기능성 이미지를 전달하기 쉬운 성분이 상품 콘셉트에 반복적으로 활용되고 있습니다. 다만 성분명만으로 차별화가 오래가기는 어렵습니다. 실제 경쟁력은 배합 목적, 제형과의 궁합, 사용 직후 체감, 안정성 데이터, 표현 가능한 효능 근거를 얼마나 설득력 있게 연결하느냐로 이동합니다. 현재 상위 상품명·설명에서는 콜라겐 {feature_counts['콜라겐']}개, PDRN {feature_counts['PDRN']}개가 확인되며, 이는 시장 커뮤니케이션 신호이지 실제 판매 원인이나 효능의 우열을 입증하는 수치는 아닙니다."},
+ {"h":"ODM 개발 관점의 시사점","type":"bullets","items":["성분을 단독으로 제안하기보다 ‘성분 + 제형 + 사용 순간 + 기대 피부 표현’을 한 세트로 설계해야 합니다.","원료 함량, 원료사 자료, 완제품 안정성, 인체적용시험 또는 사용성 평가 가능 여부를 초기 개발 단계에서 확인해야 과장 광고와 처방 변경 리스크를 줄일 수 있습니다.","유행 성분은 빠르게 모방될 수 있으므로 차별화 포인트를 원료명에만 두지 말고 제형 구현력과 사용감, 패키지·사용 편의성으로 확장해야 합니다."]},
+ {"h":"4) K-뷰티 성장 구조: 인디브랜드와 해외 채널이 ODM 수요를 넓힌다","type":"text","text":"인디브랜드가 온라인 플랫폼과 해외 리테일 채널을 통해 성장하고 ODM이 개발·생산을 맡는 분업 구조가 확대되고 있습니다. 브랜드는 자체 공장 투자 없이 빠르게 신제품을 출시하고 시장 반응에 따라 SKU를 키울 수 있습니다. ODM에는 초기 소량 테스트, 빠른 샘플 대응, 다품종 생산, 성장 이후 증산까지 이어지는 고객사 성장 단계별 대응력이 요구됩니다. 판매 지역이 북미에서 유럽·일본 등으로 넓어질수록 국가별 규제·라벨·품질 문서 대응도 제품 개발의 일부가 됩니다."},
+ {"h":"영업에서 읽어야 할 변화","type":"bullets","items":["초기 브랜드에는 빠른 샘플 대응, 소량 테스트, 핵심 SKU 집중, 합리적인 원가 구조가 중요합니다. 성장 브랜드에는 안정적인 증산, 국가별 라벨·규제 대응, 공급 일정 관리가 중요합니다.","목표 국가별 선호 제형과 가격대, 성분 표현, 표시·광고 규정이 다르므로 동일 처방을 그대로 수출하기보다 시장별 제품 사양 검토가 필요합니다.","ODM은 제조 견적 제공을 넘어 타깃 국가·유통 채널·가격대에 맞춰 제형과 패키지, 생산 전략을 함께 제안해야 합니다."]},
+ {"h":"5) 수출 확대의 이면: 규제·품질 대응이 ODM의 기본 경쟁력","type":"text","text":"수출국과 유통 채널이 다양해질수록 제품 개발 단계부터 규제·품질 요건을 반영해야 합니다. 원료 적합성, 전성분 및 표시 문안, 효능 표현 근거, 안정성 자료, 제조 이력과 추적성은 출시 직전 확인하는 서류가 아니라 처방과 제품 콘셉트를 정할 때부터 관리해야 하는 개발 조건입니다."},
+ {"h":"놓치기 쉬운 리스크","type":"bullets","items":["유행 성분이나 기능성 표현을 먼저 확정한 뒤 근거 자료를 찾으면 수출국별 표시·광고 기준에 맞지 않아 콘셉트를 수정해야 할 수 있습니다.","원료 대체, 부자재 변경, 생산 공장 변경이 발생하면 안정성·품질·납기 영향까지 함께 검토해야 합니다.","상담 초기부터 목표 국가, 판매 채널, 가격대, 제품 클레임, 필요한 인증·자료를 확인하는 것이 재작업을 줄입니다."]},
+ {"h":"6) 제닉 영업에서 바로 활용할 제안 방향","type":"bullets","items":["하이드로겔·젤 마스크는 밀착감·쿨링감·부착 시간·박리성·수율 등 소비자가 체감하는 특성과 양산 안정성을 함께 제시","콜라겐·PDRN·펩타이드 콘셉트는 성분명 나열을 피하고 제형·사용감·안정성·효능 근거를 결합한 샘플 기획으로 차별화","초기 인디브랜드에는 소량 테스트와 빠른 샘플 대응, 성장 브랜드에는 증산 계획·품질 일관성·해외 규제 대응을 중심으로 제안","고객사 상담 시 목표 국가·유통 채널·소비자가·초기 발주량·희망 출시일·필수 효능 표현을 먼저 확인해 처방과 생산 조건을 함께 설계"]}
 ]
-feature_counts = []
-for category, label, terms in rank_features:
-    matched = []
-    for product in top_products:
-        text_value = f"{product.get('name', '')} {product.get('note', '')}".lower()
-        if any(term.lower() in text_value for term in terms):
-            matched.append(product)
-    if matched:
-        feature_counts.append((category, label, len(matched), ", ".join(dict.fromkeys(p["source"] for p in matched))))
-feature_counts.sort(key=lambda row: (["성분", "제형", "사용 방식", "효능 표현"].index(row[0]), -row[2], row[1]))
 
-if top_products:
-    feature_rows = [[category, label, f"{count}/{len(top_products)}개", channels] for category, label, count, channels in feature_counts]
-    sections.append({
-        "h": "2) 상위 상품에서 반복되는 특징",
-        "type": "table",
-        "cols": ["구분", "반복 키워드", "상위 상품 포함", "확인 채널"],
-        "rows": feature_rows or [["-", "공통 키워드 없음", "-", "-"]]
-    })
-    lead_features = [f"{label}({count}개)" for _, label, count, _ in sorted(feature_counts, key=lambda x: -x[2])[:4]]
-    pattern_items = []
-    if lead_features:
-        pattern_items.append("관찰된 반복 요소: " + ", ".join(lead_features) + ". 상품명·수집 설명에 실제로 등장한 표현을 기준으로 집계")
-    pattern_items.append("해석: 여러 상품에서 같은 성분·제형·효능 표현이 함께 확인되면 브랜드들이 해당 콘셉트를 상품 전면에 내세우고 있다는 신호로 볼 수 있음")
-    pattern_items.append("주의: 상품명 키워드만으로 소비자의 구매 이유나 성분의 실제 함량·효능을 확정할 수 없음. 제품 상세페이지와 전성분으로 후속 확인 필요")
-    sections.append({"h": "3) 랭킹 분포가 나타내는 시장 신호", "type": "bullets", "items": pattern_items})
-else:
-    sections.append({
-        "h": "2) 상위 상품에서 반복되는 특징",
-        "type": "text",
-        "text": "상품 순위 데이터가 없어 성분·제형별 반복 패턴을 산출하지 않았습니다."
-    })
+source_items, seen_urls = [], set()
+for group in (capacity_articles, global_articles, regulatory_articles):
+    for item in group:
+        if item.get("url") and item["url"] not in seen_urls:
+            seen_urls.add(item["url"])
+            source_items.append({"title":item.get("title",""),"url":item["url"],"meta":f"{item.get('source','')} · {item.get('published','')[:10]}"})
+if source_items:
+    sections.append({"h":"7) 최근 시장 변화 관련 기사","type":"links","items":source_items[:10]})
 
-# 2) 제형 트렌드: 기사 제목에서 확인되는 언급 건수만 계산합니다.
-formats = [
-    ("하이드로겔", ["하이드로겔", "hydrogel"]),
-    ("시트마스크", ["시트마스크", "시트 마스크", "sheet mask", "sheet-mask"]),
-    ("래핑·필오프", ["래핑마스크", "래핑 마스크", "wrapping mask", "필오프", "peel-off"]),
-    ("아이패치", ["아이패치", "아이 패치", "eye patch", "eye patches"]),
-    ("슬리핑·오버나이트", ["슬리핑팩", "슬리핑 팩", "sleeping mask", "overnight mask"])
-]
-format_data = keyword_rows(formats)
-sections.append({
-    "h": "4) 뉴스 제목 기준 제형 트렌드",
-    "type": "table",
-    "cols": ["제형", "지난주 기사 언급", "전주 언급", "증감"],
-    "rows": [[label, count, old, f"{delta:+d}"] for label, count, old, delta in format_data]
-})
-
-# 3) 성분 트렌드
-ingredients = [
-    ("PDRN", ["PDRN", "폴리데옥시리보뉴클레오타이드"]),
-    ("콜라겐", ["콜라겐", "collagen"]),
-    ("펩타이드", ["펩타이드", "peptide"]),
-    ("엑소좀", ["엑소좀", "exosome"]),
-    ("레티놀·레티날", ["레티놀", "레티날", "retinol", "retinal"]),
-    ("세라마이드", ["세라마이드", "ceramide"]),
-    ("글루타치온", ["글루타치온", "glutathione"]),
-    ("히알루론산", ["히알루론산", "hyaluronic acid"]),
-    ("나이아신아마이드", ["나이아신아마이드", "niacinamide"]),
-    ("병풀·시카", ["병풀", "시카", "centella", "cica"])
-]
-ingredient_data = keyword_rows(ingredients)
-sections.append({
-    "h": "5) 뉴스 제목 기준 핵심 성분 트렌드",
-    "type": "table",
-    "cols": ["성분", "지난주 기사 언급", "전주 언급", "증감"],
-    "rows": [[label, count, old, f"{delta:+d}"] for label, count, old, delta in ingredient_data]
-})
-
-# 4) 브랜드·제조사 뉴스 언급 변동. 판매 랭킹과 명확히 구분합니다.
-def hit_entity(name, title):
-    if name == "제닉":
-        return bool(re.search(r"(?<![가-힣A-Za-z])제닉", title))
-    return norm(name) in norm(title)
-
-entity_groups = cfg.get("rank_entities", [])
-entity_rows = []
-for group in entity_groups:
-    for name in group.get("entities", []):
-        this_count = sum(1 for item in current if hit_entity(name, item["title"]))
-        last_count = sum(1 for item in previous if hit_entity(name, item["title"]))
-        if this_count or last_count:
-            entity_rows.append([name, this_count, last_count, f"{this_count-last_count:+d}"])
-entity_rows.sort(key=lambda row: (-row[1], -int(row[3]), row[0]))
-sections.append({
-    "h": "6) 브랜드·ODM 제조사 뉴스 동향",
-    "type": "table",
-    "cols": ["브랜드·기업", "지난주 기사 언급", "전주 언급", "증감"],
-    "rows": entity_rows[:15] or [["집계 없음", 0, 0, "0"]]
-})
-
-# 7) 제닉 ODM 영업 적용 포인트
-sales_points = []
-top_formats = [row for row in format_data if row[1] > 0][:3]
-top_ingredients = [row for row in ingredient_data if row[1] > 0][:4]
-if top_formats:
-    sales_points.append("뉴스 기반 제형 확인: " + ", ".join(f"{row[0]}({row[1]}건)" for row in top_formats) + " 관련 고객사 문의·신제품 동향을 확인")
-if top_ingredients:
-    sales_points.append("뉴스 기반 성분 확인: " + ", ".join(f"{row[0]}({row[1]}건)" for row in top_ingredients) + " 관련 효능 콘셉트와 원료 수급·안정성 검토")
-if top_products:
-    recurring = sorted(feature_counts, key=lambda x: -x[2])[:5]
-    if recurring:
-        sales_points.append("랭킹 벤치마크: " + ", ".join(f"{label}({count}개 상품)" for _, label, count, _ in recurring) + " 키워드를 활용해 제형·성분 조합 및 고객사 타깃별 제품 콘셉트 검토")
-    sales_points.append("제닉 제안 방향: 반복 노출된 제형·성분 조합을 제닉의 하이드로겔 제조 역량 및 구현 가능한 제형과 대조해 차별화 샘플·처방 제안 후보 도출")
-else:
-    sales_points.append("랭킹 기반 제안은 검증된 상품 데이터가 확보된 채널부터 순차적으로 확대")
-if not top_formats and not top_ingredients and not top_products:
-    sales_points.append("이번 주 데이터만으로는 뚜렷한 제품 트렌드를 특정하기 어려움. 다음 수집 주기와 고객사 문의를 함께 확인")
-sales_points.append("분석 원칙: 뉴스 언급량은 판매량이 아니며, 쇼핑몰 순위도 실제 판매 수량이 아닙니다. 반복 키워드는 상품명·설명에서 관찰된 시장 표현으로만 해석")
-sections.append({"h": "7) 제닉 ODM 영업 적용 포인트", "type": "bullets", "items": sales_points})
-
-# 6) 이번 주 주요 기사
-picked = []
-categories = {category["id"]: category["name"] for category in cfg.get("categories", [])}
-for category_id, category_name in categories.items():
-    group = [item for item in current if category_id in item.get("categories", [])][:2]
-    picked.extend({
-        "title": item["title"],
-        "url": item["url"],
-        "meta": f"{category_name} · {item.get('source', '')}"
-    } for item in group)
-if picked:
-    sections.append({"h": "8) 이번 주 주요 기사", "type": "links", "items": picked[:12]})
-
-# 7) 요약
-format_leaders = ", ".join(f"{row[0]} {row[1]}건" for row in top_formats) or "뚜렷한 제형 언급 없음"
-ingredient_leaders = ", ".join(f"{row[0]} {row[1]}건" for row in top_ingredients) or "뚜렷한 성분 언급 없음"
-rank_summary = f"{len(latest_by_source)}개 채널에서 상위 상품 {len(rank_rows)}개 확인" if latest_by_source else "마스크 상품 랭킹 데이터 미확보"
-lead = f"지난주 기사 {len(current)}건 · 제형 신호: {format_leaders} · 성분 신호: {ingredient_leaders}"
-summary = (
-    f"지난주 수집 기사 {len(current)}건, 전주 {len(previous)}건. "
-    f"기사 제목 기준 제형 언급은 {format_leaders}, 성분 언급은 {ingredient_leaders}. "
-    f"{rank_summary}. "
-    "랭킹 상품명에서 반복되는 성분·제형·효능 표현은 시장의 상품 기획 신호로 보고, 고객사 수요와 제품 상세정보로 추가 검증하는 것이 적절합니다."
-)
-facts = [
-    f"기사 {len(current)}건 / 전주 {len(previous)}건",
-    f"제형 키워드 언급: {format_leaders}",
-    f"성분 키워드 언급: {ingredient_leaders}",
-    rank_summary,
-    "랭킹 반복 키워드: " + (", ".join(f"{label} {count}개" for _, label, count, _ in sorted(feature_counts, key=lambda x: -x[2])[:5]) if feature_counts else "집계 없음")
-]
+# 8) 시장 흐름 종합 해석
+lead = "K-뷰티 ODM 경쟁은 생산 안정성·제형 차별화·글로벌 규제 대응을 함께 요구하는 단계로 이동"
+summary = ("K-뷰티 수출 확대는 ODM에 더 많은 주문 기회를 만들고 있지만, 동시에 생산능력·수율·납기·품질 일관성의 중요성을 높이고 있습니다. "
+"마스크팩은 하이드로겔 등 사용 경험을 차별화하는 제형과 기능성 성분 콘셉트가 함께 부각되며, 단순 원료 유행보다 제형 구현력과 효능 근거가 중요해지는 흐름입니다. "
+"인디브랜드의 해외 진출이 늘수록 ODM은 소량 테스트부터 글로벌 양산까지 대응하고 국가별 규제·표시 요건을 개발 초기부터 반영해야 합니다. "
+"제닉 영업에서는 하이드로겔 제조 역량을 중심으로 고객사 단계별 생산 전략과 차별화 콘셉트를 함께 제안하는 접근이 유효합니다.")
+facts = [f"최근 30일 업계 기사 {len(recent_items)}건 참고", f"랭킹 상품 내부 참고 {len(top_products)}개",
+         f"상품 키워드: 콜라겐 {feature_counts['콜라겐']}개, PDRN {feature_counts['PDRN']}개, 시트마스크 {feature_counts['시트마스크']}개, 하이드로겔·젤 {feature_counts['하이드로겔·젤']}개"]
 
 # AI는 수치와 사실을 추가하지 않고 문장만 다듬도록 제한합니다.
 ai = False
@@ -298,7 +142,7 @@ if api_key and current:
     prompt = (
         "당신은 화장품 ODM 제닉의 영업팀을 돕는 시장 분석가입니다. 아래 집계와 뉴스 제목만 근거로 문장을 작성하세요. "
         "새로운 수치·사실·시장 규모·판매량을 추정하지 마세요. 기사 언급 건수와 판매량을 혼동하지 마세요. "
-        "한국어 명사형의 간결한 실무 문체로 JSON 객체만 반환하세요: "
+        "ODM 산업 구조, 마스크팩 제형 경쟁, 성분 기획, 글로벌 브랜드 수요, 규제·품질 대응의 시장 의미를 설명하세요. 단순 수치 나열 대신 인과관계와 실무 시사점을 쓰고 근거 없는 원인을 단정하지 마세요. 한국어 실무 문체로 JSON 객체만 반환하세요: "
         "{\"lead\":\"핵심 요약 100자 이내\",\"summary\":\"영업 시사점 포함 3~4문장\"}\n\n"
         + "\n".join(facts) + "\n\n[기사 제목]\n" + headlines
     )
@@ -325,10 +169,10 @@ if api_key and current:
     except Exception as error:
         print(f"[경고] AI 문장 다듬기 실패, 규칙 기반 요약 사용: {error}", file=sys.stderr)
 
-sections.append({"h": "9) 주간 요약", "type": "text", "text": summary})
+sections.append({"h": "8) 시장 흐름 종합 해석", "type": "text", "text": summary})
 report = {
     "id": week_id,
-    "title": f"마스크팩 시장 트렌드 · 제닉 ODM 영업 인사이트 ({week_start.month}/{week_start.day} ~ {(week_end-timedelta(days=1)).month}/{(week_end-timedelta(days=1)).day})",
+    "title": f"화장품 ODM · 마스크팩 시장 인사이트 · 제닉 영업 관점 ({week_start.month}/{week_start.day} ~ {(week_end-timedelta(days=1)).month}/{(week_end-timedelta(days=1)).day})",
     "period": f"{week_start.month}/{week_start.day} ~ {(week_end-timedelta(days=1)).month}/{(week_end-timedelta(days=1)).day}",
     "lead": lead,
     "ai": ai,
@@ -338,4 +182,4 @@ report = {
 db["reports"] = [report] + [item for item in db.get("reports", []) if item.get("id") != week_id]
 db["reports"] = db["reports"][:52]
 save("data/reports.json", db)
-print(f"{week_id} 시장 트렌드 리포트 생성 (AI={ai}, 뉴스 {len(current)}건, 랭킹 스냅샷 {len(snapshots)}건)")
+print(f"{week_id} 시장 인사이트 생성 (AI={ai}, 최근 30일 기사 {len(recent_items)}건, 랭킹 상품 {len(top_products)}개)")
