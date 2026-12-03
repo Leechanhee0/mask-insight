@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:31+09:00",
+ "updated": "2026-12-03T10:32+09:00",
  "items": [
   {
    "title": "다이소·면세점 판촉 강화하는 김정문알로에…‘큐어’ 고객층 넓힐까",
@@ -1730,6 +1730,18 @@
     "trade"
    ],
    "first_seen": "2026-12-02T11:33+09:00",
+   "keywords": []
+  },
+  {
+   "title": "로레알도 손 내밀었다…코스맥스, '상고하저' 깨고 사상 최대 실적",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTd09oWkctbnRqOHJESVQtMmtiZlFXMTZMWUZrLThrZllFSGdMem5OekoxUGtHUmZkenlyZU9tTHVEcm5SYVFFSmZveHc1Q2hhZ2R3RVEzcHp4Zw?oc=5",
+   "source": "한국경제",
+   "published": "2026-11-26T10:42+09:00",
+   "id": "35d466c482fd",
+   "categories": [
+    "competitor"
+   ],
+   "first_seen": "2026-12-03T10:32+09:00",
    "keywords": []
   },
   {
@@ -5016,20 +5028,6 @@
    ],
    "first_seen": "2026-12-03T07:52+09:00",
    "keywords": []
-  },
-  {
-   "title": "주문 몰리는 K뷰티 공장…ODM 3사, 생산라인 증설 경쟁 [권용훈의 트렌드워치]",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mbmpRZDlUbG9pMk9CNS1xSnVIa1VhNlQ2Z19CY3VLcUt5RlRvYlk0eTBRNUNCb0xIUUdyM0R0RHBMa0FqdW8zV3N2cTQzWEtKcHFFVkxmMmZpdw?oc=5",
-   "source": "한국경제",
-   "published": "2026-11-04T17:00+09:00",
-   "id": "951d0e656415",
-   "categories": [
-    "industry"
-   ],
-   "first_seen": "2026-12-02T11:33+09:00",
-   "keywords": [
-    "ODM"
-   ]
   }
  ]
 }
