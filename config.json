@@ -251,7 +251,7 @@
       "parser": "generic",
       "scope": "일본 · Qoo10 Beauty Ranking 200 · 마스크/패치 상품만 추출",
       "url": "https://www.qoo10.jp/gmkt.inc/Bestsellers/Default.aspx?g=2",
-      "product_link_pattern": "(?:/g/|goodsno=|goodscode=)([0-9]+)",
+      "product_link_pattern": "/item/[^/]+/([0-9]+)",
       "include_keywords": [
         "mask",
         "patch",
