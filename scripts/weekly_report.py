@@ -274,7 +274,7 @@ if picked:
 # 7) 요약
 format_leaders = ", ".join(f"{row[0]} {row[1]}건" for row in top_formats) or "뚜렷한 제형 언급 없음"
 ingredient_leaders = ", ".join(f"{row[0]} {row[1]}건" for row in top_ingredients) or "뚜렷한 성분 언급 없음"
-rank_summary = f"Amazon 마스크 카테고리 {len(rank_rows)}개 항목 확인" if latest else "마스크 상품 랭킹 데이터 미확보"
+rank_summary = f"{len(latest_by_source)}개 채널에서 상위 상품 {len(rank_rows)}개 확인" if latest_by_source else "마스크 상품 랭킹 데이터 미확보"
 lead = f"지난주 기사 {len(current)}건 · 제형 신호: {format_leaders} · 성분 신호: {ingredient_leaders}"
 summary = (
     f"지난주 수집 기사 {len(current)}건, 전주 {len(previous)}건. "
