@@ -277,6 +277,25 @@
       ],
       "limit": 20,
       "basis": "화해 마스크/팩 급상승 순위"
+    },
+    {
+      "id": "yodobashi_jp",
+      "name": "Yodobashi Japan 페이스마스크·팩 랭킹",
+      "enabled": true,
+      "platform": true,
+      "parser": "generic",
+      "scope": "일본 · Yodobashi > フェイスマスク・パック 人気ランキング",
+      "url": "https://www.yodobashi.com/category/159888/159889/159914/ranking/",
+      "product_link_pattern": "/product/([0-9]+)/",
+      "include_keywords": [
+        "マスク",
+        "パック",
+        "フェイス",
+        "mask",
+        "sheet"
+      ],
+      "limit": 30,
+      "basis": "フェイスマスク・パック 인기 순위"
     }
   ]
 }
