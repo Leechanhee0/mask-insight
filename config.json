@@ -244,28 +244,6 @@
       "basis": "카테고리 베스트셀러 순위"
     },
     {
-      "id": "qoo10_jp",
-      "name": "Qoo10 Japan 뷰티 랭킹",
-      "enabled": true,
-      "platform": true,
-      "parser": "generic",
-      "scope": "일본 · Qoo10 Beauty Ranking 200 · 마스크/패치 상품만 추출",
-      "url": "https://www.qoo10.jp/gmkt.inc/Bestsellers/Default.aspx?g=2",
-      "product_link_pattern": "/item/[^/]+/([0-9]+)",
-      "include_keywords": [
-        "mask",
-        "patch",
-        "パック",
-        "マスク",
-        "シート",
-        "팩",
-        "마스크",
-        "패치"
-      ],
-      "limit": 30,
-      "basis": "뷰티 전체 랭킹 내 마스크 관련 상품의 원래 순위"
-    },
-    {
       "id": "yesstyle",
       "name": "YesStyle Sheet Masks 베스트셀러",
       "enabled": true,
@@ -287,10 +265,9 @@
       "name": "화해 마스크/팩 급상승 랭킹",
       "enabled": true,
       "platform": true,
-      "parser": "generic",
+      "parser": "hwahae",
       "scope": "국내 · 화해 > 마스크/팩 > 급상승 랭킹",
       "url": "https://www.hwahae.co.kr/rankings?english_name=trending&theme_id=5223",
-      "product_link_pattern": "/goods/(?:[^/?#]+/)?([0-9]+)",
       "include_keywords": [
         "마스크",
         "팩",
@@ -306,10 +283,9 @@
       "name": "글로우픽 페이스마스크 랭킹",
       "enabled": true,
       "platform": true,
-      "parser": "generic",
+      "parser": "jsonld",
       "scope": "국내 · 글로우픽 > 페이스마스크 > 트렌드 랭킹",
       "url": "https://www.glowpick.com/categories/38",
-      "product_link_pattern": "/products/([0-9]+)/details",
       "include_keywords": [
         "마스크",
         "팩",
