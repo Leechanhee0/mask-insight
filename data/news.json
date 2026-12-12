@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T18:53+09:00",
+ "updated": "2026-12-13T08:26+09:00",
  "items": [
+  {
+   "title": "CNC News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGtlc1pTTWxMbWNndVVmTThCYi1VSF9XTUZHMVY4enpTeVY0ME9RMzloMVJ5NXVQcDk4SllBV2t3WjNiZjJvVTQzN1lVUjRiT1Vvdmw4T0FVMUs5bVpESFFiQ3VuckRBd3VFZWlvbHBOOHF1Q3dtd0NyeGlUVzVVRXh3WW1hQlBDNlFjdnFYbUNNUEV6NGJR?oc=5",
+   "source": "cncnews.co.kr",
+   "published": "2026-12-12T16:47+09:00",
+   "id": "ade9370aadad",
+   "categories": [
+    "competitor"
+   ],
+   "first_seen": "2026-12-13T08:26+09:00",
+   "keywords": []
+  },
   {
    "title": "[지금 노려볼 외교시장은?] 우즈베키스탄 화장품 시장 급부상…K뷰티, 중앙아시아 신흥시장 공략 본격화",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xZmxXME9pLTRkMHhIbXhJNGhGN1c2bnFfcHdvaWt4LXZsZGRFV0VkdXdpaWhGOVh0RWZoVkJ5UC1yTGFUcnpQUnkxdlZuWFV1bHRfOWF5MjA2c2c1a2dDUTc1MnVHX2VESlBtYllR?oc=5",
@@ -937,7 +949,8 @@
    "published": "2026-12-08T09:36+09:00",
    "id": "834bc881a284",
    "categories": [
-    "ranking"
+    "ranking",
+    "mask"
    ],
    "first_seen": "2026-12-08T18:43+09:00",
    "keywords": []
@@ -1226,6 +1239,20 @@
    ],
    "first_seen": "2026-12-07T18:51+09:00",
    "keywords": []
+  },
+  {
+   "title": "‘K뷰티 ODM 개척자’ 이경수 코스맥스 회장, 창업 34년 만에 금탑산업훈장",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mdjFXOWZ3N0dadFhQTV81UmVmeVFjekI3dEtmRHlrU0RqZFh3SjBlbW42bkpWdldlRE5KUHZuclYzWHlQbXRnNENCOVdfNXpNcjdKSA?oc=5",
+   "source": "이투데이",
+   "published": "2026-12-07T09:22+09:00",
+   "id": "b6f21f64327e",
+   "categories": [
+    "industry"
+   ],
+   "first_seen": "2026-12-13T08:26+09:00",
+   "keywords": [
+    "ODM"
+   ]
   },
   {
    "title": "이경수 코스맥스 회장, 금탑산업훈장 수훈…ODM 최초 ‘3억불 수출의 탑’",
@@ -4743,6 +4770,18 @@
    "keywords": []
   },
   {
+   "title": "이미인, ‘코스모팩 아시아 2026’서 마스크·패치 신제품 17종 공개",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKLTdaY3A4cXpPTEVXRHdQdlVqRjJlbWhGVjFwbkJKNnphYnRpdF91SlRYNW5pekd3TGpBYTltS3dmLXlnS0w5d2dzUWprWmlnQ2Z5ZDJVejJiLW01dmRfT3VNd9IBZ0FVX3lxTE1XLTZPakduWjFDU3gwZEdfOUZVM2t3RVM1UERPRkxDcDJiODNuX3FpcHl0blh3OUl2WDgyVXZzV3NkZ0xWY1VnbFdsYWhGTDVNbUZaVnZkSjBYQ0pRNUhDQ3pFb2tUcmM?oc=5",
+   "source": "국민기자뉴스",
+   "published": "2026-11-26T17:00+09:00",
+   "id": "a4cf78bf7702",
+   "categories": [
+    "mask"
+   ],
+   "first_seen": "2026-12-13T08:26+09:00",
+   "keywords": []
+  },
+  {
    "title": "“매출은 35% 뛰었는데 영업이익은 ‘제자리’…코스메카코리아, 외주·미국 발목에 3분기 어닝 미스”",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kSmp6bTkwS3lZVWR2LTNmYnprVzRGUW9YQURNeEd4QTQ4Uk55WGJpZDBkMm5sNkJvcURJTzI4LVZ0bTRiU3FGYzJVU2ZyZkN6dkpEOWFPd3VhOUJldHV1d2JWZHdUblYwR2k3VmQ4RQ?oc=5",
    "source": "뉴스퀘스트",
@@ -4894,44 +4933,6 @@
    "id": "a098e8b4619e",
    "categories": [
     "trade"
-   ],
-   "first_seen": "2026-12-02T11:33+09:00",
-   "keywords": []
-  },
-  {
-   "title": "[MK 골든크로스 돌파종목 : 제닉(123330) & 에이피알(278470)]",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01RzJ3bzI1MTVmWmdhOHRpblRhRlJNR1RHSl8zX3FrVVVSQ2NYSEc4c25BYlBrWnBPSGI5VzdEQUROb1A1UjhTdU8tMDlhYlFJYXc?oc=5",
-   "source": "매일경제",
-   "published": "2026-11-26T09:14+09:00",
-   "id": "fd763976b50b",
-   "categories": [
-    "competitor"
-   ],
-   "first_seen": "2026-12-02T11:33+09:00",
-   "keywords": [
-    "제닉"
-   ]
-  },
-  {
-   "title": "하나證 \"코스맥스, 국내 매출 6000억 돌파…목표가 42만원\"",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTSmhqUkJxaHdUYWxHcC1oelEwbWR6aFpNREJOeUlrZnBwcmxUeDFDM3MwVVgtMXFGRmVnN1ZqOFVQMENkd3VTZVJVbjFEbndMYlhNQnJ6NDNRbTBxQXFN?oc=5",
-   "source": "뉴스1",
-   "published": "2026-11-26T09:13+09:00",
-   "id": "c4912336a63d",
-   "categories": [
-    "competitor"
-   ],
-   "first_seen": "2026-12-02T19:51+09:00",
-   "keywords": []
-  },
-  {
-   "title": "마녀공장, 퓨어 소이빈 클렌징 오일 '올리브영 어워즈' 8년 연속 수상",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYVMzMDJ2eXg2NndsWW5zNWwyWGJoRGdPNUoyTlZoQWRxejZ2YjFHbnZoLUVaODc3X0lJR3BRLVdMVlpsem53WFJkZDNOamljS3BQcHJMMEZ6MUZVajYySzVXQUZMNUlSUFRicVFFSkhlV3BsNXp3SEFHNjhPV1cyWmVkWG12eU1fN3Jv?oc=5",
-   "source": "글로벌이코노믹",
-   "published": "2026-11-26T09:12+09:00",
-   "id": "08c2dd482424",
-   "categories": [
-    "ranking"
    ],
    "first_seen": "2026-12-02T11:33+09:00",
    "keywords": []
