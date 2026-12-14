@@ -56,18 +56,31 @@ if "--csv" in sys.argv:
 cfg = load("config.json", {}); status = load("data/bsr/status.json", {})
 for c in cfg.get("bsr", {}).get("categories", []):
     if not c.get("enabled") or not c.get("url"): continue
-    items, err = [], ""
+    items, err = [], ""; info = {}
     try:
         for pg in range(1, c.get("pages", 2) + 1):
+            base = c["url"].split("?")[0]
             url = c["url"] + ("" if pg == 1 else ("&" if "?" in c["url"] else "?") + f"pg={pg}")
-            page = fetch(url, pg)
-            if re.search(r"captcha|robot check|automated access|api-services-support", page, re.I): raise RuntimeError("봇 차단(캡차) 응답")
-            got = parse(page, (pg - 1) * 50)
-            if len(got) < 20: got = parse_anchor(page, (pg - 1) * 50)
-            items += got; time.sleep(3)
-        if len(items) < 30: raise RuntimeError(f"순위 항목 {len(items)}건만 인식 - 페이지 구조 변경 또는 차단 가능성")
-        write(c["id"], NOW.strftime("%Y-%m-%d"), items); status[c["id"]] = {"ok": True, "at": NOW.isoformat(timespec="minutes"), "count": len(items)}
-        print(f"[{c['id']}] {len(items)}건 저장")
+            try:
+                page = fetch(url, pg)
+                if re.search(r"robot check|automated access denied|enter the characters you see below", page, re.I): raise RuntimeError("봇 차단(캡차) 응답")
+                got = parse(page, (pg - 1) * 50)
+                if len(got) < 20: got = parse_anchor(page, (pg - 1) * 50)
+                items += got; info[f"p{pg}"] = len(got); time.sleep(3)
+                # 아마존은 페이지당 처음 30개만 HTML에 있고 나머지 20개는 추가 요청으로 불러옵니다 (실패해도 무시)
+                for q in (f"{base}?_encoding=UTF8&pg={pg}&ajax=1&isAboveTheFold=0", f"{base}?_encoding=UTF8&pg={pg}&ajax=1"):
+                    try:
+                        more = parse(fetch(q, pg), (pg - 1) * 50)
+                        new = [m for m in more if m["rank"] not in {i["rank"] for i in items}]
+                        if new: items += new; info[f"p{pg}_more"] = len(new); break
+                    except Exception as e2: info[f"p{pg}_more_err"] = str(e2)[:60]
+                    time.sleep(3)
+            except Exception as e1:
+                if pg == 1: raise
+                info[f"p{pg}_err"] = str(e1)[:80]
+        if len(items) < 20: raise RuntimeError(f"순위 항목 {len(items)}건만 인식 - 페이지 구조 변경 또는 차단 가능성")
+        write(c["id"], NOW.strftime("%Y-%m-%d"), items); status[c["id"]] = {"ok": True, "at": NOW.isoformat(timespec="minutes"), "count": len(items), "detail": info}
+        print(f"[{c['id']}] {len(items)}건 저장 {info}")
     except Exception as e:
-        status[c["id"]] = {"ok": False, "at": NOW.isoformat(timespec="minutes"), "error": str(e)[:200]}; print(f"[경고] {c['id']} 수집 실패: {e}", file=sys.stderr)
+        status[c["id"]] = {"ok": False, "at": NOW.isoformat(timespec="minutes"), "error": str(e)[:200], "detail": info}; print(f"[경고] {c['id']} 수집 실패: {e}", file=sys.stderr)
 save("data/bsr/status.json", status)
