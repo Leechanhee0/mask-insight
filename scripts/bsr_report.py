@@ -23,6 +23,14 @@ snaps = [load(os.path.relpath(f, R), None) for f in files]; snaps = [s for s in 
 if snaps:
     cut = (datetime.fromisoformat(snaps[-1]["date"]) - timedelta(days=days_arg - 1)).strftime("%Y-%m-%d"); snaps = [s for s in snaps if s["date"] >= cut]
 if len(snaps) < 7: print(f"스냅샷 {len(snaps)}일치 - 최소 7일 이상 쌓여야 리포트를 만듭니다.", file=sys.stderr); sys.exit(0)
+# 수집 범위 보정: 아마존이 일부 순위(예: 31~50위)를 주지 않으면, 수집된 항목을 순서대로 1..N 위로 재정렬해 매일 같은 기준으로 비교
+COV = max(len(s["items"]) for s in snaps)
+if COV < 95:
+    for s in snaps:
+        s["items"] = [dict(it, rank=n) for n, it in enumerate(sorted(s["items"], key=lambda x: x["rank"]), 1)]
+    COV = max(len(s["items"]) for s in snaps)
+else: COV = 100
+MISS = COV + 1; TOPLBL = f"Top {COV}"
 dates = [s["date"] for s in snaps]; N = len(dates)
 rid = f"{cat}-{dates[0]}~{dates[-1]}"
 db = load("data/bsr_reports.json", {"reports": []})
@@ -51,7 +59,7 @@ for si, s in enumerate(snaps):
         if it.get("price"): p["pr"][si] = it["price"]
         p["title"] = it["title"]
 for p in P.values():
-    p["series"] = [p["rk"].get(i, 101) for i in range(N)]
+    p["series"] = [p["rk"].get(i, MISS) for i in range(N)]
     p["avg"] = st.mean(p["series"]); p["days"] = len(p["rk"]); p["k"] = is_k(p["brand"])
     p["best"] = min(p["rk"].values()); p["worst"] = max(p["rk"].values())
 seg = [(0, N // 3), (N // 3, 2 * N // 3), (2 * N // 3, N)]
@@ -64,8 +72,8 @@ sections = []; facts = []
 
 # 1) 분석 설계
 sections.append({"h": "1) 분석 설계", "type": "text", "text":
- f"**{catname} Best Sellers Top 100** 일별 수집 {N}일치({dates[0]} ~ {dates[-1]})를 {segname[0]}({md(dates[seg[0][0]])}~{md(dates[seg[0][1]-1])}), {segname[1]}({md(dates[seg[1][0]])}~{md(dates[seg[1][1]-1])}), {segname[2]}({md(dates[seg[2][0]])}~{md(dates[-1])}) 3구간으로 나눠 비교했습니다. "
- "Top 100에서 이탈한 날은 101위로 보정해 평균 순위를 계산했고, 브랜드는 제품명 앞부분으로 자동 인식했습니다(일부 오인식 가능). 제품명·가격은 수집 시점 표기 기준입니다."})
+ f"**{catname} Best Sellers 상위 {COV}개** 일별 수집 {N}일치({dates[0]} ~ {dates[-1]})를 {segname[0]}({md(dates[seg[0][0]])}~{md(dates[seg[0][1]-1])}), {segname[1]}({md(dates[seg[1][0]])}~{md(dates[seg[1][1]-1])}), {segname[2]}({md(dates[seg[2][0]])}~{md(dates[-1])}) 3구간으로 나눠 비교했습니다. "
+ f"수집 범위에서 이탈한 날은 {MISS}위로 보정해 평균 순위를 계산했고, 브랜드는 제품명 앞부분으로 자동 인식했습니다(일부 오인식 가능). 제품명·가격은 수집 시점 표기 기준입니다."})
 
 # 2) 요약 카드
 kshare = []
@@ -78,7 +86,7 @@ for p in P.values():
 top_brand = max(byb.items(), key=lambda kv: sum(kv[1]))
 first_top = sorted(P.values(), key=lambda p: p["avg"])[0]
 rise = sorted([p for p in P.values() if p["days"] >= 3], key=lambda p: segavg(p["series"])[2] - segavg(p["series"])[0])
-cards = [f"K-뷰티 Top 100 일평균 진입 수: **{kshare[0]} → {kshare[1]} → {kshare[2]}개** ({segname[0]}→{segname[1]}→{segname[2]}), Top 10 내 K-뷰티 최대 **{max(k10)}개** ({md(dates[k10.index(max(k10))])})",
+cards = [f"K-뷰티 {TOPLBL} 일평균 진입 수: **{kshare[0]} → {kshare[1]} → {kshare[2]}개** ({segname[0]}→{segname[1]}→{segname[2]}), Top 10 내 K-뷰티 최대 **{max(k10)}개** ({md(dates[k10.index(max(k10))])})",
          f"기간 평균 1위 제품: **{short(first_top['title'])}** ({first_top['brand']}, 평균 {first_top['avg']:.1f}위)",
          f"진입 수 1위 브랜드: **{top_brand[0]}** (일평균 {sum(top_brand[1])/N:.1f}개)"]
 if rise and segavg(rise[0]["series"])[2] < segavg(rise[0]["series"])[0]:
@@ -90,8 +98,8 @@ facts += cards
 
 # 3) K-뷰티 점유율 추이
 step = max(1, N // 10); idx = list(range(0, N, step)) + ([N - 1] if (N - 1) % step else [])
-sections.append({"h": "3) K-뷰티 점유율 추이", "type": "table", "cols": ["날짜", "Top 10 내 K-뷰티", "Top 50 내 K-뷰티", "Top 100 내 K-뷰티"],
-                 "rows": [[md(dates[i]), *[f"{sum(1 for it in snaps[i]['items'] if it['rank'] <= n and is_k(brand_of(it)))}개" for n in (10, 50, 100)]] for i in idx]})
+sections.append({"h": "3) K-뷰티 점유율 추이", "type": "table", "cols": ["날짜", "Top 10 내 K-뷰티", f"Top {COV//2} 내 K-뷰티", f"{TOPLBL} 내 K-뷰티"],
+                 "rows": [[md(dates[i]), *[f"{sum(1 for it in snaps[i]['items'] if it['rank'] <= n and is_k(brand_of(it)))}개" for n in (10, COV // 2, COV)]] for i in idx]})
 
 # 4) 주요 제품 히트맵
 top16 = sorted(P.values(), key=lambda p: p["avg"])[:16]; hi = sorted({round(k * (N - 1) / 8) for k in range(9)}) if N >= 9 else list(range(N))
@@ -132,7 +140,7 @@ for n, (b, cnt) in enumerate(bl[:30], 1):
     diag = ("포트폴리오 확장형 (다수 SKU 분산)" if len(ps) >= 8 and cr2 < 45 else "소수 히트 의존형" if cr2 >= 75 and len(ps) >= 2 else "단일 제품형" if len(ps) == 1 else "균형형")
     rows.append([n, ("🇰🇷 " if is_k(b) else "") + b, f"{s3[0]}→{s3[1]}→{s3[2]}", " / ".join(short(p["title"], 26) for p in ps[:2]), f"{cr2:.0f}%", f"{len(ps)}개 SKU · {diag}"])
 brows = rows
-sections.append({"h": "6) 월간 브랜드 파워 TOP 30 (Top 100 일평균 진입 수 기준)", "type": "table",
+sections.append({"h": f"6) 월간 브랜드 파워 TOP 30 ({TOPLBL} 일평균 진입 수 기준)", "type": "table",
                  "cols": ["순위", "브랜드", "일평균 진입(초→중→후)", "대표 2개 SKU", "상위2개 집중도(CR2)", "포트폴리오 진단"], "rows": rows})
 facts.append("브랜드 상위: " + ", ".join(f"{b}({sum(c)/N:.1f})" for b, c in bl[:8]))
 
@@ -140,12 +148,12 @@ facts.append("브랜드 상위: " + ", ".join(f"{b}({sum(c)/N:.1f})" for b, c in
 vol = sorted([p for p in P.values() if p["days"] >= 3], key=lambda p: -(max(p["series"]) - min(p["series"])))[:10]
 def traj(p):
     pts = [(md(dates[i]), p["series"][i]) for i in (0, N // 3, 2 * N // 3, N - 1)]
-    return "→".join(f"{'권외' if r == 101 else str(r) + '위'}({d})" for d, r in pts)
+    return "→".join(f"{'권외' if r == MISS else str(r) + '위'}({d})" for d, r in pts)
 up = [p for p in rise[:5] if segavg(p["series"])[2] < segavg(p["series"])[0] - 5]; dn = [p for p in rise[::-1][:5] if segavg(p["series"])[2] > segavg(p["series"])[0] + 5]
 sections.append({"h": "7-1) 급부상 🚀", "type": "bullets", "items": [f"**{p['brand']}** {short(p['title'],50)} — {segavg(p['series'])[0]}위 → {segavg(p['series'])[2]}위" for p in up] or ["뚜렷한 급상승 없음"]})
 sections.append({"h": "7-2) 변동·하락 📉", "type": "bullets", "items": [f"**{p['brand']}** {short(p['title'],50)} — {segavg(p['series'])[0]}위 → {segavg(p['series'])[2]}위" for p in dn] or ["뚜렷한 하락 없음"]})
 sections.append({"h": "7-3) 변동성 TOP 10", "type": "table", "cols": ["순위", "브랜드·제품", "최고~최저 (스프레드)", "궤적"],
-                 "rows": [[n, f"{p['brand']} · {short(p['title'],38)}", f"{min(p['series'])}~{'권외' if max(p['series'])==101 else max(p['series'])} ({max(p['series'])-min(p['series'])})", traj(p)] for n, p in enumerate(vol, 1)]})
+                 "rows": [[n, f"{p['brand']} · {short(p['title'],38)}", f"{min(p['series'])}~{'권외' if max(p['series'])==MISS else max(p['series'])} ({max(p['series'])-min(p['series'])})", traj(p)] for n, p in enumerate(vol, 1)]})
 
 # 8) 가격대
 bands = [("$15 미만", 0, 15), ("$15~30", 15, 30), ("$30 초과", 30, 1e9)]
@@ -158,7 +166,7 @@ for bi, (nm, lo, hi_) in enumerate(bands):
     for a_, b_ in seg:
         vals.append(st.mean(band_share(i)[0][bi] for i in range(a_, b_)))
     rows.append([nm, *[f"{v:.1f}개" for v in vals], f"{vals[2]-vals[0]:+.1f}"])
-sections.append({"h": "8) 가격대 분포 (Top 100 일평균 제품 수)", "type": "table", "cols": ["가격대", *segname, "초→후 증감"], "rows": rows})
+sections.append({"h": f"8) 가격대 분포 ({TOPLBL} 일평균 제품 수)", "type": "table", "cols": ["가격대", *segname, "초→후 증감"], "rows": rows})
 
 # 9) 키워드 트렌드
 for g in cfg.get("bsr_keywords", []):
@@ -171,14 +179,14 @@ for g in cfg.get("bsr_keywords", []):
         chg = f"{(cnts[2]/cnts[0]-1)*100:+.0f}%" if cnts[0] else "신규"
         rows.append([w, f"{cnts[0]:.1f}→{cnts[1]:.1f}→{cnts[2]:.1f}개", chg, ", ".join(dict.fromkeys(lead)) or "-"])
     rows.sort(key=lambda r: -float(r[1].split("→")[2][:-1]))
-    sections.append({"h": f"9) {g['title']} (제품명 기준 Top 100 침투)", "type": "table", "cols": ["키워드", "일평균 침투(초→중→후)", "증감", "최근 주도 브랜드"],
+    sections.append({"h": f"9) {g['title']} (제품명 기준 {TOPLBL} 침투)", "type": "table", "cols": ["키워드", "일평균 침투(초→중→후)", "증감", "최근 주도 브랜드"],
                      "rows": [[n, *r] for n, r in enumerate(rows[:15], 1)] or [["-", "해당 없음", "", "", ""]]})
     facts.append(f"{g['title']} 상위: " + ", ".join(r[0] for r in rows[:6]))
 
 # 10) 결론
-concl = [f"K-뷰티 Top 100 진입은 {kshare[0]}개에서 {kshare[2]}개로 {'확대' if kshare[2] > kshare[0] else '축소'}. 제닉이 제조하는 하이드로겔·시트마스크 계열 제품과 직접 맞닿는 키워드(patch, mask, hydrogel)의 침투 변화를 4·9번 표에서 확인.",
+concl = [f"K-뷰티 {TOPLBL} 진입은 {kshare[0]}개에서 {kshare[2]}개로 {'확대' if kshare[2] > kshare[0] else '축소'}. 제닉이 제조하는 하이드로겔·시트마스크 계열 제품과 직접 맞닿는 키워드(patch, mask, hydrogel)의 침투 변화를 4·9번 표에서 확인.",
          f"브랜드 파워 1위 {bl[0][0]}: {brows[0][5]}."]
-summary = " ".join(concl); lead = f"{period} · K-뷰티 Top 100 일평균 {kshare[0]}→{kshare[2]}개 · 진입 1위 브랜드 {top_brand[0]}"
+summary = " ".join(concl); lead = f"{period} · K-뷰티 {TOPLBL} 일평균 {kshare[0]}→{kshare[2]}개 · 진입 1위 브랜드 {top_brand[0]}"
 ai = False; key = os.environ.get("ANTHROPIC_API_KEY")
 if key:
     prompt = ("당신은 화장품 ODM '제닉'(하이드로겔 마스크팩 중심) 영업팀용 아마존 US 뷰티 BSR 리포트 작성자입니다. 아래 집계만 근거로 쓰고 없는 사실·수치는 쓰지 마세요. 말투는 '~ 확인', '~ 견인' 같은 간결한 명사형 종결.\n"
@@ -190,7 +198,7 @@ if key:
         lead = str(j["lead"]); concl = [str(x) for x in j["conclusions"]][:6]; ai = True
     except Exception as e: print(f"[경고] AI 작성 실패: {e}", file=sys.stderr)
 sections.append({"h": "10) 결론 및 시사점", "type": "bullets", "items": concl})
-rep = {"id": rid, "title": f"{catname} BSR Top 100 리포트 · {period}", "period": period, "lead": lead, "ai": ai,
+rep = {"id": rid, "title": f"{catname} BSR {TOPLBL} 리포트 · {period}", "period": period, "lead": lead, "ai": ai,
        "generated": now.isoformat(timespec="minutes"), "sections": sections}
 db["reports"] = sorted([rep] + [r for r in db["reports"] if r["id"] != rid], key=lambda r: r["id"], reverse=True)[:24]
 save("data/bsr_reports.json", db); print(f"{rid} 리포트 생성 (AI={ai}, 제품 {len(P)}개)")
