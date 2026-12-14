@@ -1,193 +1,13 @@
 {
  "date": "2026-12-14",
  "category": "beauty",
- "collected": "2026-12-14T12:22+09:00",
+ "collected": "2026-12-14T19:36+09:00",
  "items": [
-  {
-   "rank": 1,
-   "asin": "B08KT2Z93D",
-   "title": "eos Shea Better Body Lotion- Vanilla Cashmere, 24-Hour Moisture, 16 fl oz | Natural Shea Butter & Oil, Whipped Vanilla & Caramel, Lasting Hydration, 100% Vegan & Cruelty-Free, Apply to Dry Skin",
-   "price": 9.97
-  },
-  {
-   "rank": 2,
-   "asin": "B09V7Z4TJG",
-   "title": "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care | Dual-Textured Facial Pad with 4.5% AHA Lactic Acid, 0.45% BHA Salicylic Acid - For All, Korean Skin Care, 70 Pads, 1 Pack",
-   "price": 14.6
-  },
-  {
-   "rank": 3,
-   "asin": "B0DGTMR754",
-   "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydration, Firming, Moisturizing & Elasticity Care, Korean Skincare, 28g x 4ea",
-   "price": 14.6
-  },
-  {
-   "rank": 4,
-   "asin": "B074PVTPBW",
-   "title": "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits & Whiteheads in 1 Use, Spot Treatment, Pimple Stickers for Face",
-   "price": 10.35
-  },
-  {
-   "rank": 5,
-   "asin": "B0BJS1NVKM",
-   "title": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs",
-   "price": 6.99
-  },
-  {
-   "rank": 6,
-   "asin": "B0BJYCRS51",
-   "title": "Body Restore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women & Men, Spa Stress Relief & Relaxation, 6 Scent Essential Oil Tablets",
-   "price": 13.99
-  },
-  {
-   "rank": 7,
-   "asin": "B0B2RM68G2",
-   "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Korean Skin Care",
-   "price": 19.0
-  },
-  {
-   "rank": 8,
-   "asin": "B01MRH7MR4",
-   "title": "Burt's Bees Lip Balm, Stocking Stuffer, Beeswax, 4 Tubes, 0.15 Oz | Four Flavors, Lip Moisturizer with Beeswax, Tint-Free, Natural Origin Conditioning Treatment, Easy to Take Anywhere",
-   "price": 9.83
-  },
-  {
-   "rank": 9,
-   "asin": "B014E2D6BY",
-   "title": "grace & stella Award Winning Eye Patches for Women (24 Pairs, Gold) - Vegan | Gold Under Eye Mask for Dark Circles, Puffy Eyes & Bags - Stocking Stuffers for Women, Gifts for Women, Gifts for Mom - Ve",
-   "price": 20.35
-  },
-  {
-   "rank": 10,
-   "asin": "B09W18N3GT",
-   "title": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist | Hair & Body Spray for Women",
-   "price": 20.8
-  },
-  {
-   "rank": 11,
-   "asin": "B07L5QGF38",
-   "title": "Cleverfy Shower Steamers, Stocking Stuffers for Women and Men, 6 Pack | Aromatherapy, Christmas & Birthday Gifts | for Teens, Mom, Adults, Wife, Sister, Best Friend, Kids | Self-Care & Relaxation",
-   "price": 9.99
-  },
-  {
-   "rank": 12,
-   "asin": "B0BX2TZZWG",
-   "title": "Tree Hut Vanilla Body Scrub, Exfoliating Sugar Scrub, Vegan, 18 Oz | Exfoliating & Nourishing with Shea Butter & Essential Oils, Body Exfoliator for All Skin Types, Self Care Gifts for Women",
-   "price": 7.99
-  },
-  {
-   "rank": 13,
-   "asin": "B09GYRBHBP",
-   "title": "Kitsch Elastic Hair Ties for Women - Black No-Damage Rubber Bands | Small Thick Hair Ponytail Holders and Hair Elastics, 12pcs",
-   "price": 5.99
-  },
-  {
-   "rank": 14,
-   "asin": "B0DGPSZVW3",
-   "title": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 1.69fl.oz | medicube Collagen Jelly Cream for Skin Barrier, Hydration & Plumping, 1.69 fl.oz",
-   "price": 10.08
-  },
-  {
-   "rank": 15,
-   "asin": "B07PBXXNCY",
-   "title": "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted, Makeup Remover Dry Wipes, Ultra Soft, 1 Pack, 50 Ct",
-   "price": 17.95
-  },
-  {
-   "rank": 16,
-   "asin": "B00U2VQZDS",
-   "title": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof Makeup, No Alcohol & Plant-Based Cloth, Twin Pack",
-   "price": 9.97
-  },
-  {
-   "rank": 17,
-   "asin": "B0GD6R7CFJ",
-   "title": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patches for Wrinkles, Smile Line Patches, Depuffing Eye Mask, Stocking Stuffers, Gifts for Women, Korean Skin Care",
-   "price": 23.0
-  },
-  {
-   "rank": 18,
-   "asin": "B09541P9WH",
-   "title": "Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon Basics)",
-   "price": 2.56
-  },
-  {
-   "rank": 19,
-   "asin": "B08H3JPH74",
-   "title": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, Defining, Curling, Multiplying, Buildable Mascara Formula, Up to 24HR Wear",
-   "price": 10.82
-  },
-  {
-   "rank": 20,
-   "asin": "B0GHMZXX8Y",
-   "title": "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam | Volufiline, NAD Stick Balm for the Look of Fine Lines, Under-Eyes, Neck, Plumping & Radiance for Line Care, Korean Skincare",
-   "price": 13.1
-  },
-  {
-   "rank": 21,
-   "asin": "B0DPHQRLJC",
-   "title": "eos Cashmere Body Wash- Vanilla Cashmere, Creamy Gel with Shea Butter, 16 fl oz",
-   "price": 9.98
-  },
-  {
-   "rank": 22,
-   "asin": "B01N9SPQHQ",
-   "title": "La Roche-Posay Toleriane Double Repair Face Moisturizer | Daily face cream with glycerin, niacinamide and ceramide for all skin types. Oil free and fragrance free.",
-   "price": 23.99
-  },
-  {
-   "rank": 23,
-   "asin": "B0DP542W7G",
-   "title": "TYMO Automatic Rotating Curling Iron, TYMO CURLPRO Beach Waves Hair Curler | 500 Million Ionic Curling Wand, Dual Voltage, Portable Lightweight for Travel, Ceramic Coating, 1 Inch, Pink",
-   "price": 49.86
-  },
-  {
-   "rank": 24,
-   "asin": "B0G38FGSKL",
-   "title": "medicube Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 Counts) | PDRN Retinol & Collagen Gel Mask - Eye Patches for the appearance of Dark Circles, Undereye Bags & Firming, Korean Skincare",
-   "price": 16.9
-  },
-  {
-   "rank": 25,
-   "asin": "B0C42HJRBF",
-   "title": "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Everyday Makeup + Skin Care Summer Essentials - Vegan - Pink Sugar (.5 Oz)",
-   "price": 24.0
-  },
-  {
-   "rank": 26,
-   "asin": "B0DBF65JYY",
-   "title": "medicube PDRN Pink Peptide Serum with Salmon DNA, Firmer, Even-Looking Skin | Pink Glow Serum with Peptides & Niacinamide for Hydration, Firm-Looking Skin & Uneven Tone Care, Korean Skincare, 1.01 fl.",
-   "price": 14.6
-  },
-  {
-   "rank": 27,
-   "asin": "B09542G9ZN",
-   "title": "Amazon Essentials 100% Cotton Rounds, 100 Count (Previously Amazon Basics)",
-   "price": 3.21
-  },
-  {
-   "rank": 28,
-   "asin": "B0BRMYHMS5",
-   "title": "medicube Wrapping Mask Collagen - Overnight Peel Off Facial Mask | Elasticity & Hydration Care, Reduces Sagging & Dullness - Hydrolyzed Collagen For Glowing Skin, Korean Skin Care, 2.53 fl.oz",
-   "price": 14.6
-  },
-  {
-   "rank": 29,
-   "asin": "B0FM2CCBS1",
-   "title": "eos Cashmere Body Mist- Vanilla, Body Spray for Women, Vegan, 6 fl oz",
-   "price": 12.98
-  },
-  {
-   "rank": 30,
-   "asin": "B011KMZ2WW",
-   "title": "O'Keeffe's Working Hands Hand Cream, 3 oz Travel Size Tube, 1 Pack | Extreme Dryness, Repairing Skincare, Cracked, Dry Hands",
-   "price": 5.1
-  },
   {
    "rank": 51,
    "asin": "B0BYBHRZ7T",
    "title": "Dr. Scholl's® Tired, Achy Feet Soothing & Reviving Foot Mask, 3 Pair, Warming Booties",
-   "price": 13.2
+   "price": 11.97
   },
   {
    "rank": 52,
@@ -211,7 +31,7 @@
    "rank": 55,
    "asin": "B0DG1DQ2S7",
    "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, 1.01 fl oz | Facial Serum for Blemish-Prone & Oily-Prone Skin, Lightweight & Hydrating Care, Hyaluronic Acid, Korean Skincare",
-   "price": 22.0
+   "price": 18.7
   },
   {
    "rank": 56,
@@ -331,7 +151,7 @@
    "rank": 75,
    "asin": "B096YCW214",
    "title": "UNA GELLA Almond Gel Nail Tips 504PCS Pre-Etched Clear Fake Nails Tips | Medium Almond Shape 12 Sizes Full Cover Soft Acrylic Press On Nail Extensions No C Curve Gift for Diy at Home",
-   "price": 9.98
+   "price": 9.99
   },
   {
    "rank": 76,
@@ -355,7 +175,7 @@
    "rank": 79,
    "asin": "B0014CZ16Q",
    "title": "Q-tips Cotton Swabs, Original, For Home, First Aid and Beauty, 100% Cotton, 500 Count",
-   "price": 3.86
+   "price": 3.87
   },
   {
    "rank": 80,
