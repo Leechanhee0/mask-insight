@@ -8,6 +8,7 @@ on:
       - "config.json"
       - "scripts/rankings_collect.py"
       - "scripts/rankings_from_csv.py"
+      - "scripts/bsr_collect.py"
       - ".github/workflows/update.yml"
   schedule:
     - cron: "30 22 * * *"   # 매일 07:30 (한국시간)
@@ -30,6 +31,8 @@ jobs:
         run: python scripts/rankings_from_csv.py
       - name: 공개 랭킹 수집 (화해·아마존 등)
         run: python scripts/rankings_collect.py
+      - name: 아마존 BSR 일별 수집
+        run: python scripts/bsr_collect.py
       - name: 뉴스 기반 자동 랭킹
         run: python scripts/rankings_from_news.py
       - name: 변경사항 저장
