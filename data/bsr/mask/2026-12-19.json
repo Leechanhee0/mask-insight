@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "category": "mask",
- "collected": "2026-12-19T07:58+09:00",
+ "collected": "2026-12-19T18:04+09:00",
  "items": [
   {
    "rank": 1,
@@ -43,7 +43,7 @@
    "rank": 7,
    "asin": "B0FWK57DL4",
    "title": "COSRX PDRN Exosome Korean Face Mask for Glass Skin, Peel off, 1.69 Fl Oz | Skinplaning Glaze Mask, Collagen Overnight Wrapping Mask for Smoother Glowing Skin, Elasticity & Hydration, Korean Skin Care",
-   "price": 11.9
+   "price": 11.3
   },
   {
    "rank": 8,
@@ -103,25 +103,25 @@
    "rank": 17,
    "asin": "B07RFQBXPW",
    "title": "TONYMOLY I'm Face Sheet Masks - Hydrating & Soothing Korean Skincare",
-   "price": 26.0
+   "price": 18.2
   },
   {
    "rank": 18,
+   "asin": "B0G114ZC16",
+   "title": "medicube PDRN Pink Peptide Ampoule Sheet Mask 10EA | Sheet Mask for Uneven Skin Tone Care - Glow & Hydration, Korean Skincare, 23ml x 10ea",
+   "price": 12.4
+  },
+  {
+   "rank": 19,
    "asin": "B0DXF85NY7",
    "title": "14 Pack Fruit Face Masks Skincare for Kids, Sheet Hydrating Facial Mask | Suitable All Skin Types, Bulk Collagen Face Mask for Women Skin Care, Birthday Party Spa Gifts for Teens Girls",
    "price": 8.99
   },
   {
-   "rank": 19,
+   "rank": 20,
    "asin": "B0DXZVNYKM",
    "title": "medicube Color-Changing Jelly Mask Duo - PDRN & Kojic Acid Gel Mask | Customize Your Glow with Firmness, Glass Glow & Tone Care, Powered by PDRN Collagen and Kojic Acid, Korean Skincare",
    "price": 28.12
-  },
-  {
-   "rank": 20,
-   "asin": "B0G114ZC16",
-   "title": "medicube PDRN Pink Peptide Ampoule Sheet Mask 10EA | Sheet Mask for Uneven Skin Tone Care - Glow & Hydration, Korean Skincare, 23ml x 10ea",
-   "price": 12.4
   },
   {
    "rank": 21,
@@ -137,21 +137,21 @@
   },
   {
    "rank": 23,
-   "asin": "B07L8XY5B7",
-   "title": "Bro Mask Korean Hydrogel Face Mask, 1 x 4 Masks, Stocking Stuffer for Men | Collagen, Vitamin C and Hyaluronic Acid Support Hydrated, Smoother Looking Skin Before Events or Weekly Care",
-   "price": 30.0
-  },
-  {
-   "rank": 24,
    "asin": "B0DXDGDZ1C",
    "title": "QUIA Collagen Overnight Wrapping Mask - Wake Up to Plumper, Firmer Skin | Peel-Off Korean Beauty Mask for Fine Lines and Dull Skin- Improves Elasticity and Hydration- Sensitive Skin Safe",
    "price": 29.99
   },
   {
+   "rank": 24,
+   "asin": "B07L8XY5B7",
+   "title": "Bro Mask Korean Hydrogel Face Mask, 1 x 4 Masks, Stocking Stuffer for Men | Collagen, Vitamin C and Hyaluronic Acid Support Hydrated, Smoother Looking Skin Before Events or Weekly Care",
+   "price": 30.0
+  },
+  {
    "rank": 25,
    "asin": "B0F8WW63MK",
    "title": "Burt's Bees Face Mask Bundle Set, 0.33 oz., 3 Masks | Includes Watermelon, Rose and Cucumber, Single Use Face Sheet Masks, 99 Percent Natural Origin",
-   "price": 7.65
+   "price": 8.6
   },
   {
    "rank": 26,
@@ -179,9 +179,9 @@
   },
   {
    "rank": 30,
-   "asin": "B0877CC5F2",
-   "title": "HOMMEFACE Men’s Revitalizing Hydrogel Face Sheet Mask Set, 5ct. | Hydrating, Anti-Aging, Beard-Friendly & Soothing with Hyaluronic Acid, Vitamins & Peptides, Korean Skincare",
-   "price": 19.99
+   "asin": "B081FK6L1G",
+   "title": "Aztec Secret– Indian Healing Clay 16 Oz – Deep Pore Cleansing Facial & Body Mask – The Original 100% Natural Calcium Bentonite Clay – New Version 2",
+   "price": 16.95
   }
  ]
 }
