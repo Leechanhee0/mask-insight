@@ -1,0 +1,2996 @@
+{
+ "reports": [
+  {
+   "id": "mask-2026-12-14~2026-12-21",
+   "title": "Amazon US Facial Masks BSR Top 60 리포트 · 12/14~12/21 (8일)",
+   "period": "12/14~12/21 (8일)",
+   "lead": "12/14~12/21 (8일) · K-뷰티 Top 60 일평균 18→19개 · 진입 1위 브랜드 Medicube",
+   "ai": false,
+   "generated": "2026-12-21T10:59+09:00",
+   "sections": [
+    {
+     "h": "1) 분석 설계",
+     "type": "text",
+     "text": "**Amazon US Facial Masks Best Sellers 상위 60개** 일별 수집 8일치(2026-12-14 ~ 2026-12-21)를 초반(12/14~12/15), 중반(12/16~12/18), 후반(12/19~12/21) 3구간으로 나눠 비교했습니다. 수집 범위에서 이탈한 날은 61위로 보정해 평균 순위를 계산했고, 브랜드는 제품명 앞부분으로 자동 인식했습니다(일부 오인식 가능). 제품명·가격은 수집 시점 표기 기준입니다."
+    },
+    {
+     "h": "2) 핵심 요약",
+     "type": "bullets",
+     "items": [
+      "K-뷰티 Top 60 일평균 진입 수: **18 → 17.7 → 19개** (초반→중반→후반), Top 10 내 K-뷰티 최대 **7개** (12/15)",
+      "기간 평균 1위 제품: **medicube Jelly Gel Mask with Salmon DNA PDRN Pin…** (Medicube, 평균 8.9위)",
+      "진입 수 1위 브랜드: **Medicube** (일평균 6.6개)",
+      "최대 상승: **BIODANCE Collagen Peptide Hydrogel Neck …** (BIODANCE) 61위 → 9.3위",
+      "최대 하락: **MEDIHEAL Madecassoside Essential Face Sh…** (MEDIHEAL) 6.5위 → 61위"
+     ]
+    },
+    {
+     "h": "3) K-뷰티 점유율 추이",
+     "type": "table",
+     "cols": [
+      "날짜",
+      "Top 10 내 K-뷰티",
+      "Top 30 내 K-뷰티",
+      "Top 60 내 K-뷰티"
+     ],
+     "rows": [
+      [
+       "12/14",
+       "6개",
+       "12개",
+       "24개"
+      ],
+      [
+       "12/15",
+       "7개",
+       "12개",
+       "12개"
+      ],
+      [
+       "12/16",
+       "7개",
+       "13개",
+       "23개"
+      ],
+      [
+       "12/17",
+       "7개",
+       "13개",
+       "22개"
+      ],
+      [
+       "12/18",
+       "5개",
+       "8개",
+       "8개"
+      ],
+      [
+       "12/19",
+       "6개",
+       "14개",
+       "14개"
+      ],
+      [
+       "12/20",
+       "6개",
+       "15개",
+       "21개"
+      ],
+      [
+       "12/21",
+       "6개",
+       "14개",
+       "22개"
+      ]
+     ]
+    },
+    {
+     "h": "4) 주요 제품 순위 히트맵 (평균 순위 상위 16)",
+     "type": "table",
+     "heat": 2,
+     "cols": [
+      "브랜드",
+      "제품",
+      "12/14",
+      "12/15",
+      "12/16",
+      "12/17",
+      "12/18",
+      "12/19",
+      "12/20",
+      "12/21"
+     ],
+     "rows": [
+      [
+       "Medicube",
+       "medicube Jelly Gel Mask with Salmo…",
+       1,
+       1,
+       1,
+       1,
+       "권외",
+       2,
+       2,
+       2
+      ],
+      [
+       "BIODANCE",
+       "BIODANCE Bio-Collagen Real Deep Ma…",
+       2,
+       2,
+       2,
+       2,
+       "권외",
+       1,
+       1,
+       1
+      ],
+      [
+       "Medicube",
+       "medicube Wrapping Mask Collagen - …",
+       3,
+       3,
+       3,
+       3,
+       "권외",
+       3,
+       3,
+       3
+      ],
+      [
+       "ZealSea",
+       "ZealSea Natural Face Mask Skincare…",
+       4,
+       5,
+       5,
+       5,
+       "권외",
+       4,
+       4,
+       4
+      ],
+      [
+       "SpaLife",
+       "SpaLife Beauty Holiday Treats Chri…",
+       5,
+       4,
+       4,
+       4,
+       "권외",
+       5,
+       7,
+       8
+      ],
+      [
+       "Celavi",
+       "Celavi Korean Face Mask Sheet Set,…",
+       7,
+       6,
+       6,
+       6,
+       "권외",
+       6,
+       5,
+       6
+      ],
+      [
+       "Cosrx",
+       "COSRX PDRN Exosome Korean Face Mas…",
+       8,
+       8,
+       8,
+       8,
+       "권외",
+       7,
+       6,
+       5
+      ],
+      [
+       "Sungboon Editor",
+       "SUNGBOON EDITOR Deep Collagen Over…",
+       11,
+       10,
+       10,
+       11,
+       "권외",
+       11,
+       12,
+       13
+      ],
+      [
+       "Bio-Collagen",
+       "Bio-Collagen Facial Mask 8 EA, Hyd…",
+       12,
+       12,
+       11,
+       12,
+       "권외",
+       10,
+       10,
+       11
+      ],
+      [
+       "ZealSea",
+       "ZealSea Clean Beauty Face Mask Ski…",
+       15,
+       16,
+       15,
+       15,
+       "권외",
+       12,
+       11,
+       9
+      ],
+      [
+       "SKINTIFIC",
+       "SKINTIFIC Deep Pore Cleansing Blac…",
+       13,
+       14,
+       14,
+       16,
+       "권외",
+       13,
+       13,
+       14
+      ],
+      [
+       "Medicube",
+       "medicube Zero Pore Blackhead Mud M…",
+       14,
+       13,
+       13,
+       14,
+       "권외",
+       16,
+       16,
+       15
+      ],
+      [
+       "KONEUK",
+       "KONEUK 14 Pack Sheet Face Masks Sk…",
+       10,
+       11,
+       12,
+       13,
+       "권외",
+       15,
+       17,
+       25
+      ],
+      [
+       "Tony Moly",
+       "TONYMOLY I'm Face Sheet Masks - Hy…",
+       17,
+       17,
+       17,
+       19,
+       "권외",
+       17,
+       15,
+       12
+      ],
+      [
+       "Cosrx",
+       "COSRX Advanced Snail Mucin Glass G…",
+       24,
+       21,
+       20,
+       20,
+       "권외",
+       14,
+       14,
+       17
+      ],
+      [
+       "14",
+       "14 Pack Fruit Face Masks Skincare …",
+       18,
+       20,
+       18,
+       18,
+       "권외",
+       19,
+       18,
+       20
+      ]
+     ]
+    },
+    {
+     "h": "5) 월간 랭킹 TOP 50 및 제품 특징 (보정 평균 순위 기준)",
+     "type": "table",
+     "cols": [
+      "순위",
+      "구간 평균(초→중→후)",
+      "진입 일수 (최고~최저)",
+      "브랜드",
+      "제품명",
+      "가격(최초→최종)",
+      "제품 특징"
+     ],
+     "rows": [
+      [
+       1,
+       "1→21→2",
+       "7일 (1~2위)",
+       "Medicube",
+       "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Coll…",
+       "$14.60→$14.60",
+       "키워드: collagen/pdrn/moisturizing/firming"
+      ],
+      [
+       2,
+       "2→21.7→1",
+       "7일 (1~2위)",
+       "BIODANCE",
+       "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & P…",
+       "$16.00→$16.00",
+       "키워드: collagen/hydrating/plumping/mask"
+      ],
+      [
+       3,
+       "3→22.3→3",
+       "7일 (3~3위)",
+       "Medicube",
+       "medicube Wrapping Mask Collagen - Overnight Peel Off F…",
+       "$14.60→$14.60",
+       "키워드: collagen/mask/peel"
+      ],
+      [
+       4,
+       "4.5→23.7→4",
+       "7일 (4~5위)",
+       "ZealSea",
+       "ZealSea Natural Face Mask Skincare for Women & Girls K…",
+       "$8.49→$8.49",
+       "키워드: sheet mask/set"
+      ],
+      [
+       5,
+       "4.5→23→6.7",
+       "7일 (4~8위)",
+       "SpaLife",
+       "SpaLife Beauty Holiday Treats Christmas Face Mask Bund…",
+       "$20.69→$19.54",
+       "키워드: hydrating/moisturizing/soothing/sheet mask"
+      ],
+      [
+       6,
+       "6.5→24.3→5.7",
+       "7일 (5~7위)",
+       "Celavi",
+       "Celavi Korean Face Mask Sheet Set, Facial Spa Masks fo…",
+       "$9.99→$9.99",
+       "키워드: collagen/aloe/hydrating/mask"
+      ],
+      [
+       7,
+       "8→25.7→6",
+       "7일 (5~8위)",
+       "Cosrx",
+       "COSRX PDRN Exosome Korean Face Mask for Glass Skin, Pe…",
+       "$11.90→$11.30",
+       "키워드: collagen/pdrn/mask/peel"
+      ],
+      [
+       8,
+       "10.5→27.3→12",
+       "7일 (10~13위)",
+       "Sungboon Editor",
+       "SUNGBOON EDITOR Deep Collagen Overnight Mask, Hydratin…",
+       "$15.20→$15.20",
+       "키워드: collagen/hydrating/wrinkle/sensitive skin"
+      ],
+      [
+       9,
+       "12→28→10.3",
+       "7일 (10~12위)",
+       "Bio-Collagen",
+       "Bio-Collagen Facial Mask 8 EA, Hydrating & Soothing Hy…",
+       "$9.99→$9.99",
+       "키워드: collagen/hydrating/soothing/mask"
+      ],
+      [
+       10,
+       "15.5→30.3→10.7",
+       "7일 (9~16위)",
+       "ZealSea",
+       "ZealSea Clean Beauty Face Mask Skincare Gift Set for W…",
+       "$12.74→$14.99",
+       "가격 변동 $13~$15, 키워드: glow/sheet mask/set"
+      ],
+      [
+       11,
+       "13.5→30.3→13.3",
+       "7일 (13~16위)",
+       "SKINTIFIC",
+       "SKINTIFIC Deep Pore Cleansing Blackhead Remover Face M…",
+       "$9.90→$9.90",
+       "키워드: exfoliating/pore/mask/stick"
+      ],
+      [
+       12,
+       "13.5→29.3→15.7",
+       "7일 (13~16위)",
+       "Medicube",
+       "medicube Zero Pore Blackhead Mud Mask - Pore Cleansing…",
+       "$14.60→$14.60",
+       "키워드: aha/bha/exfoliating/pore"
+      ],
+      [
+       13,
+       "10.5→28.7→19",
+       "7일 (10~25위)",
+       "KONEUK",
+       "KONEUK 14 Pack Sheet Face Masks Skincare, Hydrating Fa…",
+       "$8.09→$9.99",
+       "후반 하락, 가격 변동 $8~$10, 키워드: hydrating/mask/set"
+      ],
+      [
+       14,
+       "17→32.3→14.7",
+       "7일 (12~19위)",
+       "Tony Moly",
+       "TONYMOLY I'm Face Sheet Masks - Hydrating & Soothing K…",
+       "$26.00→$18.20",
+       "가격 변동 $18~$26, 키워드: hydrating/soothing"
+      ],
+      [
+       15,
+       "22.5→33.7→15",
+       "7일 (14~24위)",
+       "Cosrx",
+       "COSRX Advanced Snail Mucin Glass Glow Hydrogel Face Ma…",
+       "$10.50→$10.50",
+       "키워드: collagen/snail/mucin/glow"
+      ],
+      [
+       16,
+       "19→32.3→19",
+       "7일 (18~20위)",
+       "14",
+       "14 Pack Fruit Face Masks Skincare for Kids, Sheet Hydr…",
+       "$8.99→$8.99",
+       "키워드: collagen/hydrating/mask"
+      ],
+      [
+       17,
+       "9→26.7→33.3",
+       "6일 (9~21위)",
+       "Medicube",
+       "medicube PDRN Pink Peptide Ampoule Sheet Mask 10EA | S…",
+       "$12.40→$12.40",
+       "후반 하락, 키워드: peptide/pdrn/glow/sheet mask"
+      ],
+      [
+       18,
+       "15.5→31.3→25.3",
+       "7일 (15~30위)",
+       "QUIA",
+       "QUIA Collagen Overnight Wrapping Mask - Wake Up to Plu…",
+       "$29.99→$29.99",
+       "후반 하락, 키워드: collagen/sensitive skin/mask/peel"
+      ],
+      [
+       19,
+       "19→34→20.3",
+       "7일 (19~22위)",
+       "Quasi",
+       "Quasi Bio-Collagen Face Mask Overnight – Hydrating Kor…",
+       "$44.99→$44.99",
+       "키워드: niacinamide/collagen/hydrating/firming"
+      ],
+      [
+       20,
+       "19.5→35.7→27",
+       "7일 (18~28위)",
+       "Ebanel",
+       "Ebanel Bio Collagen Face Mask, Hydrating Overnight Kor…",
+       "$17.69→$17.69",
+       "가격 변동 $14~$18, 키워드: niacinamide/hyaluronic/collagen/ceramide"
+      ],
+      [
+       21,
+       "26→35.7→23.3",
+       "7일 (21~28위)",
+       "Burt's Bees",
+       "Burt's Bees Face Mask Bundle Set, 0.33 oz., 3 Masks | …",
+       "$7.61→$7.63",
+       "키워드: mask/set"
+      ],
+      [
+       22,
+       "28→39→26.3",
+       "7일 (24~29위)",
+       "Tony Moly",
+       "TONYMOLY x Squishmallows Korean Sheet Face Mask Variet…",
+       "$12.00→$12.00",
+       "키워드: niacinamide/vitamin c/cica/snail"
+      ],
+      [
+       23,
+       "24.5→34.3→36.7",
+       "6일 (20~29위)",
+       "Medicube",
+       "medicube Color-Changing Jelly Mask Duo - PDRN & Kojic …",
+       "$28.12→$28.12",
+       "후반 하락, 키워드: collagen/pdrn/glow/mask"
+      ],
+      [
+       24,
+       "45.5→39.3→20.7",
+       "6일 (16~30위)",
+       "Bro",
+       "Bro Mask Korean Hydrogel Face Mask, 1 x 4 Masks, Stock…",
+       "$30.00→$30.00",
+       "후반 상승, 키워드: hyaluronic/vitamin c/collagen/mask"
+      ],
+      [
+       25,
+       "6.5→25→61",
+       "4일 (6~7위)",
+       "MEDIHEAL",
+       "MEDIHEAL Madecassoside Essential Face Sheet Mask, Blem…",
+       "$13.13→$13.13",
+       "후반 하락, 키워드: ceramide/centella/soothing/repair"
+      ],
+      [
+       26,
+       "61→43.7→9.3",
+       "4일 (9~10위)",
+       "BIODANCE",
+       "BIODANCE Collagen Peptide Hydrogel Neck Patches for Ne…",
+       "$14.99→$14.99",
+       "후반 상승, 키워드: peptide/collagen/wrinkle/firming"
+      ],
+      [
+       27,
+       "46.5→27→43.3",
+       "6일 (7~37위)",
+       "Quasi",
+       "Quasi Salmon PDRN Collagen Mask – Korean Skin care Gel…",
+       "$32.99→$32.99",
+       "키워드: collagen/pdrn/firming/pore"
+      ],
+      [
+       28,
+       "49→26.3→45",
+       "6일 (8~39위)",
+       "Rejuran",
+       "REJURAN Turnover Mask, Patented c-PDRN Face Mask, 5 x …",
+       "$17.25→$17.25",
+       "키워드: pdrn/glow/mask"
+      ],
+      [
+       29,
+       "21→37.3→53",
+       "5일 (20~37위)",
+       "9",
+       "9 Pack Collagen Face Masks Skincare for Women, Hydrati…",
+       "$7.99→$8.99",
+       "후반 하락, 키워드: collagen/hydrating/mask/set"
+      ],
+      [
+       30,
+       "28→37.7→49.7",
+       "5일 (26~29위)",
+       "Kaely",
+       "Kaely 6 Pack Fruit Face Masks for Kids, Kids Face Mask…",
+       "$6.99→$6.99",
+       "후반 하락, 키워드: mask/kit/set"
+      ],
+      [
+       31,
+       "61→23→42.7",
+       "5일 (6~35위)",
+       "LOOPS",
+       "LOOPS Weekly Reset - Rejuvenating Korean Hydrogel Face…",
+       "$24.95→$24.95",
+       "후반 상승, 키워드: moisturizing/pore/mask"
+      ],
+      [
+       32,
+       "61→49→19.3",
+       "4일 (18~25위)",
+       "NEXTBEAU",
+       "NEXTBEAU Solution Sheet Mask Variety Pack, 10 Count (5…",
+       "$7.19→$7.19",
+       "후반 상승, 키워드: sheet mask"
+      ],
+      [
+       33,
+       "51→29.3→47",
+       "6일 (11~41위)",
+       "MEDIHEAL",
+       "MEDIHEAL Official Best Korean Sheet Mask - Collagen Es…",
+       "$22.00→$22.00",
+       "키워드: collagen/firming/sheet mask"
+      ],
+      [
+       34,
+       "61→24→47",
+       "5일 (5~40위)",
+       "Water",
+       "Water Sleeping Mask: Hydrating Korean Overnight Face M…",
+       "$33.00→$33.00",
+       "후반 상승, 키워드: niacinamide/hyaluronic/hydrating/barrier"
+      ],
+      [
+       35,
+       "50.5→29→51",
+       "5일 (9~40위)",
+       "Medicube",
+       "medicube EGF NAD Firming Serum Mask, Volume Sheet Mask…",
+       "$24.90→$24.90",
+       "키워드: hyaluronic/panthenol/anti-aging/firming"
+      ],
+      [
+       36,
+       "24→38.3→61",
+       "4일 (23~29위)",
+       "12",
+       "12 Pack Collagen Hydrating Face Masks Skincare, Face M…",
+       "$8.09→$9.99",
+       "후반 하락, 가격 변동 $8~$10, 키워드: collagen/hydrating/mask/set"
+      ],
+      [
+       37,
+       "47.5→31.7→53",
+       "6일 (13~51위)",
+       "Caudalie",
+       "Caudalie Instant Detox Mask, Pore Minimizing Pink Clay…",
+       "$22.00→$22.00",
+       "키워드: pore/mask"
+      ],
+      [
+       38,
+       "61→50.3→25.3",
+       "4일 (23~29위)",
+       "Dr.Jart+",
+       "Dr.Jart+ Cryo Rubber Cooling Korean Face Mask with Ser…",
+       "$16.50→$11.55",
+       "후반 상승, 가격 변동 $12~$16, 키워드: serum/mask/ampoule"
+      ],
+      [
+       39,
+       "61→22.3→53.3",
+       "4일 (2~38위)",
+       "Anua",
+       "Anua PDRN Hyaluronic Acid Capsule 100 Serum Mask, 10ea…",
+       "$20.40→$20.40",
+       "키워드: hyaluronic/collagen/pdrn/hydrating"
+      ],
+      [
+       40,
+       "48.5→33.7→51.3",
+       "6일 (16~48위)",
+       "YLNALO",
+       "YLNALO Blackhead Remover Mask Kit, Charcoal Peel Off F…",
+       "$9.99→$9.99",
+       "키워드: pimple/mask/peel/brush"
+      ],
+      [
+       41,
+       "53.5→33→49.7",
+       "6일 (12~46위)",
+       "Kiehl's",
+       "Kiehl's - Rare Earth Deep Pore Cleansing Mask, Visbily…",
+       "$32.90→$32.90",
+       "키워드: aloe/pore/mask"
+      ],
+      [
+       42,
+       "25.5→50.7→50.7",
+       "4일 (25~30위)",
+       "Aztec",
+       "Aztec Secret– Indian Healing Clay 16 Oz – Deep Pore Cl…",
+       "$16.95→$16.95",
+       "후반 하락, 키워드: pore/mask"
+      ],
+      [
+       43,
+       "52→32→52.3",
+       "6일 (15~49위)",
+       "LAUER",
+       "LAUER COSMETIC V Line Lifting Mask - Jawline Lift Coll…",
+       "$15.99→$15.99",
+       "키워드: hyaluronic/collagen/aloe/firming"
+      ],
+      [
+       44,
+       "49.5→36.3→51",
+       "6일 (17~49위)",
+       "18",
+       "18 Pcs Face Masks Skincare, Face Masks Bulk, Hydrating…",
+       "$12.95→$12.99",
+       "가격 변동 $10~$13, 키워드: hydrating/mask/set"
+      ],
+      [
+       45,
+       "47→51→38.3",
+       "4일 (26~33위)",
+       "Dr.Jart+",
+       "Dr.Jart+ Korean Face Sheet and Mud Masks | Hydrating, …",
+       "$39.00→$27.30",
+       "후반 상승, 가격 변동 $27~$39, 키워드: hydrating/soothing/pore/barrier"
+      ],
+      [
+       46,
+       "52.5→34→52",
+       "6일 (14~50위)",
+       "#OOTD",
+       "#OOTD Korean Sheet Mask Combo 30-Pack | Hydrating Face…",
+       "$34.19→$34.19",
+       "키워드: collagen/ceramide/cica/hydrating"
+      ],
+      [
+       47,
+       "61→41→43",
+       "3일 (1~34위)",
+       "The Ordinary",
+       "The Ordinary Salicylic Acid 2% Masque, Clarifying Char…",
+       "$13.80→$13.80",
+       "단기 스파이크, 후반 상승, 키워드: salicylic/mask"
+      ],
+      [
+       48,
+       "61→37.3→48",
+       "3일 (10~41위)",
+       "ZealSea",
+       "ZealSea Sea Grape Hydrating Sheet Masks for Women, 7 B…",
+       "$11.04→$11.04",
+       "단기 스파이크, 후반 상승, 키워드: hydrating/moisturizing/soothing/mask"
+      ],
+      [
+       49,
+       "61→36→50.3",
+       "4일 (3~53위)",
+       "Medicube",
+       "medicube PDRN Pink Tension Up Sheet Mask - 3-Step Cont…",
+       "$14.70→$14.70",
+       "후반 상승, 키워드: pdrn/caffeine/firming/sheet mask"
+      ],
+      [
+       50,
+       "61→61→25.7",
+       "2일 (8~8위)",
+       "MEDIHEAL",
+       "MEDIHEAL Rose PDRN Essential Face Sheet Mask, Healthy …",
+       "$13.13→$13.13",
+       "단기 스파이크, 후반 상승, 키워드: ceramide/pdrn/glow/sheet mask"
+      ]
+     ]
+    },
+    {
+     "h": "6) 월간 브랜드 파워 TOP 30 (Top 60 일평균 진입 수 기준)",
+     "type": "table",
+     "cols": [
+      "순위",
+      "브랜드",
+      "일평균 진입(초→중→후)",
+      "대표 2개 SKU",
+      "상위2개 집중도(CR2)",
+      "포트폴리오 진단"
+     ],
+     "rows": [
+      [
+       1,
+       "🇰🇷 Medicube",
+       "7.5→7→5.7",
+       "medicube Jelly Gel Mask wi… / medicube Wrapping Mask Col…",
+       "26%",
+       "12개 SKU · 포트폴리오 확장형 (다수 SKU 분산)"
+      ],
+      [
+       2,
+       "ZealSea",
+       "2→2→2.3",
+       "ZealSea Natural Face Mask … / ZealSea Clean Beauty Face …",
+       "82%",
+       "3개 SKU · 소수 히트 의존형"
+      ],
+      [
+       3,
+       "🇰🇷 MEDIHEAL",
+       "2→2→1.7",
+       "MEDIHEAL Official Best Kor… / MEDIHEAL Madecassoside Ess…",
+       "67%",
+       "5개 SKU · 균형형"
+      ],
+      [
+       4,
+       "🇰🇷 Tony Moly",
+       "2→1.3→2.3",
+       "TONYMOLY I'm Face Sheet Ma… / TONYMOLY x Squishmallows K…",
+       "93%",
+       "3개 SKU · 소수 히트 의존형"
+      ],
+      [
+       5,
+       "🇰🇷 Cosrx",
+       "2→1.3→2",
+       "COSRX PDRN Exosome Korean … / COSRX Advanced Snail Mucin…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       6,
+       "Quasi",
+       "1.5→1.7→1.7",
+       "Quasi Bio-Collagen Face Ma… / Quasi Salmon PDRN Collagen…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       7,
+       "🇰🇷 BIODANCE",
+       "1→1→2",
+       "BIODANCE Bio-Collagen Real… / BIODANCE Collagen Peptide …",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       8,
+       "12",
+       "1→2.3→0",
+       "12 Pack Collagen Hydrating… / 12 Pack Christmas Stocking…",
+       "78%",
+       "3개 SKU · 소수 히트 의존형"
+      ],
+      [
+       9,
+       "🇰🇷 Dr.Jart+",
+       "0.5→0.7→1.7",
+       "Dr.Jart+ Korean Face Sheet… / Dr.Jart+ Cryo Rubber Cooli…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       10,
+       "SpaLife",
+       "1→0.7→1",
+       "SpaLife Beauty Holiday Tre…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       11,
+       "Celavi",
+       "1→0.7→1",
+       "Celavi Korean Face Mask Sh…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       12,
+       "KONEUK",
+       "1→0.7→1",
+       "KONEUK 14 Pack Sheet Face …",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       13,
+       "🇰🇷 Sungboon Editor",
+       "1→0.7→1",
+       "SUNGBOON EDITOR Deep Colla…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       14,
+       "Bio-Collagen",
+       "1→0.7→1",
+       "Bio-Collagen Facial Mask 8…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       15,
+       "SKINTIFIC",
+       "1→0.7→1",
+       "SKINTIFIC Deep Pore Cleans…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       16,
+       "QUIA",
+       "1→0.7→1",
+       "QUIA Collagen Overnight Wr…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       17,
+       "14",
+       "1→0.7→1",
+       "14 Pack Fruit Face Masks S…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       18,
+       "9",
+       "2→0.7→0.3",
+       "9 Pack Collagen Face Masks… / 9 Pack Animal Face Masks S…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       19,
+       "Ebanel",
+       "1→0.7→1",
+       "Ebanel Bio Collagen Face M…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       20,
+       "Burt's Bees",
+       "1→0.7→1",
+       "Burt's Bees Face Mask Bund…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       21,
+       "Kiehl's",
+       "0.5→1→1",
+       "Kiehl's - Rare Earth Deep … / Kiehl's - Ultra Facial Ove…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       22,
+       "Caudalie",
+       "0.5→1→0.7",
+       "Caudalie Instant Detox Mas…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       23,
+       "YLNALO",
+       "0.5→1→0.7",
+       "YLNALO Blackhead Remover M…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       24,
+       "🇰🇷 Rejuran",
+       "0.5→1→0.7",
+       "REJURAN Turnover Mask, Pat…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       25,
+       "18",
+       "0.5→1→0.7",
+       "18 Pcs Face Masks Skincare…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       26,
+       "LAUER",
+       "0.5→1→0.7",
+       "LAUER COSMETIC V Line Lift…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       27,
+       "#OOTD",
+       "0.5→1→0.7",
+       "#OOTD Korean Sheet Mask Co…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       28,
+       "LAPCOS",
+       "0.5→1→0.7",
+       "LAPCOS Collagen Sheet Mask…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       29,
+       "MIXAROLA",
+       "0.5→1→0.7",
+       "MIXAROLA Collagen Glow Up …",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       30,
+       "TOSOWOONG",
+       "0.5→1→0.7",
+       "TOSOWOONG Real Blackhead M…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ]
+     ]
+    },
+    {
+     "h": "7-1) 급부상 🚀",
+     "type": "bullets",
+     "items": [
+      "**BIODANCE** BIODANCE Collagen Peptide Hydrogel Neck Patches fo… — 61위 → 9.3위",
+      "**NEXTBEAU** NEXTBEAU Solution Sheet Mask Variety Pack, 10 Coun… — 61위 → 19.3위",
+      "**Dr.Jart+** Dr.Jart+ Cryo Rubber Cooling Korean Face Mask with… — 61위 → 25.3위",
+      "**Bro** Bro Mask Korean Hydrogel Face Mask, 1 x 4 Masks, S… — 45.5위 → 20.7위",
+      "**LOOPS** LOOPS Weekly Reset - Rejuvenating Korean Hydrogel … — 61위 → 42.7위"
+     ]
+    },
+    {
+     "h": "7-2) 변동·하락 📉",
+     "type": "bullets",
+     "items": [
+      "**MEDIHEAL** MEDIHEAL Madecassoside Essential Face Sheet Mask, … — 6.5위 → 61위",
+      "**12** 12 Pack Collagen Hydrating Face Masks Skincare, Fa… — 24위 → 61위",
+      "**9** 9 Pack Collagen Face Masks Skincare for Women, Hyd… — 21위 → 53위",
+      "**Aztec** Aztec Secret– Indian Healing Clay 16 Oz – Deep Por… — 25.5위 → 50.7위",
+      "**Medicube** medicube PDRN Pink Peptide Ampoule Sheet Mask 10EA… — 9위 → 33.3위"
+     ]
+    },
+    {
+     "h": "7-3) 변동성 TOP 10",
+     "type": "table",
+     "cols": [
+      "순위",
+      "브랜드·제품",
+      "최고~최저 (스프레드)",
+      "궤적"
+     ],
+     "rows": [
+      [
+       1,
+       "Medicube · medicube Jelly Gel Mask with Salmon DN…",
+       "1~권외 (60)",
+       "1위(12/14)→1위(12/16)→2위(12/19)→2위(12/21)"
+      ],
+      [
+       2,
+       "BIODANCE · BIODANCE Bio-Collagen Real Deep Mask f…",
+       "1~권외 (60)",
+       "2위(12/14)→2위(12/16)→1위(12/19)→1위(12/21)"
+      ],
+      [
+       3,
+       "The Ordinary · The Ordinary Salicylic Acid 2% Masque,…",
+       "1~권외 (60)",
+       "권외(12/14)→권외(12/16)→권외(12/19)→34위(12/21)"
+      ],
+      [
+       4,
+       "Anua · Anua PDRN Hyaluronic Acid Capsule 100 …",
+       "2~권외 (59)",
+       "권외(12/14)→32위(12/16)→권외(12/19)→권외(12/21)"
+      ],
+      [
+       5,
+       "Medicube · medicube Wrapping Mask Collagen - Over…",
+       "3~권외 (58)",
+       "3위(12/14)→3위(12/16)→3위(12/19)→3위(12/21)"
+      ],
+      [
+       6,
+       "Medicube · medicube PDRN Pink Tension Up Sheet Ma…",
+       "3~권외 (58)",
+       "권외(12/14)→53위(12/16)→권외(12/19)→29위(12/21)"
+      ],
+      [
+       7,
+       "ZealSea · ZealSea Natural Face Mask Skincare for…",
+       "4~권외 (57)",
+       "4위(12/14)→5위(12/16)→4위(12/19)→4위(12/21)"
+      ],
+      [
+       8,
+       "SpaLife · SpaLife Beauty Holiday Treats Christma…",
+       "4~권외 (57)",
+       "5위(12/14)→4위(12/16)→5위(12/19)→8위(12/21)"
+      ],
+      [
+       9,
+       "Medicube · medicube Collagen Overnight Wrapping M…",
+       "4~권외 (57)",
+       "권외(12/14)→권외(12/16)→권외(12/19)→46위(12/21)"
+      ],
+      [
+       10,
+       "Celavi · Celavi Korean Face Mask Sheet Set, Fac…",
+       "5~권외 (56)",
+       "7위(12/14)→6위(12/16)→6위(12/19)→6위(12/21)"
+      ]
+     ]
+    },
+    {
+     "h": "8) 가격대 분포 (Top 60 일평균 제품 수)",
+     "type": "table",
+     "cols": [
+      "가격대",
+      "초반",
+      "중반",
+      "후반",
+      "초→후 증감"
+     ],
+     "rows": [
+      [
+       "$15 미만",
+       "23.5개",
+       "24.7개",
+       "28.0개",
+       "+4.5"
+      ],
+      [
+       "$15~30",
+       "15.5개",
+       "18.0개",
+       "16.3개",
+       "+0.8"
+      ],
+      [
+       "$30 초과",
+       "5.0개",
+       "7.0개",
+       "5.7개",
+       "+0.7"
+      ]
+     ]
+    },
+    {
+     "h": "9) 성분 키워드 (제품명 기준 Top 60 침투)",
+     "type": "table",
+     "cols": [
+      "키워드",
+      "일평균 침투(초→중→후)",
+      "증감",
+      "최근 주도 브랜드"
+     ],
+     "rows": [
+      [
+       1,
+       "collagen",
+       "22.5→20.3→22.3개",
+       "-1%",
+       "BIODANCE, Medicube"
+      ],
+      [
+       2,
+       "hyaluronic",
+       "4.0→7.7→6.3개",
+       "+58%",
+       "MEDIHEAL, Bro, HOMMEFACE"
+      ],
+      [
+       3,
+       "pdrn",
+       "7.0→8.0→6.0개",
+       "-14%",
+       "Medicube, Cosrx"
+      ],
+      [
+       4,
+       "niacinamide",
+       "3.5→3.0→3.7개",
+       "+5%",
+       "Quasi, Tony Moly, Ebanel"
+      ],
+      [
+       5,
+       "ceramide",
+       "3.0→2.3→2.7개",
+       "-11%",
+       "MEDIHEAL, Ebanel, #OOTD"
+      ],
+      [
+       6,
+       "aloe",
+       "2.5→3.3→2.7개",
+       "+7%",
+       "Celavi, Kiehl's, LAUER"
+      ],
+      [
+       7,
+       "peptide",
+       "2.5→2.0→2.3개",
+       "-7%",
+       "BIODANCE, LAPCOS"
+      ],
+      [
+       8,
+       "cica",
+       "2.0→2.3→2.3개",
+       "+17%",
+       "Tony Moly, VT Cosmetics, #OOTD"
+      ],
+      [
+       9,
+       "vitamin c",
+       "1.5→1.3→2.0개",
+       "+33%",
+       "Bro, Tony Moly"
+      ],
+      [
+       10,
+       "snail",
+       "2.0→1.3→2.0개",
+       "+0%",
+       "Cosrx, Tony Moly"
+      ],
+      [
+       11,
+       "mucin",
+       "2.0→1.3→2.0개",
+       "+0%",
+       "Cosrx, Tony Moly"
+      ],
+      [
+       12,
+       "centella",
+       "2.0→1.3→1.7개",
+       "-17%",
+       "Ebanel, SKIN1004, VT Cosmetics"
+      ],
+      [
+       13,
+       "retinol",
+       "0.0→1.0→1.0개",
+       "신규",
+       "SimplyVital"
+      ],
+      [
+       14,
+       "aha",
+       "1.0→0.7→1.0개",
+       "+0%",
+       "Medicube"
+      ],
+      [
+       15,
+       "bha",
+       "1.0→0.7→1.0개",
+       "+0%",
+       "Medicube"
+      ]
+     ]
+    },
+    {
+     "h": "9) 효능 키워드 (제품명 기준 Top 60 침투)",
+     "type": "table",
+     "cols": [
+      "키워드",
+      "일평균 침투(초→중→후)",
+      "증감",
+      "최근 주도 브랜드"
+     ],
+     "rows": [
+      [
+       1,
+       "hydrating",
+       "17.0→19.0→18.0개",
+       "+6%",
+       "BIODANCE, Celavi, SpaLife"
+      ],
+      [
+       2,
+       "firming",
+       "6.0→10.3→8.3개",
+       "+39%",
+       "Medicube, BIODANCE, Quasi"
+      ],
+      [
+       3,
+       "pore",
+       "7.5→9.0→8.3개",
+       "+11%",
+       "SKINTIFIC, Medicube, Dr.Jart+"
+      ],
+      [
+       4,
+       "glow",
+       "7.0→7.3→8.0개",
+       "+14%",
+       "Medicube, ZealSea, Cosrx"
+      ],
+      [
+       5,
+       "soothing",
+       "5.5→5.0→5.3개",
+       "-3%",
+       "SpaLife, Bio-Collagen, Tony Moly"
+      ],
+      [
+       6,
+       "moisturizing",
+       "2.0→3.0→3.7개",
+       "+83%",
+       "Medicube, SpaLife, ZealSea"
+      ],
+      [
+       7,
+       "sensitive skin",
+       "3.5→3.3→3.7개",
+       "+5%",
+       "Sungboon Editor, QUIA, VT Cosmetics"
+      ],
+      [
+       8,
+       "wrinkle",
+       "1.5→2.0→2.7개",
+       "+78%",
+       "BIODANCE, Sungboon Editor, MIXAROLA"
+      ],
+      [
+       9,
+       "exfoliating",
+       "2.0→1.3→2.0개",
+       "+0%",
+       "SKINTIFIC, Medicube"
+      ],
+      [
+       10,
+       "barrier",
+       "1.0→1.3→2.0개",
+       "+100%",
+       "MEDIHEAL, Dr.Jart+, Water"
+      ],
+      [
+       11,
+       "plumping",
+       "1.0→1.0→1.7개",
+       "+67%",
+       "BIODANCE, Medicube"
+      ],
+      [
+       12,
+       "acne",
+       "0.0→1.3→1.0개",
+       "신규",
+       "Differin"
+      ],
+      [
+       13,
+       "anti-aging",
+       "1.0→1.0→1.0개",
+       "+0%",
+       "HOMMEFACE"
+      ],
+      [
+       14,
+       "pimple",
+       "0.5→1.0→0.7개",
+       "+33%",
+       "YLNALO"
+      ],
+      [
+       15,
+       "oil control",
+       "0.5→1.0→0.7개",
+       "+33%",
+       "TOSOWOONG"
+      ]
+     ]
+    },
+    {
+     "h": "9) 제품 유형·제형 키워드 (제품명 기준 Top 60 침투)",
+     "type": "table",
+     "cols": [
+      "키워드",
+      "일평균 침투(초→중→후)",
+      "증감",
+      "최근 주도 브랜드"
+     ],
+     "rows": [
+      [
+       1,
+       "mask",
+       "43.0→49.0→47.7개",
+       "+11%",
+       "BIODANCE, Medicube"
+      ],
+      [
+       2,
+       "sheet mask",
+       "11.5→13.0→13.3개",
+       "+16%",
+       "ZealSea, MEDIHEAL, SpaLife"
+      ],
+      [
+       3,
+       "set",
+       "13.5→13.7→11.7개",
+       "-14%",
+       "ZealSea, Celavi, SpaLife"
+      ],
+      [
+       4,
+       "peel",
+       "4.0→3.3→5.0개",
+       "+25%",
+       "Medicube, Cosrx, QUIA"
+      ],
+      [
+       5,
+       "gel",
+       "3.5→3.3→3.0개",
+       "-14%",
+       "Medicube, Quasi, Differin"
+      ],
+      [
+       6,
+       "essence",
+       "2.0→2.3→2.3개",
+       "+17%",
+       "Celavi, LAPCOS, Permotary"
+      ],
+      [
+       7,
+       "serum",
+       "1.0→2.3→1.7개",
+       "+67%",
+       "Dr.Jart+"
+      ],
+      [
+       8,
+       "ampoule",
+       "1.5→1.3→1.7개",
+       "+11%",
+       "Dr.Jart+"
+      ],
+      [
+       9,
+       "stick",
+       "1.0→0.7→1.3개",
+       "+33%",
+       "SKINTIFIC, SKIN1004"
+      ],
+      [
+       10,
+       "brush",
+       "1.0→1.3→1.3개",
+       "+33%",
+       "YLNALO, Medicube"
+      ],
+      [
+       11,
+       "oil",
+       "0.5→1.0→1.0개",
+       "+100%",
+       "SKIN1004, TOSOWOONG"
+      ],
+      [
+       12,
+       "kit",
+       "1.5→1.7→1.0개",
+       "-33%",
+       "YLNALO"
+      ],
+      [
+       13,
+       "cream",
+       "0.5→0.0→0.3개",
+       "-33%",
+       "Kiehl's"
+      ]
+     ]
+    },
+    {
+     "h": "10) 결론 및 시사점",
+     "type": "bullets",
+     "items": [
+      "K-뷰티 Top 60 진입은 18개에서 19개로 확대. 제닉이 제조하는 하이드로겔·시트마스크 계열 제품과 직접 맞닿는 키워드(patch, mask, hydrogel)의 침투 변화를 4·9번 표에서 확인.",
+      "브랜드 파워 1위 Medicube: 12개 SKU · 포트폴리오 확장형 (다수 SKU 분산)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "beauty-2026-12-14~2026-12-21",
+   "title": "Amazon US Beauty & Personal Care BSR Top 60 리포트 · 12/14~12/21 (8일)",
+   "period": "12/14~12/21 (8일)",
+   "lead": "12/14~12/21 (8일) · K-뷰티 Top 60 일평균 8.5→13개 · 진입 1위 브랜드 Medicube",
+   "ai": false,
+   "generated": "2026-12-21T10:59+09:00",
+   "sections": [
+    {
+     "h": "1) 분석 설계",
+     "type": "text",
+     "text": "**Amazon US Beauty & Personal Care Best Sellers 상위 60개** 일별 수집 8일치(2026-12-14 ~ 2026-12-21)를 초반(12/14~12/15), 중반(12/16~12/18), 후반(12/19~12/21) 3구간으로 나눠 비교했습니다. 수집 범위에서 이탈한 날은 61위로 보정해 평균 순위를 계산했고, 브랜드는 제품명 앞부분으로 자동 인식했습니다(일부 오인식 가능). 제품명·가격은 수집 시점 표기 기준입니다."
+    },
+    {
+     "h": "2) 핵심 요약",
+     "type": "bullets",
+     "items": [
+      "K-뷰티 Top 60 일평균 진입 수: **8.5 → 10.7 → 13개** (초반→중반→후반), Top 10 내 K-뷰티 최대 **4개** (12/17)",
+      "기간 평균 1위 제품: **eos Shea Better Body Lotion- Vanilla Cashmere, 2…** (eos, 평균 8.5위)",
+      "진입 수 1위 브랜드: **Medicube** (일평균 7.4개)",
+      "최대 상승: **Aceoce Manicure Set Nail Clippers Set Gi…** (Aceoce) 61위 → 17.7위",
+      "최대 하락: **Luxe Color Changing Foundation for Matur…** (Luxe) 19위 → 61위"
+     ]
+    },
+    {
+     "h": "3) K-뷰티 점유율 추이",
+     "type": "table",
+     "cols": [
+      "날짜",
+      "Top 10 내 K-뷰티",
+      "Top 30 내 K-뷰티",
+      "Top 60 내 K-뷰티"
+     ],
+     "rows": [
+      [
+       "12/14",
+       "3개",
+       "4개",
+       "4개"
+      ],
+      [
+       "12/15",
+       "3개",
+       "9개",
+       "13개"
+      ],
+      [
+       "12/16",
+       "3개",
+       "8개",
+       "12개"
+      ],
+      [
+       "12/17",
+       "4개",
+       "8개",
+       "8개"
+      ],
+      [
+       "12/18",
+       "4개",
+       "8개",
+       "12개"
+      ],
+      [
+       "12/19",
+       "4개",
+       "8개",
+       "8개"
+      ],
+      [
+       "12/20",
+       "4개",
+       "9개",
+       "15개"
+      ],
+      [
+       "12/21",
+       "4개",
+       "9개",
+       "16개"
+      ]
+     ]
+    },
+    {
+     "h": "4) 주요 제품 순위 히트맵 (평균 순위 상위 16)",
+     "type": "table",
+     "heat": 2,
+     "cols": [
+      "브랜드",
+      "제품",
+      "12/14",
+      "12/15",
+      "12/16",
+      "12/17",
+      "12/18",
+      "12/19",
+      "12/20",
+      "12/21"
+     ],
+     "rows": [
+      [
+       "eos",
+       "eos Shea Better Body Lotion- Vanil…",
+       "권외",
+       1,
+       1,
+       1,
+       1,
+       1,
+       1,
+       1
+      ],
+      [
+       "Medicube",
+       "medicube Toner Pads Zero Pore Pad …",
+       "권외",
+       2,
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      [
+       "Medicube",
+       "medicube Jelly Gel Mask with Salmo…",
+       "권외",
+       3,
+       3,
+       3,
+       3,
+       4,
+       4,
+       5
+      ],
+      [
+       "BIODANCE",
+       "BIODANCE Bio-Collagen Real Deep Ma…",
+       "권외",
+       8,
+       6,
+       4,
+       4,
+       3,
+       3,
+       3
+      ],
+      [
+       "Mighty Patch",
+       "Mighty Patch Hero Cosmetics Origin…",
+       "권외",
+       5,
+       5,
+       6,
+       6,
+       6,
+       5,
+       4
+      ],
+      [
+       "Kitsch",
+       "Kitsch Satin Scrunchies for Women …",
+       "권외",
+       4,
+       4,
+       5,
+       7,
+       9,
+       10,
+       10
+      ],
+      [
+       "Burt's Bees",
+       "Burt's Bees Lip Balm, Stocking Stu…",
+       "권외",
+       7,
+       8,
+       8,
+       8,
+       7,
+       7,
+       7
+      ],
+      [
+       "Cleverfy",
+       "Cleverfy Shower Steamers, Stocking…",
+       "권외",
+       11,
+       9,
+       9,
+       9,
+       8,
+       8,
+       9
+      ],
+      [
+       "Tree Hut",
+       "Tree Hut Vanilla Body Scrub, Exfol…",
+       "권외",
+       9,
+       10,
+       11,
+       11,
+       11,
+       11,
+       11
+      ],
+      [
+       "BIODANCE",
+       "BIODANCE Hydrogel Eye Patches for …",
+       "권외",
+       17,
+       13,
+       10,
+       10,
+       10,
+       9,
+       8
+      ],
+      [
+       "grace",
+       "grace & stella Award Winning Eye P…",
+       "권외",
+       10,
+       12,
+       13,
+       13,
+       13,
+       12,
+       12
+      ],
+      [
+       "Kitsch",
+       "Kitsch Elastic Hair Ties for Women…",
+       "권외",
+       12,
+       11,
+       12,
+       12,
+       14,
+       13,
+       13
+      ],
+      [
+       "Sol de Janeiro",
+       "Sol de Janeiro Cheirosa Hair & Bod…",
+       "권외",
+       13,
+       14,
+       14,
+       14,
+       12,
+       14,
+       14
+      ],
+      [
+       "Body",
+       "Body Restore Shower Steamers Aroma…",
+       "권외",
+       6,
+       7,
+       7,
+       5,
+       5,
+       6,
+       "권외"
+      ],
+      [
+       "Clean",
+       "Clean Skin Club Clean Towels XL®, …",
+       "권외",
+       14,
+       15,
+       15,
+       15,
+       15,
+       15,
+       17
+      ],
+      [
+       "Neutrogena",
+       "Neutrogena Makeup Remover Wipes, 2…",
+       "권외",
+       15,
+       16,
+       16,
+       17,
+       17,
+       18,
+       23
+      ]
+     ]
+    },
+    {
+     "h": "5) 월간 랭킹 TOP 50 및 제품 특징 (보정 평균 순위 기준)",
+     "type": "table",
+     "cols": [
+      "순위",
+      "구간 평균(초→중→후)",
+      "진입 일수 (최고~최저)",
+      "브랜드",
+      "제품명",
+      "가격(최초→최종)",
+      "제품 특징"
+     ],
+     "rows": [
+      [
+       1,
+       "31→1→1",
+       "7일 (1~1위)",
+       "eos",
+       "eos Shea Better Body Lotion- Vanilla Cashmere, 24-Hour…",
+       "$9.97→$9.97",
+       "후반 상승, 키워드: shea/oil/lotion"
+      ],
+      [
+       2,
+       "31.5→2→2",
+       "7일 (2~2위)",
+       "Medicube",
+       "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation …",
+       "$14.60→$14.60",
+       "후반 상승, 키워드: salicylic/aha/bha/pore"
+      ],
+      [
+       3,
+       "32→3→4.3",
+       "7일 (3~5위)",
+       "Medicube",
+       "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Coll…",
+       "$14.60→$14.60",
+       "후반 상승, 키워드: collagen/pdrn/moisturizing/firming"
+      ],
+      [
+       4,
+       "34.5→4.7→3",
+       "7일 (3~8위)",
+       "BIODANCE",
+       "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & P…",
+       "$16.00→$16.00",
+       "후반 상승, 키워드: collagen/hydrating/plumping/mask"
+      ],
+      [
+       5,
+       "33→5.7→5",
+       "7일 (4~6위)",
+       "Mighty Patch",
+       "Mighty Patch Hero Cosmetics Original Nighttime Acne Pi…",
+       "$10.35→$10.35",
+       "후반 상승, 키워드: acne/pimple/patch/hydrocolloid"
+      ],
+      [
+       6,
+       "32.5→5.3→9.7",
+       "7일 (4~10위)",
+       "Kitsch",
+       "Kitsch Satin Scrunchies for Women - Softer Than Silk, …",
+       "$6.99→$9.99",
+       "후반 상승, 가격 변동 $7~$10"
+      ],
+      [
+       7,
+       "34→8→7",
+       "7일 (7~8위)",
+       "Burt's Bees",
+       "Burt's Bees Lip Balm, Stocking Stuffer, Beeswax, 4 Tub…",
+       "$9.84→$10.48",
+       "후반 상승, 키워드: lip/balm/tint"
+      ],
+      [
+       8,
+       "36→9→8.3",
+       "7일 (8~11위)",
+       "Cleverfy",
+       "Cleverfy Shower Steamers, Stocking Stuffers for Women …",
+       "$9.99→$9.99",
+       "후반 상승"
+      ],
+      [
+       9,
+       "35→10.7→11",
+       "7일 (9~11위)",
+       "Tree Hut",
+       "Tree Hut Vanilla Body Scrub, Exfoliating Sugar Scrub, …",
+       "$7.99→$7.99",
+       "후반 상승, 키워드: shea/exfoliating/scrub"
+      ],
+      [
+       10,
+       "39→11→9",
+       "7일 (8~17위)",
+       "BIODANCE",
+       "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen …",
+       "$19.00→$19.00",
+       "후반 상승, 키워드: peptide/collagen/mask"
+      ],
+      [
+       11,
+       "35.5→12.7→12.3",
+       "7일 (10~13위)",
+       "grace",
+       "grace & stella Award Winning Eye Patches for Women (24…",
+       "$20.35→$20.35",
+       "후반 상승, 키워드: dark circles/mask"
+      ],
+      [
+       12,
+       "36.5→11.7→13.3",
+       "7일 (11~14위)",
+       "Kitsch",
+       "Kitsch Elastic Hair Ties for Women - Black No-Damage R…",
+       "$5.99→$7.99",
+       "후반 상승, 가격 변동 $6~$8"
+      ],
+      [
+       13,
+       "37→14→13.3",
+       "7일 (12~14위)",
+       "Sol de Janeiro",
+       "Sol de Janeiro Cheirosa Hair & Body Perfume Mist | Hai…",
+       "$20.80→$20.80",
+       "후반 상승, 키워드: mist/spray"
+      ],
+      [
+       14,
+       "33.5→6.3→24",
+       "6일 (5~7위)",
+       "Body",
+       "Body Restore Shower Steamers Aromatherapy, Gifts for W…",
+       "$13.99→$15.99",
+       "후반 상승, 가격 변동 $10~$16, 키워드: oil"
+      ],
+      [
+       15,
+       "37.5→15→15.7",
+       "7일 (14~17위)",
+       "Clean",
+       "Clean Skin Club Clean Towels XL®, 100% USDA Biobased F…",
+       "$17.95→$15.26",
+       "후반 상승, 키워드: wipes"
+      ],
+      [
+       16,
+       "38→16.3→19.3",
+       "7일 (15~23위)",
+       "Neutrogena",
+       "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Dai…",
+       "$9.97→$9.97",
+       "후반 상승, 키워드: oil/wipes"
+      ],
+      [
+       17,
+       "40.5→19.7→16",
+       "7일 (16~22위)",
+       "Medicube",
+       "medicube Multi Balm Stick PDRN Collagen Volume, Firmin…",
+       "$13.10→$13.10",
+       "후반 상승, 키워드: collagen/pdrn/firming/plumping"
+      ],
+      [
+       18,
+       "40→18→22",
+       "7일 (17~24위)",
+       "Maybelline",
+       "Maybelline Lash Sensational Sky High Mascara, Volumizi…",
+       "$10.82→$10.82",
+       "후반 상승, 키워드: volumizing/mascara"
+      ],
+      [
+       19,
+       "41→20.7→21.7",
+       "7일 (19~25위)",
+       "eos",
+       "eos Cashmere Body Wash- Vanilla Cashmere, Creamy Gel w…",
+       "$9.98→$9.98",
+       "후반 상승, 키워드: shea/gel"
+      ],
+      [
+       20,
+       "42→21.7→25",
+       "7일 (20~26위)",
+       "Summer Fridays",
+       "Summer Fridays Lip Butter Balm - Moisturizing Lip Glos…",
+       "$24.00→$24.00",
+       "후반 상승, 키워드: shea/moisturizing/lip/balm"
+      ],
+      [
+       21,
+       "43→25→23",
+       "7일 (21~26위)",
+       "Medicube",
+       "medicube PDRN Pink Peptide Serum with Salmon DNA, Firm…",
+       "$14.60→$14.60",
+       "후반 상승, 키워드: niacinamide/peptide/pdrn/glow"
+      ],
+      [
+       22,
+       "61→24.3→17.7",
+       "6일 (15~25위)",
+       "Aceoce",
+       "Aceoce Manicure Set Nail Clippers Set Gifts for Men Ma…",
+       "$9.99→$9.99",
+       "후반 상승, 키워드: kit/set"
+      ],
+      [
+       23,
+       "39.5→19.7→37.7",
+       "6일 (18~29위)",
+       "Amazon",
+       "Amazon Essentials Cotton Swabs, 500 Count (Previously …",
+       "$2.56→$2.57",
+       "-"
+      ],
+      [
+       24,
+       "61→25.7→20",
+       "6일 (19~26위)",
+       "EADEM",
+       "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for…",
+       "$24.00→$24.00",
+       "후반 상승, 키워드: moisturizing/lip/balm"
+      ],
+      [
+       25,
+       "38→23.7→44",
+       "6일 (15~44위)",
+       "Burt's Bees",
+       "Burt's Bees Classics Gift Set, 6 Products in Giftable …",
+       "$17.50→$17.50",
+       "키워드: repair/cream/lip/balm"
+      ],
+      [
+       26,
+       "45.5→29→37.7",
+       "6일 (26~30위)",
+       "eos",
+       "eos Cashmere Body Mist- Vanilla, Body Spray for Women,…",
+       "$12.98→$12.98",
+       "키워드: mist/spray"
+      ],
+      [
+       27,
+       "44→28→40",
+       "6일 (27~30위)",
+       "Medicube",
+       "medicube Wrapping Mask Collagen - Overnight Peel Off F…",
+       "$14.60→$14.60",
+       "키워드: collagen/mask/peel"
+      ],
+      [
+       28,
+       "41.5→24.3→50.3",
+       "5일 (22~29위)",
+       "La Roche-Posay",
+       "La Roche-Posay Toleriane Double Repair Face Moisturize…",
+       "$24.99→$24.99",
+       "후반 하락, 키워드: niacinamide/ceramide/repair/cream"
+      ],
+      [
+       29,
+       "24.5→47→43",
+       "6일 (9~41위)",
+       "Medicube",
+       "medicube Capsule Cream with Salmon DNA PDRN, Glow & Fi…",
+       "$16.10→$16.10",
+       "후반 하락, 키워드: collagen/pdrn/firming/glow"
+      ],
+      [
+       30,
+       "20.5→43.3→49.7",
+       "6일 (7~45위)",
+       "Bedazzling",
+       "Bedazzling Kit 48000Pcs 60 Colors 3mm Resin Jelly Rhin…",
+       "$31.99→$33.99",
+       "후반 하락, 키워드: kit"
+      ],
+      [
+       31,
+       "61→47.7→19.3",
+       "4일 (18~21위)",
+       "Medicube",
+       "medicube Collagen Jelly Cream, Moisturizing Cream for …",
+       "$15.40→$15.40",
+       "후반 상승, 키워드: niacinamide/collagen/moisturizing/barrier"
+      ],
+      [
+       32,
+       "21.5→48.7→45.3",
+       "6일 (4~45위)",
+       "La Roche-Posay",
+       "La Roche-Posay Cicaplast Balm B5, Barrier Repair Cream…",
+       "$13.69→$13.69",
+       "후반 하락, 키워드: centella/panthenol/shea/repair"
+      ],
+      [
+       33,
+       "39.5→47.7→36.7",
+       "6일 (22~51위)",
+       "HAPPY",
+       "HAPPY NUTS Comfort Cream Anti Chafing Deodorant - Stoc…",
+       "$13.99→$9.99",
+       "가격 변동 $10~$14, 키워드: cream"
+      ],
+      [
+       34,
+       "22→48.3→51.3",
+       "5일 (6~45위)",
+       "NOONI",
+       "NOONI Korean Lip Oil - Applewine - pH Color-Changing P…",
+       "$9.99→$9.99",
+       "후반 하락, 키워드: moisturizing/plumping/lip/oil"
+      ],
+      [
+       35,
+       "61→50.7→23.3",
+       "4일 (18~30위)",
+       "eos",
+       "eos Shea Better Hand Cream - Vanilla Cashmere, Instant…",
+       "$3.97→$3.97",
+       "후반 상승, 키워드: shea/cream"
+      ],
+      [
+       36,
+       "38.5→32.7→61",
+       "3일 (16~20위)",
+       "Medicube",
+       "medicube Collagen Jelly Cream, Moisturizing Cream for …",
+       "$10.08→$10.08",
+       "단기 스파이크, 후반 하락, 키워드: collagen/moisturizing/plumping/barrier"
+      ],
+      [
+       37,
+       "33→49.3→49",
+       "6일 (19~47위)",
+       "Aquaphor",
+       "Aquaphor Lip Repair Ointment, Value Pack, 2 x 0.35 FL …",
+       "$8.36→$8.36",
+       "후반 하락, 키워드: shea/repair/lip/balm"
+      ],
+      [
+       38,
+       "46→42→48",
+       "5일 (31~44위)",
+       "PanOxyl",
+       "PanOxyl Acne Foaming Wash, 10% Benzoyl Peroxide, For F…",
+       "$9.23→$9.88",
+       "키워드: acne/cleanser"
+      ],
+      [
+       39,
+       "47→43.3→46.7",
+       "5일 (33~40위)",
+       "Nizoral",
+       "Nizoral Anti-Dandruff Shampoo with 1% Ketoconazole, Fr…",
+       "$16.88→$16.88",
+       "키워드: shampoo"
+      ],
+      [
+       40,
+       "26→44→61",
+       "4일 (10~42위)",
+       "grace",
+       "grace & stella Under Eye Serum Roller with Cooling Met…",
+       "$8.60→$8.60",
+       "후반 하락, 키워드: caffeine/brightening/serum/cream"
+      ],
+      [
+       41,
+       "29.5→44.3→61",
+       "4일 (14~45위)",
+       "L3",
+       "L3 Level 3 Hair Texture Powder for Men, Volume, Natura…",
+       "$9.99→$9.99",
+       "후반 하락"
+      ],
+      [
+       42,
+       "34→47.3→55.7",
+       "5일 (20~48위)",
+       "DAE",
+       "DAE Cactus Fruit 3-in1 Styling Cream & Taming Wand - T…",
+       "$16.00→$20.00",
+       "후반 하락, 가격 변동 $16~$20, 키워드: cream"
+      ],
+      [
+       43,
+       "19→52→61",
+       "4일 (3~48위)",
+       "Luxe",
+       "Luxe Color Changing Foundation for Mature Skin, Color …",
+       "$28.99→$29.99",
+       "후반 하락, 키워드: hyaluronic/hydrating"
+      ],
+      [
+       44,
+       "23→52→61",
+       "3일 (5~41위)",
+       "Anua",
+       "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, …",
+       "$18.70→$18.70",
+       "단기 스파이크, 후반 하락, 키워드: hyaluronic/azelaic/hydrating/soothing"
+      ],
+      [
+       45,
+       "46.5→42.7→56.3",
+       "5일 (31~60위)",
+       "Kitsch",
+       "Kitsch Dermaplane Razor for Women Face – Terracotta, 1…",
+       "$6.74→$9.99",
+       "후반 하락, 가격 변동 $7~$10, 키워드: exfoliating"
+      ],
+      [
+       46,
+       "61→61→28.3",
+       "3일 (27~30위)",
+       "Medicube",
+       "medicube Facial Cleanser Zero Pore Capsule Foam Cleans…",
+       "$12.50→$12.50",
+       "단기 스파이크, 후반 상승, 키워드: aha/bha/pore/cleanser"
+      ],
+      [
+       47,
+       "33.5→53.7→54.7",
+       "6일 (17~52위)",
+       "e.l.f.",
+       "e.l.f. Cream Glide Lip Liner, Highly-Pigmented Pencil …",
+       "$2.00→$2.00",
+       "후반 하락, 키워드: cream/lip"
+      ],
+      [
+       48,
+       "52.5→49.7→47",
+       "5일 (38~46위)",
+       "LANEIGE",
+       "LANEIGE Lip Sleeping Mask: Nourish, Hydrate, Vitamin C…",
+       "$31.20→$31.20",
+       "가격 변동 $24~$31, 키워드: vitamin c/shea/mask/lip"
+      ],
+      [
+       49,
+       "28→52.7→61",
+       "3일 (13~43위)",
+       "Nautica",
+       "Nautica Voyage Eau de Toilette, Men's Fragrance, 3.3 f…",
+       "$16.44→$16.44",
+       "단기 스파이크, 후반 하락"
+      ],
+      [
+       50,
+       "31.5→61→51",
+       "2일 (2~31위)",
+       "Dr.Althea",
+       "Dr.Althea 345 Relief Cream, 1.69 Fl Oz (Ver.2 - Pack o…",
+       "$18.90→$18.90",
+       "단기 스파이크, 후반 하락, 키워드: acne/sensitive skin/cream"
+      ]
+     ]
+    },
+    {
+     "h": "6) 월간 브랜드 파워 TOP 30 (Top 60 일평균 진입 수 기준)",
+     "type": "table",
+     "cols": [
+      "순위",
+      "브랜드",
+      "일평균 진입(초→중→후)",
+      "대표 2개 SKU",
+      "상위2개 집중도(CR2)",
+      "포트폴리오 진단"
+     ],
+     "rows": [
+      [
+       1,
+       "🇰🇷 Medicube",
+       "5.5→7.3→8.7",
+       "medicube Toner Pads Zero P… / medicube Jelly Gel Mask wi…",
+       "24%",
+       "12개 SKU · 포트폴리오 확장형 (다수 SKU 분산)"
+      ],
+      [
+       2,
+       "Kitsch",
+       "2.5→4→3.7",
+       "Kitsch Satin Scrunchies fo… / Kitsch Elastic Hair Ties f…",
+       "50%",
+       "9개 SKU · 균형형"
+      ],
+      [
+       3,
+       "eos",
+       "1.5→4→4",
+       "eos Shea Better Body Lotio… / eos Cashmere Body Wash- Va…",
+       "52%",
+       "5개 SKU · 균형형"
+      ],
+      [
+       4,
+       "Burt's Bees",
+       "1→2.3→2",
+       "Burt's Bees Lip Balm, Stoc… / Burt's Bees Classics Gift …",
+       "87%",
+       "3개 SKU · 소수 히트 의존형"
+      ],
+      [
+       5,
+       "🇰🇷 BIODANCE",
+       "1→2→2",
+       "BIODANCE Bio-Collagen Real… / BIODANCE Hydrogel Eye Patc…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       6,
+       "grace",
+       "1.5→1.7→1.7",
+       "grace & stella Award Winni… / grace & stella Under Eye S…",
+       "85%",
+       "3개 SKU · 소수 히트 의존형"
+      ],
+      [
+       7,
+       "La Roche-Posay",
+       "1.5→1.7→1",
+       "La Roche-Posay Cicaplast B… / La Roche-Posay Toleriane D…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       8,
+       "e.l.f.",
+       "1.5→1→1.3",
+       "e.l.f. Cream Glide Lip Lin… / e.l.f. Squeeze Me More Lip…",
+       "90%",
+       "3개 SKU · 소수 히트 의존형"
+      ],
+      [
+       9,
+       "Sol de Janeiro",
+       "0.5→1→1.7",
+       "Sol de Janeiro Cheirosa Ha… / Sol de Janeiro Jet Set | T…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       10,
+       "Amazon",
+       "1→1.3→0.7",
+       "Amazon Essentials Cotton S… / Amazon Essentials 100% Cot…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       11,
+       "🇰🇷 Anua",
+       "1→0.3→1.3",
+       "Anua Azelaic Acid 10 Hyalu… / Anua PDRN Hyaluronic Acid …",
+       "71%",
+       "3개 SKU · 균형형"
+      ],
+      [
+       12,
+       "Aquaphor",
+       "1→0.7→1",
+       "Aquaphor Lip Repair Ointme… / Aquaphor Lip Repair Stick,…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       13,
+       "Mighty Patch",
+       "0.5→1→1",
+       "Mighty Patch Hero Cosmetic…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       14,
+       "Body",
+       "0.5→1→1",
+       "Body Restore Shower Steame… / Body Restore Shower Steame…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       15,
+       "Tree Hut",
+       "0.5→1→1",
+       "Tree Hut Vanilla Body Scru…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       16,
+       "Cleverfy",
+       "0.5→1→1",
+       "Cleverfy Shower Steamers, …",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       17,
+       "Clean",
+       "0.5→1→1",
+       "Clean Skin Club Clean Towe…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       18,
+       "Neutrogena",
+       "0.5→1→1",
+       "Neutrogena Makeup Remover …",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       19,
+       "Maybelline",
+       "0.5→1→1",
+       "Maybelline Lash Sensationa…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       20,
+       "Summer Fridays",
+       "0.5→1→1",
+       "Summer Fridays Lip Butter …",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       21,
+       "Bedazzling",
+       "1→0.7→0.7",
+       "Bedazzling Kit 48000Pcs 60…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       22,
+       "HAPPY",
+       "1→0.7→0.7",
+       "HAPPY NUTS Comfort Cream A…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       23,
+       "Aceoce",
+       "0→1→1",
+       "Aceoce Manicure Set Nail C…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       24,
+       "EADEM",
+       "0→1→1",
+       "EADEM Tinted Lip Balm, Moi…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       25,
+       "NOONI",
+       "1→0.7→0.3",
+       "NOONI Korean Lip Oil - App…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       26,
+       "DAE",
+       "1→0.7→0.3",
+       "DAE Cactus Fruit 3-in1 Sty…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       27,
+       "HUONUL",
+       "1→0.7→0.3",
+       "HUONUL 2X/3X/10X Magnifyin…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ],
+      [
+       28,
+       "L'Oreal",
+       "1.5→0.7→0",
+       "L'Oreal Paris Infallible 3… / L’Oreal Paris Original Tel…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       29,
+       "O'Keeffe's",
+       "0.5→0.3→1",
+       "O'Keeffe's Working Hands H… / O'Keeffe's Working Hands H…",
+       "100%",
+       "2개 SKU · 소수 히트 의존형"
+      ],
+      [
+       30,
+       "PanOxyl",
+       "0.5→0.7→0.7",
+       "PanOxyl Acne Foaming Wash,…",
+       "100%",
+       "1개 SKU · 단일 제품형"
+      ]
+     ]
+    },
+    {
+     "h": "7-1) 급부상 🚀",
+     "type": "bullets",
+     "items": [
+      "**Aceoce** Aceoce Manicure Set Nail Clippers Set Gifts for Me… — 61위 → 17.7위",
+      "**Medicube** medicube Collagen Jelly Cream, Moisturizing Cream … — 61위 → 19.3위",
+      "**EADEM** EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube… — 61위 → 20위",
+      "**eos** eos Shea Better Hand Cream - Vanilla Cashmere, Ins… — 61위 → 23.3위",
+      "**Medicube** medicube Facial Cleanser Zero Pore Capsule Foam Cl… — 61위 → 28.3위"
+     ]
+    },
+    {
+     "h": "7-2) 변동·하락 📉",
+     "type": "bullets",
+     "items": [
+      "**Luxe** Luxe Color Changing Foundation for Mature Skin, Co… — 19위 → 61위",
+      "**Anua** Anua Azelaic Acid 10 Hyaluron Redness Soothing Ser… — 23위 → 61위",
+      "**grace** grace & stella Under Eye Serum Roller with Cooling… — 26위 → 61위",
+      "**Nautica** Nautica Voyage Eau de Toilette, Men's Fragrance, 3… — 28위 → 61위",
+      "**L3** L3 Level 3 Hair Texture Powder for Men, Volume, Na… — 29.5위 → 61위"
+     ]
+    },
+    {
+     "h": "7-3) 변동성 TOP 10",
+     "type": "table",
+     "cols": [
+      "순위",
+      "브랜드·제품",
+      "최고~최저 (스프레드)",
+      "궤적"
+     ],
+     "rows": [
+      [
+       1,
+       "eos · eos Shea Better Body Lotion- Vanilla C…",
+       "1~권외 (60)",
+       "권외(12/14)→1위(12/16)→1위(12/19)→1위(12/21)"
+      ],
+      [
+       2,
+       "Medicube · medicube Toner Pads Zero Pore Pad 2.0 …",
+       "2~권외 (59)",
+       "권외(12/14)→2위(12/16)→2위(12/19)→2위(12/21)"
+      ],
+      [
+       3,
+       "Luxe · Luxe Color Changing Foundation for Mat…",
+       "3~권외 (58)",
+       "3위(12/14)→47위(12/16)→권외(12/19)→권외(12/21)"
+      ],
+      [
+       4,
+       "Medicube · medicube Jelly Gel Mask with Salmon DN…",
+       "3~권외 (58)",
+       "권외(12/14)→3위(12/16)→4위(12/19)→5위(12/21)"
+      ],
+      [
+       5,
+       "BIODANCE · BIODANCE Bio-Collagen Real Deep Mask f…",
+       "3~권외 (58)",
+       "권외(12/14)→6위(12/16)→3위(12/19)→3위(12/21)"
+      ],
+      [
+       6,
+       "La Roche-Posay · La Roche-Posay Cicaplast Balm B5, Barr…",
+       "4~권외 (57)",
+       "4위(12/14)→45위(12/16)→권외(12/19)→37위(12/21)"
+      ],
+      [
+       7,
+       "Kitsch · Kitsch Satin Scrunchies for Women - So…",
+       "4~권외 (57)",
+       "권외(12/14)→4위(12/16)→9위(12/19)→10위(12/21)"
+      ],
+      [
+       8,
+       "Mighty Patch · Mighty Patch Hero Cosmetics Original N…",
+       "4~권외 (57)",
+       "권외(12/14)→5위(12/16)→6위(12/19)→4위(12/21)"
+      ],
+      [
+       9,
+       "Anua · Anua Azelaic Acid 10 Hyaluron Redness …",
+       "5~권외 (56)",
+       "5위(12/14)→34위(12/16)→권외(12/19)→권외(12/21)"
+      ],
+      [
+       10,
+       "Body · Body Restore Shower Steamers Aromather…",
+       "5~권외 (56)",
+       "권외(12/14)→7위(12/16)→5위(12/19)→권외(12/21)"
+      ]
+     ]
+    },
+    {
+     "h": "8) 가격대 분포 (Top 60 일평균 제품 수)",
+     "type": "table",
+     "cols": [
+      "가격대",
+      "초반",
+      "중반",
+      "후반",
+      "초→후 증감"
+     ],
+     "rows": [
+      [
+       "$15 미만",
+       "27.0개",
+       "32.3개",
+       "31.3개",
+       "+4.3"
+      ],
+      [
+       "$15~30",
+       "14.5개",
+       "16.3개",
+       "15.7개",
+       "+1.2"
+      ],
+      [
+       "$30 초과",
+       "2.0개",
+       "1.0개",
+       "1.7개",
+       "-0.3"
+      ]
+     ]
+    },
+    {
+     "h": "9) 성분 키워드 (제품명 기준 Top 60 침투)",
+     "type": "table",
+     "cols": [
+      "키워드",
+      "일평균 침투(초→중→후)",
+      "증감",
+      "최근 주도 브랜드"
+     ],
+     "rows": [
+      [
+       1,
+       "collagen",
+       "5.5→7.3→8.3개",
+       "+52%",
+       "BIODANCE, Medicube"
+      ],
+      [
+       2,
+       "shea",
+       "4.5→6.3→8.0개",
+       "+78%",
+       "eos, Tree Hut"
+      ],
+      [
+       3,
+       "pdrn",
+       "3.0→3.7→6.0개",
+       "+100%",
+       "Medicube"
+      ],
+      [
+       4,
+       "niacinamide",
+       "1.0→2.3→2.3개",
+       "+133%",
+       "Medicube"
+      ],
+      [
+       5,
+       "peptide",
+       "2.0→2.7→2.3개",
+       "+17%",
+       "BIODANCE, Medicube"
+      ],
+      [
+       6,
+       "hyaluronic",
+       "3.5→1.7→2.0개",
+       "-43%",
+       "Anua, e.l.f."
+      ],
+      [
+       7,
+       "aha",
+       "0.5→1.0→2.0개",
+       "+300%",
+       "Medicube"
+      ],
+      [
+       8,
+       "bha",
+       "0.5→1.0→2.0개",
+       "+300%",
+       "Medicube"
+      ],
+      [
+       9,
+       "salicylic",
+       "0.5→1.0→1.0개",
+       "+100%",
+       "Medicube"
+      ],
+      [
+       10,
+       "aloe",
+       "0.5→0.3→1.0개",
+       "+100%",
+       "MRS"
+      ],
+      [
+       11,
+       "retinol",
+       "0.5→0.3→0.7개",
+       "+33%",
+       "Medicube"
+      ],
+      [
+       12,
+       "vitamin c",
+       "0.5→0.7→0.7개",
+       "+33%",
+       "LANEIGE"
+      ],
+      [
+       13,
+       "centella",
+       "1.0→0.7→0.7개",
+       "-33%",
+       "La Roche-Posay"
+      ],
+      [
+       14,
+       "panthenol",
+       "1.0→0.7→0.7개",
+       "-33%",
+       "La Roche-Posay"
+      ],
+      [
+       15,
+       "caffeine",
+       "1.5→0.7→0.7개",
+       "-56%",
+       "Medicube"
+      ]
+     ]
+    },
+    {
+     "h": "9) 효능 키워드 (제품명 기준 Top 60 침투)",
+     "type": "table",
+     "cols": [
+      "키워드",
+      "일평균 침투(초→중→후)",
+      "증감",
+      "최근 주도 브랜드"
+     ],
+     "rows": [
+      [
+       1,
+       "moisturizing",
+       "4.0→5.7→7.0개",
+       "+75%",
+       "Medicube, EADEM"
+      ],
+      [
+       2,
+       "firming",
+       "3.5→3.3→4.7개",
+       "+33%",
+       "Medicube"
+      ],
+      [
+       3,
+       "hydrating",
+       "3.5→3.0→3.3개",
+       "-5%",
+       "BIODANCE, Anua"
+      ],
+      [
+       4,
+       "glow",
+       "2.0→2.7→3.3개",
+       "+67%",
+       "Medicube"
+      ],
+      [
+       5,
+       "plumping",
+       "2.5→3.3→3.0개",
+       "+20%",
+       "BIODANCE, Medicube, Anua"
+      ],
+      [
+       6,
+       "repair",
+       "4.0→4.0→2.7개",
+       "-33%",
+       "Aquaphor, La Roche-Posay"
+      ],
+      [
+       7,
+       "exfoliating",
+       "1.5→2.0→2.3개",
+       "+56%",
+       "Tree Hut, The Ordinary, Kitsch"
+      ],
+      [
+       8,
+       "pore",
+       "1.5→1.7→2.3개",
+       "+56%",
+       "Medicube"
+      ],
+      [
+       9,
+       "acne",
+       "1.5→1.7→2.0개",
+       "+33%",
+       "Mighty Patch, Dr.Althea, PanOxyl"
+      ],
+      [
+       10,
+       "barrier",
+       "2.5→2.3→1.7개",
+       "-33%",
+       "Medicube, La Roche-Posay"
+      ],
+      [
+       11,
+       "dark circles",
+       "1.0→1.0→1.7개",
+       "+67%",
+       "grace, Medicube"
+      ],
+      [
+       12,
+       "pimple",
+       "0.5→1.0→1.0개",
+       "+100%",
+       "Mighty Patch"
+      ],
+      [
+       13,
+       "volumizing",
+       "0.5→1.0→1.0개",
+       "+100%",
+       "Maybelline"
+      ],
+      [
+       14,
+       "wrinkle",
+       "1.0→0.7→0.7개",
+       "-33%",
+       "Medicube"
+      ],
+      [
+       15,
+       "brightening",
+       "1.0→0.7→0.3개",
+       "-67%",
+       "The Ordinary"
+      ]
+     ]
+    },
+    {
+     "h": "9) 제품 유형·제형 키워드 (제품명 기준 Top 60 침투)",
+     "type": "table",
+     "cols": [
+      "키워드",
+      "일평균 침투(초→중→후)",
+      "증감",
+      "최근 주도 브랜드"
+     ],
+     "rows": [
+      [
+       1,
+       "cream",
+       "9.5→9.0→10.0개",
+       "+5%",
+       "eos, Medicube, HAPPY"
+      ],
+      [
+       2,
+       "lip",
+       "6.5→8.3→9.7개",
+       "+49%",
+       "Burt's Bees, EADEM, Summer Fridays"
+      ],
+      [
+       3,
+       "balm",
+       "5.5→8.0→9.0개",
+       "+64%",
+       "Burt's Bees, Medicube, EADEM"
+      ],
+      [
+       4,
+       "mask",
+       "4.0→5.7→6.3개",
+       "+58%",
+       "BIODANCE, Medicube"
+      ],
+      [
+       5,
+       "oil",
+       "3.0→5.0→5.3개",
+       "+78%",
+       "eos, Body, Neutrogena"
+      ],
+      [
+       6,
+       "mist",
+       "2.5→3.3→3.3개",
+       "+33%",
+       "Sol de Janeiro, Anua"
+      ],
+      [
+       7,
+       "set",
+       "0.5→2.7→3.3개",
+       "+567%",
+       "Aceoce, Cliganic, Sol de Janeiro"
+      ],
+      [
+       8,
+       "gel",
+       "2.5→2.3→2.7개",
+       "+7%",
+       "Medicube, eos"
+      ],
+      [
+       9,
+       "spray",
+       "2.0→3.0→2.7개",
+       "+33%",
+       "Sol de Janeiro, Anua"
+      ],
+      [
+       10,
+       "kit",
+       "1.0→2.3→2.7개",
+       "+167%",
+       "Aceoce, Bedazzling, Sol de Janeiro"
+      ],
+      [
+       11,
+       "serum",
+       "3.5→2.7→2.0개",
+       "-43%",
+       "Medicube, Anua"
+      ],
+      [
+       12,
+       "stick",
+       "1.0→1.0→2.0개",
+       "+100%",
+       "Medicube, Aquaphor, Julep"
+      ],
+      [
+       13,
+       "wipes",
+       "1.0→2.0→2.0개",
+       "+100%",
+       "Clean, Neutrogena"
+      ],
+      [
+       14,
+       "cleanser",
+       "1.5→1.7→1.7개",
+       "+11%",
+       "Medicube, PanOxyl"
+      ],
+      [
+       15,
+       "tint",
+       "1.0→1.0→1.7개",
+       "+67%",
+       "Burt's Bees, e.l.f."
+      ]
+     ]
+    },
+    {
+     "h": "10) 결론 및 시사점",
+     "type": "bullets",
+     "items": [
+      "K-뷰티 Top 60 진입은 8.5개에서 13개로 확대. 제닉이 제조하는 하이드로겔·시트마스크 계열 제품과 직접 맞닿는 키워드(patch, mask, hydrogel)의 침투 변화를 4·9번 표에서 확인.",
+      "브랜드 파워 1위 Medicube: 12개 SKU · 포트폴리오 확장형 (다수 SKU 분산)."
+     ]
+    }
+   ]
+  }
+ ]
+}
