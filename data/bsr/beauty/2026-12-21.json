@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
  "category": "beauty",
- "collected": "2026-12-21T08:05+09:00",
+ "collected": "2026-12-21T18:31+09:00",
  "items": [
   {
    "rank": 1,
@@ -19,7 +19,7 @@
    "rank": 3,
    "asin": "B0B2RM68G2",
    "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Korean Skin Care",
-   "price": 16.0
+   "price": 19.0
   },
   {
    "rank": 4,
@@ -49,7 +49,7 @@
    "rank": 8,
    "asin": "B0GD6R7CFJ",
    "title": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patches for Wrinkles, Smile Line Patches, Depuffing Eye Mask, Stocking Stuffers, Gifts for Women, Korean Skin Care",
-   "price": 19.0
+   "price": 23.0
   },
   {
    "rank": 9,
@@ -77,39 +77,39 @@
   },
   {
    "rank": 13,
-   "asin": "B09GYRBHBP",
-   "title": "Kitsch Elastic Hair Ties for Women - Black No-Damage Rubber Bands | Small Thick Hair Ponytail Holders and Hair Elastics, 12pcs",
-   "price": 7.99
-  },
-  {
-   "rank": 14,
    "asin": "B09W18N3GT",
    "title": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist | Hair & Body Spray for Women",
    "price": 20.8
   },
   {
-   "rank": 15,
-   "asin": "B07GGR1N4Y",
-   "title": "Aceoce Manicure Set Nail Clippers Set Gifts for Men Manicure Pedicure Kit | Stainless Steel Finger Toe Nail Clippers,Mens Accessories,Personal Care Tools,Travel Nail Care Tools Kit,Gifts for Men Women",
-   "price": 9.99
+   "rank": 14,
+   "asin": "B09GYRBHBP",
+   "title": "Kitsch Elastic Hair Ties for Women - Black No-Damage Rubber Bands | Small Thick Hair Ponytail Holders and Hair Elastics, 12pcs",
+   "price": 7.99
   },
   {
-   "rank": 16,
+   "rank": 15,
    "asin": "B0GHMZXX8Y",
    "title": "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam | Volufiline, NAD Stick Balm for the Look of Fine Lines, Under-Eyes, Neck, Plumping & Radiance for Line Care, Korean Skincare",
    "price": 13.1
   },
   {
-   "rank": 17,
+   "rank": 16,
    "asin": "B07PBXXNCY",
    "title": "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted, Makeup Remover Dry Wipes, Ultra Soft, 1 Pack, 50 Ct",
    "price": 15.26
   },
   {
+   "rank": 17,
+   "asin": "B07GGR1N4Y",
+   "title": "Aceoce Manicure Set Nail Clippers Set Gifts for Men Manicure Pedicure Kit | Stainless Steel Finger Toe Nail Clippers,Mens Accessories,Personal Care Tools,Travel Nail Care Tools Kit,Gifts for Men Women",
+   "price": 9.99
+  },
+  {
    "rank": 18,
-   "asin": "B09QP658PT",
-   "title": "eos Shea Better Hand Cream - Vanilla Cashmere, Instant Hydration, 2.5 oz | Blend of Nourishing Butters & Oils, 100% Vegan & Cruelty-Free, Fast-Absoring Cream with 24 Hour Hydration for Smooth Skin",
-   "price": 3.97
+   "asin": "B0CM2PPNMW",
+   "title": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 3.71fl.oz | Freeze-Dried Hydrolyzed Collagen & Niacinamide for 24-Hour Hydration, Barrier Care and Plump, Firm-Looking Skin, 3.71 fl.o",
+   "price": 15.4
   },
   {
    "rank": 19,
@@ -119,9 +119,9 @@
   },
   {
    "rank": 20,
-   "asin": "B0CM2PPNMW",
-   "title": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 3.71fl.oz | Freeze-Dried Hydrolyzed Collagen & Niacinamide for 24-Hour Hydration, Barrier Care and Plump, Firm-Looking Skin, 3.71 fl.o",
-   "price": 15.4
+   "asin": "B09QP658PT",
+   "title": "eos Shea Better Hand Cream - Vanilla Cashmere, Instant Hydration, 2.5 oz | Blend of Nourishing Butters & Oils, 100% Vegan & Cruelty-Free, Fast-Absoring Cream with 24 Hour Hydration for Smooth Skin",
+   "price": 3.97
   },
   {
    "rank": 21,
@@ -131,33 +131,33 @@
   },
   {
    "rank": 22,
-   "asin": "B07S1BNNYD",
-   "title": "HAPPY NUTS Comfort Cream Anti Chafing Deodorant - Stocking Stuffer for Men | Ultimate Gifts for Men - Whole Body Odor Control, Aluminum-Free Ball Deodorant for Men's Private Parts, 3.4 Fl Oz - Origina",
-   "price": 9.99
-  },
-  {
-   "rank": 23,
    "asin": "B00U2VQZDS",
    "title": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof Makeup, No Alcohol & Plant-Based Cloth, Twin Pack",
    "price": 9.97
   },
   {
-   "rank": 24,
+   "rank": 23,
    "asin": "B08H3JPH74",
    "title": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, Defining, Curling, Multiplying, Buildable Mascara Formula, Up to 24HR Wear",
    "price": 10.82
   },
   {
-   "rank": 25,
+   "rank": 24,
    "asin": "B0DPHQRLJC",
    "title": "eos Cashmere Body Wash- Vanilla Cashmere, Creamy Gel with Shea Butter, 16 fl oz",
    "price": 9.98
   },
   {
-   "rank": 26,
+   "rank": 25,
    "asin": "B0C42HJRBF",
    "title": "Summer Fridays Lip Butter Balm - Moisturizing Lip Gloss for Instant Shine + Sheer Color - With Nourishing Shea Butter - Everyday Makeup + Skin Care Summer Essentials - Vegan - Pink Sugar (.5 Oz)",
    "price": 24.0
+  },
+  {
+   "rank": 26,
+   "asin": "B07S1BNNYD",
+   "title": "HAPPY NUTS Comfort Cream Anti Chafing Deodorant - Stocking Stuffer for Men | Ultimate Gifts for Men - Whole Body Odor Control, Aluminum-Free Ball Deodorant for Men's Private Parts, 3.4 Fl Oz - Origina",
+   "price": 9.99
   },
   {
    "rank": 27,
@@ -179,57 +179,57 @@
   },
   {
    "rank": 30,
-   "asin": "B07SRRLVQ1",
-   "title": "Aquaphor Lip Repair Stick, Value Pack, 2 x 0.17 OZ | Lip Balm Moisturizers with Jojoba Oil and Shea Butter, Immediate Dry Lip Relief, Paraben and Fragrance Free",
-   "price": 8.39
+   "asin": "B09541P9WH",
+   "title": "Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon Basics)",
+   "price": 2.57
   },
   {
    "rank": 51,
-   "asin": "B0FKGJYFC8",
-   "title": "Dr.Althea 345 Relief Cream, 1.69 Fl Oz (Ver.2 - Pack of 1) | Instant Hydration, Blemish & Post-Acne Vegan Face Moisturizer for Sensitive Skin",
-   "price": 18.9
+   "asin": "B0BYBHRZ7T",
+   "title": "Dr. Scholl's® Tired, Achy Feet Soothing & Reviving Foot Mask, 3 Pair, Warming Booties",
+   "price": 13.28
   },
   {
    "rank": 52,
-   "asin": "B00121UVU0",
-   "title": "O'Keeffe's Working Hands Hand Cream, 3.4 oz Jar, 1 Pack for Extreme Dryness | Repairs Cracked, Dry Hands, Hypoallergenic, Unscented, Non-Greasy, Ideal for Repairing Skincare",
-   "price": 8.75
+   "asin": "B0GCC2JV65",
+   "title": "medicube NAD EGF Firming Serum for Face & Body, Elasticity & Anti-Aging | NAD, EGF Peptide & Collagen - Wrinkle Appearance, Elasticity & Pore Care for Neck & Face, Korean Skincare, 1.01 fl.oz",
+   "price": 16.4
   },
   {
    "rank": 53,
-   "asin": "B071914GGL",
-   "title": "The Ordinary Glycolic Acid 7% Exfoliating Toner, Brightening and Smoothing Daily Toner for More Even-Looking Skin Tone",
-   "price": 13.5
-  },
-  {
-   "rank": 54,
    "asin": "B0DTKCN3Z4",
    "title": "medicube Capsule Cream with Salmon DNA PDRN, Glow & Firming Moisturizer | Lightweight Daily Cream with Pink PDRN & Collagen Capsules for Hydration, Glow & Uneven Tone Care, 1.94 oz.",
    "price": 16.1
   },
   {
-   "rank": 55,
-   "asin": "B01LW1983J",
-   "title": "Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, Champagne Shimmer | Crème-to-Powder Eyeshadow Stick, Waterproof & Crease-Proof, Built-In Smudger for Blending, With Vitamins C & E, Korean Makeup",
-   "price": 11.58
+   "rank": 54,
+   "asin": "B00121UVU0",
+   "title": "O'Keeffe's Working Hands Hand Cream, 3.4 oz Jar, 1 Pack for Extreme Dryness | Repairs Cracked, Dry Hands, Hypoallergenic, Unscented, Non-Greasy, Ideal for Repairing Skincare",
+   "price": 8.75
   },
   {
-   "rank": 56,
+   "rank": 55,
    "asin": "B00262227E",
    "title": "Mrs. Meyer's Clean Day, Hand Soap Refill, Lavender Scent, 33 Fl Oz",
    "price": 7.39
   },
   {
-   "rank": 57,
+   "rank": 56,
    "asin": "B0060OUV5Y",
    "title": "La Roche-Posay Cicaplast Balm B5, Barrier Repair Cream for Dry Skin | Skin healing cream with centella asiatica, shea butter & panthenol. Multi-purpose face, body & hand balm. Baby safe.",
    "price": 13.69
   },
   {
+   "rank": 57,
+   "asin": "B07TJG79HP",
+   "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Rain Water, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Cleans Hands, Cruelty Free, Made with Essential Oils, Olive Oil, and Aloe Vera",
+   "price": 13.47
+  },
+  {
    "rank": 58,
-   "asin": "B07XXPHQZK",
-   "title": "LANEIGE Lip Sleeping Mask: Nourish, Hydrate, Vitamin C, Murumuru & Shea Butter, Antioxidants, Flaky, Dry Lips",
-   "price": 31.2
+   "asin": "B01LW1983J",
+   "title": "Julep Eyeshadow 101 Crème-to-Powder Eyeshadow Stick, Champagne Shimmer | Crème-to-Powder Eyeshadow Stick, Waterproof & Crease-Proof, Built-In Smudger for Blending, With Vitamins C & E, Korean Makeup",
+   "price": 11.58
   },
   {
    "rank": 59,
@@ -239,129 +239,129 @@
   },
   {
    "rank": 60,
-   "asin": "B06XDCPYYL",
-   "title": "Aquaphor Lip Repair Ointment, Value Pack, 2 x 0.35 FL OZ | Lip Balm Moisturizer with Vitamins and Shea Butter, Immediate Severely Dry Lip Relief, Paraben and Fragrance Free",
-   "price": 8.36
+   "asin": "B07XXPHQZK",
+   "title": "LANEIGE Lip Sleeping Mask: Nourish, Hydrate, Vitamin C, Murumuru & Shea Butter, Antioxidants, Flaky, Dry Lips",
+   "price": 31.2
   },
   {
    "rank": 61,
-   "asin": "B07TJG79HP",
-   "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Rain Water, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Cleans Hands, Cruelty Free, Made with Essential Oils, Olive Oil, and Aloe Vera",
-   "price": 13.47
-  },
-  {
-   "rank": 62,
-   "asin": "B0FVT77ZLL",
-   "title": "Anua PDRN Collagen Glow Facial Serum Spray, 3.38 fl oz | Hydrating Face Mist, Hyaluronic Acid, Dewy finish, All Skin Types, Instant Plumping, Firming Care, Korean Skincare",
-   "price": 17.85
-  },
-  {
-   "rank": 63,
-   "asin": "B0DWFLY18Y",
-   "title": "Anua PDRN Hyaluronic Acid 100 Moisturizing Cream, 2.02 fl oz | Lightweight, Non-Greasy Hydrating Face Moisturizer with Salmon DNA for Glass Skin, Korean Skincare",
-   "price": 20.4
-  },
-  {
-   "rank": 64,
    "asin": "B081KL2QYJ",
    "title": "PanOxyl Acne Foaming Wash, 10% Benzoyl Peroxide, For Face & Body, 5.5 oz | Maximum Strength, Antibacterial Daily Cleanser, Treats & Prevents Acne, Non-Comedogenic, Vegan, Unscented, All Skin Types",
    "price": 9.88
   },
   {
+   "rank": 62,
+   "asin": "B06XDCPYYL",
+   "title": "Aquaphor Lip Repair Ointment, Value Pack, 2 x 0.35 FL OZ | Lip Balm Moisturizer with Vitamins and Shea Butter, Immediate Severely Dry Lip Relief, Paraben and Fragrance Free",
+   "price": 8.36
+  },
+  {
+   "rank": 63,
+   "asin": "B0DWFLY18Y",
+   "title": "Anua PDRN Hyaluronic Acid 100 Moisturizing Cream, 2.02 fl oz | Lightweight, Non-Greasy Hydrating Face Moisturizer with Salmon DNA for Glass Skin, Korean Skincare",
+   "price": 24.0
+  },
+  {
+   "rank": 64,
+   "asin": "B0FVT77ZLL",
+   "title": "Anua PDRN Collagen Glow Facial Serum Spray, 3.38 fl oz | Hydrating Face Mist, Hyaluronic Acid, Dewy finish, All Skin Types, Instant Plumping, Firming Care, Korean Skincare",
+   "price": 21.0
+  },
+  {
    "rank": 65,
-   "asin": "B0GYDSN3FK",
-   "title": "Bedazzling Kit 48000Pcs 60 Colors 3mm Resin Jelly Rhinestones - Diamond Art | Multicolor Flatback Gems Nail Crafting Makeup, with 4Pcs 10ml B7000 Jewelry Glue & Tools - Christmas Birthday Gifts for Wo",
-   "price": 33.99
-  },
-  {
-   "rank": 66,
-   "asin": "B07X62WVM4",
-   "title": "Cliganic Organic Lip Balm Set, Stocking Stuffer, Hydrating for Dry Lips 6PK | Moisturizing Smooth Long-Lasting Texture, Christmas Gift for Men & Women, Stocking Stuffer",
-   "price": 9.98
-  },
-  {
-   "rank": 67,
-   "asin": "B0FB9DNJ9T",
-   "title": "grace & stella Lip Gloss Butter (Vanilla Ice Cream) - 15 ml/0.5 fl oz | Hydrating Lip Moisturizer with Shea Butter, Coconut Oil & Vitamin E - Stocking Stuffers for Girls - Vegan & Cruelty-Free",
-   "price": 9.95
-  },
-  {
-   "rank": 68,
    "asin": "B0G38FGSKL",
    "title": "medicube Hydrogel Eye Patches with PDRN, Caffeine & Collagen (60 Counts) | PDRN Retinol & Collagen Gel Mask - Eye Patches for the appearance of Dark Circles, Undereye Bags & Firming, Korean Skincare",
    "price": null
   },
   {
-   "rank": 69,
+   "rank": 66,
    "asin": "B0DBZS6MHK",
    "title": "TYMO Automatic Rotating Curling Iron, TYMO CURLPRO Beach Waves Hair Curler | 500 Million Ionic Curling Wand, Dual Voltage, Portable Lightweight for Travel, Ceramic Coating, 1 Inch, Metallic Gray",
    "price": 56.99
   },
   {
-   "rank": 70,
-   "asin": "B0FPPWYDJ6",
-   "title": "Kitsch African Net Sponge – Exfoliating Body Scrubber – Aqua Grey, 3 Pcs | for Cleansing & Gentle Daily Exfoliation – Stretchable Bath Sponge for Hard-to-Reach Areas – Long-Lasting Shower Essential",
-   "price": 7.49
+   "rank": 67,
+   "asin": "B0GYDSN3FK",
+   "title": "Bedazzling Kit 48000Pcs 60 Colors 3mm Resin Jelly Rhinestones - Diamond Art | Multicolor Flatback Gems Nail Crafting Makeup, with 4Pcs 10ml B7000 Jewelry Glue & Tools - Christmas Birthday Gifts for Wo",
+   "price": 33.99
   },
   {
-   "rank": 71,
+   "rank": 68,
    "asin": "B0CMYR1CNK",
    "title": "e.l.f. Cream Glide Lip Liner, Highly-Pigmented Pencil For Shaping & Sculpting Lips, Semi-Matte Finish, Vegan & Cruelty-Free",
    "price": 2.0
   },
   {
-   "rank": 72,
-   "asin": "B000GG64O4",
-   "title": "ChapStick Moisturizer Original Lip Balm Tubes, SPF 15 and Skin Protectant - 0.15 Oz (Pack of 3)",
-   "price": 3.88
+   "rank": 69,
+   "asin": "B0FB9DNJ9T",
+   "title": "grace & stella Lip Gloss Butter (Vanilla Ice Cream) - 15 ml/0.5 fl oz | Hydrating Lip Moisturizer with Shea Butter, Coconut Oil & Vitamin E - Stocking Stuffers for Girls - Vegan & Cruelty-Free",
+   "price": 9.95
   },
   {
-   "rank": 73,
+   "rank": 70,
+   "asin": "B07X62WVM4",
+   "title": "Cliganic Organic Lip Balm Set, Stocking Stuffer, Hydrating for Dry Lips 6PK | Moisturizing Smooth Long-Lasting Texture, Christmas Gift for Men & Women, Stocking Stuffer",
+   "price": 9.98
+  },
+  {
+   "rank": 71,
    "asin": "B0D442G15L",
    "title": "e.l.f. Squeeze Me More Lip Balm Duo, Mango, Watermelon | Moisturizing Balm For A Sheer Tint Of Color, Made With Hyaluronic Acid, Vegan & Cruelty-Free, Mango & Watermelon",
    "price": 9.0
   },
   {
-   "rank": 74,
-   "asin": "B01M59RMWJ",
-   "title": "eos 100% Natural & Organic Lip Balm Sticks - Vanilla Bean, All Natural Lip Balm, All-Day Moisture, Dermatologist Recommended, 0.14 oz, 2-Pack",
-   "price": 5.22
-  },
-  {
-   "rank": 75,
-   "asin": "B09X5BQ969",
-   "title": "Bellavita Luxury Honey Oud Eau de Parfum Unisex, 3.38 fl oz (100 ml) | Sweet Arabic Perfume for Women & Cologne for Men, Bergamot, Rose, Amber & Vanilla Notes, Oriental Woody, Holiday Gift",
-   "price": 20.99
-  },
-  {
-   "rank": 76,
+   "rank": 72,
    "asin": "B08TLC9W4T",
    "title": "DOVE MEN + CARE Body and Face Wash, Refreshing Extra Fresh for Men, 30 oz | 24-Hour Micromoisture Technology, Washes Away Bacteria, Hydrates Dry Skin, Mandarin and Sandalwood Scent",
    "price": 10.97
   },
   {
-   "rank": 77,
-   "asin": "B0GVQ6NYR3",
-   "title": "medicube PDRN Collagen Gua Sha Neck Wrinkle Cream - Firming, Contour Care | Built-In Gua Sha Massager with Volufiline 5% - For the Look of Fine Lines, Jawline, Neck, Décolleté, Korean Skincare, 3.17 o",
-   "price": 23.1
+   "rank": 73,
+   "asin": "B0FPPWYDJ6",
+   "title": "Kitsch African Net Sponge – Exfoliating Body Scrubber – Aqua Grey, 3 Pcs | for Cleansing & Gentle Daily Exfoliation – Stretchable Bath Sponge for Hard-to-Reach Areas – Long-Lasting Shower Essential",
+   "price": 7.49
   },
   {
-   "rank": 78,
+   "rank": 74,
+   "asin": "B09X5BQ969",
+   "title": "Bellavita Luxury Honey Oud Eau de Parfum Unisex, 3.38 fl oz (100 ml) | Sweet Arabic Perfume for Women & Cologne for Men, Bergamot, Rose, Amber & Vanilla Notes, Oriental Woody, Holiday Gift",
+   "price": 20.99
+  },
+  {
+   "rank": 75,
    "asin": "B0B4HKNDLQ",
    "title": "Sol de Janeiro Jet Set | Travel Shower Kit | $40 value | Travel Size Essentials, TSA-Friendly Toiletry-Set, Gourmand Scent, BumBum Cream, Body Wash, & Perfume Mist",
    "price": 23.8
   },
   {
+   "rank": 76,
+   "asin": "B01M59RMWJ",
+   "title": "eos 100% Natural & Organic Lip Balm Sticks - Vanilla Bean, All Natural Lip Balm, All-Day Moisture, Dermatologist Recommended, 0.14 oz, 2-Pack",
+   "price": 5.22
+  },
+  {
+   "rank": 77,
+   "asin": "B000GG64O4",
+   "title": "ChapStick Moisturizer Original Lip Balm Tubes, SPF 15 and Skin Protectant - 0.15 Oz (Pack of 3)",
+   "price": 3.88
+  },
+  {
+   "rank": 78,
+   "asin": "B0GVQ6NYR3",
+   "title": "medicube PDRN Collagen Gua Sha Neck Wrinkle Cream - Firming, Contour Care | Built-In Gua Sha Massager with Volufiline 5% - For the Look of Fine Lines, Jawline, Neck, Décolleté, Korean Skincare, 3.17 o",
+   "price": 23.1
+  },
+  {
    "rank": 79,
-   "asin": "B0032RMX3U",
-   "title": "Clinique Almost Lipstick Tinted Lip Balm in Black Honey | Sheer + Lightweight Moisturizing Lipstick",
-   "price": 18.75
+   "asin": "B08V3JGB1F",
+   "title": "Kitsch Dermaplane Razor for Women Face – Terracotta, 12 pcs | Face Razors for Women & Men, Eyebrow Razor & Face Shaver – Exfoliating Facial Razor & Dermaplaner as Tool for Smoother Skin",
+   "price": 10.0
   },
   {
    "rank": 80,
-   "asin": "B08V3JGB1F",
-   "title": "Kitsch Dermaplane Razor for Women Face – Terracotta, 12 pcs | Face Razors for Women & Men, Eyebrow Razor & Face Shaver – Exfoliating Facial Razor & Dermaplaner as Tool for Smoother Skin",
-   "price": 9.99
+   "asin": "B0032RMX3U",
+   "title": "Clinique Almost Lipstick Tinted Lip Balm in Black Honey | Sheer + Lightweight Moisturizing Lipstick",
+   "price": 18.75
   }
  ]
 }
