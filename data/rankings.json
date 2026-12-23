@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:59+09:00",
+ "updated": "2026-12-23T18:17+09:00",
  "sources": [
   {
    "id": "amazon",
@@ -9,7 +9,7 @@
    "basis": "카테고리 베스트셀러 순위",
    "collected": true,
    "fetched": "2026-12-23T07:59+09:00",
-   "status": "",
+   "status": "수집 실패: 사이트에서 자동 접근을 차단했습니다. · 마지막 성공 자료 표시",
    "items": [
     {
      "rank": 1,
@@ -230,7 +230,7 @@
    "scope": "글로벌 · YesStyle Beauty > Sheet Masks · Bestsellers 정렬",
    "basis": "시트마스크 카테고리 베스트셀러 정렬 순서",
    "collected": true,
-   "fetched": "2026-12-23T07:59+09:00",
+   "fetched": "2026-12-23T18:16+09:00",
    "status": "",
    "items": [
     {
@@ -298,150 +298,150 @@
     },
     {
      "rank": 10,
+     "brand": "ROUND LAB",
+     "name": "Mugwort Calming Mask",
+     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
+     "url": "https://www.yesstyle.com/en/round-lab-mugwort-calming-mask-25ml-x-1-sheet/info.html/pid.1086574614"
+    },
+    {
+     "rank": 11,
      "brand": "SKINFOOD",
      "name": "Sous Vide Mask Sheet - 10 Types",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/skinfood-sous-vide-mask-sheet-10-types-10-lotus-root/info.html/pid.1093254125"
     },
     {
-     "rank": 11,
+     "rank": 12,
      "brand": "medicube",
      "name": "Deep Peptide Radiance Mask",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/medicube-deep-peptide-radiance-mask-27ml/info.html/pid.1124066761"
     },
     {
-     "rank": 12,
+     "rank": 13,
      "brand": "THE FACE SHOP",
      "name": "Real Nature Face Mask - 20 Types",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/the-face-shop-real-nature-face-mask-20-types-calendula/info.html/pid.1061020764"
     },
     {
-     "rank": 13,
+     "rank": 14,
      "brand": "SKIN1004",
      "name": "Madagascar Centella Hyalu-Cica Hydrating Mask",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-hydrating-mask-23ml-x-1-sheet/info.html/pid.1133320123"
     },
     {
-     "rank": 14,
+     "rank": 15,
      "brand": "FLASH SALE SKIN1004",
      "name": "Madagascar Centella Tea-Trica Relaxing Mask",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/skin1004-madagascar-centella-tea-trica-relaxing-mask-24ml-x-1-sheet/info.html/pid.1133320125"
     },
     {
-     "rank": 15,
+     "rank": 16,
      "brand": "Beauty of Joseon",
      "name": "Centella Asiatica Calming Mask",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/beauty-of-joseon-centella-asiatica-calming-mask-25ml-x-1-pc/info.html/pid.1087081998"
     },
     {
-     "rank": 16,
+     "rank": 17,
      "brand": "medicube",
      "name": "Collagen Lifting Mask Bundle Set",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/medicube-collagen-lifting-mask-bundle-set-27g-x-5-sheets/info.html/pid.1130787361"
     },
     {
-     "rank": 17,
+     "rank": 18,
      "brand": "medicube",
      "name": "Deep Vita C Glutathione Brightening Mask",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/medicube-deep-vita-c-glutathione-brightening-mask-20g/info.html/pid.1132297956"
     },
     {
-     "rank": 18,
+     "rank": 19,
      "brand": "SKIN1004",
      "name": "Madagascar Centella Poremizing Clarifying Mask",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/skin1004-madagascar-centella-poremizing-clarifying-mask-23ml-x-1-sheet/info.html/pid.1131992176"
     },
     {
-     "rank": 19,
+     "rank": 20,
      "brand": "Isntree",
      "name": "Onion Newpair Soothing Mask",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/isntree-onion-newpair-soothing-mask-25g-x-1-sheet/info.html/pid.1132263889"
     },
     {
-     "rank": 20,
+     "rank": 21,
      "brand": "MOST POPULAR Biodance",
      "name": "Bio-Collagen Real Deep Mask Set",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/biodance-bio-collagen-real-deep-mask-set-34g-x-4-sheets/info.html/pid.1131989391"
     },
     {
-     "rank": 21,
+     "rank": 22,
      "brand": "ROUND LAB",
      "name": "1025 Dokdo Hydrating Water Gel Mask",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/round-lab-1025-dokdo-hydrating-water-gel-mask-30ml-x-1-sheet/info.html/pid.1123980124"
     },
     {
-     "rank": 22,
+     "rank": 23,
      "brand": "KSECRET",
      "name": "SEOUL 1988 Retinal Active Shot Mask Sheet : Retinal Liposome + Calendula Flower",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/ksecret-seoul-1988-retinal-active-shot-mask-sheet-retinal-liposome/info.html/pid.1138034138"
     },
     {
-     "rank": 23,
+     "rank": 24,
      "brand": "ROUND LAB",
      "name": "Soybean Nourishing Mask",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/round-lab-soybean-nourishing-mask-27ml-x-1-sheet/info.html/pid.1123980093"
     },
     {
-     "rank": 24,
+     "rank": 25,
      "brand": "SKIN1004",
      "name": "Madagascar Centella Tone Brightening Glow Mask",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/skin1004-madagascar-centella-tone-brightening-glow-mask-25ml-x-1-sheet/info.html/pid.1131992179"
     },
     {
-     "rank": 26,
+     "rank": 27,
      "brand": "Abib",
      "name": "Collagen Gel Mask - 3 Types",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/abib-collagen-gel-mask-3-types-heartleaf-jelly/info.html/pid.1115954507"
     },
     {
-     "rank": 27,
+     "rank": 28,
      "brand": "medicube",
      "name": "PDRN Pink Vita Coating Mask",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/medicube-pdrn-pink-vita-coating-mask-22g-x-1-sheet/info.html/pid.1137487197"
     },
     {
-     "rank": 28,
+     "rank": 29,
      "brand": "APLB",
      "name": "Glutathione Niacinamide Sheet Mask Bundle Set",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/aplb-glutathione-niacinamide-sheet-mask-bundle-set-25ml-x-5-sheets/info.html/pid.1132528517"
     },
     {
-     "rank": 29,
+     "rank": 30,
      "brand": "Ishizawa-Lab",
      "name": "Keana Rice Mask",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/ishizawa-lab-keana-rice-mask-10-pcs/info.html/pid.1057506174"
     },
     {
-     "rank": 30,
+     "rank": 31,
      "brand": "MISSHA",
      "name": "Airy Fit Sheet Mask - 13 Types",
      "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
      "url": "https://www.yesstyle.com/en/missha-airy-fit-sheet-mask-13-types-19g/info.html/pid.1066278396"
-    },
-    {
-     "rank": 31,
-     "brand": "SKIN1004",
-     "name": "Madagascar Centella Hyalu-Cica Hydrating Mask Set",
-     "note": "시트마스크 카테고리 베스트셀러 정렬 순서",
-     "url": "https://www.yesstyle.com/en/skin1004-madagascar-centella-hyalu-cica-hydrating-mask-set-23ml-x/info.html/pid.1133320124"
     }
    ]
   },
@@ -452,7 +452,7 @@
    "scope": "국내 · 화해 > 마스크/팩 > 급상승 랭킹",
    "basis": "화해 마스크/팩 급상승 순위",
    "collected": true,
-   "fetched": "2026-12-23T07:59+09:00",
+   "fetched": "2026-12-23T18:16+09:00",
    "status": "",
    "items": [
     {
@@ -613,7 +613,7 @@
      "brand": "",
      "name": "씨앤씨인터내셔널",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tcVVxVTRmbVZYcWxvVi1OYk1oN1JfT0ZvUjVPOFpYWEJMbkhpT2wzMTFQSjZteHFfSDJtWmtscXZXUE9wTVJLcXNRUGNoRzdDWnFxZDBpSl85ZnVkUEtZTDJkYw?oc=5",
-     "note": "30일 22건 · 7일 14건 — 최신: 씨앤씨인터내셔널, 허필중 CFO 사내이사 겸 각자대표이사 선임"
+     "note": "30일 19건 · 7일 13건 — 최신: 씨앤씨인터내셔널, 허필중 CFO 사내이사 겸 각자대표이사 선임"
     },
     {
      "rank": 3,
@@ -626,22 +626,22 @@
      "rank": 4,
      "brand": "",
      "name": "한국콜마",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxR1lmT0JmZk5FZEVOZ2pPVWZXUTFYaGNOZkxrRjNJUWlhNUhRei1XS0RUUThHWTl3ekxFOTZTb1ZuYURMNHk3Tkc3T3MtcXRBeE15cEVLTFBzTjROeDl5dFByanZLczhDQ2c?oc=5",
-     "note": "30일 11건 · 7일 2건 — 최신: \"판매만 하세요, 제품은 우리가\"...한국콜마가 키운 'K-뷰티'"
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1haTU3bzdOMmNvVm1tZVEzaE9hMzdtWGJTeXVpRzNXcHFnSnVxOWdmT1JvUF8xaTRpQkpYdWNiREc0R0l0THg1SlNUMW9VRWYyU1oxTUFLSXozM2JTWW9tek90RHRuQnVOazA4STNGZHk?oc=5",
+     "note": "30일 13건 · 7일 4건 — 최신: 나이스신평, 한국콜마·콜마홀딩스 등급전망 '긍정적'으로 상향"
     },
     {
      "rank": 5,
      "brand": "",
      "name": "다이소",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LdWZnQVdybGZ3OFBoWWx4Mkk2MVFyR2pqMVlSWExNc3hHWHRzN0xGRGtSNVdrc0lHYVhYV0tMeG9JeUJBY1ctRUpLRjRQVXIzVzJPaXdDcTRsdw?oc=5",
-     "note": "30일 10건 · 7일 2건 — 최신: 또 '초대박 신화' 쓰나…다이소 '연매출 5조' 눈앞"
+     "note": "30일 10건 · 7일 1건 — 최신: 또 '초대박 신화' 쓰나…다이소 '연매출 5조' 눈앞"
     },
     {
      "rank": 6,
      "brand": "",
      "name": "제닉",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwX3AzRndULWVVRFRiYmVVQzZteU0yVGJ6Y0hKWi14bUdQcWFEcU9TS3htNHB2RU8wU0tCNFhxS21PSEpPcm82MjJyOTZobWFBcWpXNHJ2V002NHVi?oc=5",
-     "note": "30일 8건 · 7일 7건 — 최신: [장중수급포착] 제닉, 외국인/기관 동시 순매수… 주가 +11.65%"
+     "note": "30일 8건 · 7일 3건 — 최신: [장중수급포착] 제닉, 외국인/기관 동시 순매수… 주가 +11.65%"
     },
     {
      "rank": 7,
@@ -666,16 +666,16 @@
     {
      "rank": 1,
      "brand": "",
-     "name": "메디힐",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53ZU9lb3VWV0ctSFFrck5NUG9LZkxZZ3IwQnQ3bE5Fbk5hWVB2c25uY3pjay1TVUtrazdBSzZuSWpqM05HV1BVRWZLT1R5M0FQcVM1RDBWMFFMMUxuZmRJZDJrOA?oc=5",
-     "note": "30일 3건 · 7일 0건 — 최신: 메디힐 'PDRN 더마 세럼', 日 뷰티 플랫폼 'LIPS' 베스트 코스메 1위"
+     "name": "바이오던스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LWHp4M3dQRXI2MTczUTBuNzFPQW9ZX2JZTGlRYTV3TFZpaDZ6a1BNMUFlVE0xRVVjc1pyYlo1V3dWcVQwZmZnZVM3OFRPUUhaVnN4MWliMHYzM2s4V1J3U0IzOUx2a3REYkE?oc=5",
+     "note": "30일 3건 · 7일 1건 — 최신: 바이오던스, ‘해리포터 콜라보 에디션’ 7종 출시"
     },
     {
      "rank": 2,
      "brand": "",
-     "name": "바이오던스",
-     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzcFVjNFp3RnhYeU5nakgyQWZkN21IS3RmcVdzSXotSlFZQmRteVpZSjhoWmkwUnJ3SG1pZlBqVC1fY0V3OUlnRThR?oc=5",
-     "note": "30일 2건 · 7일 0건 — 최신: 바이오던스, 마스크팩 다음은?"
+     "name": "메디힐",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53ZU9lb3VWV0ctSFFrck5NUG9LZkxZZ3IwQnQ3bE5Fbk5hWVB2c25uY3pjay1TVUtrazdBSzZuSWpqM05HV1BVRWZLT1R5M0FQcVM1RDBWMFFMMUxuZmRJZDJrOA?oc=5",
+     "note": "30일 3건 · 7일 0건 — 최신: 메디힐 'PDRN 더마 세럼', 日 뷰티 플랫폼 'LIPS' 베스트 코스메 1위"
     },
     {
      "rank": 3,
@@ -708,47 +708,40 @@
     {
      "rank": 7,
      "brand": "",
-     "name": "리쥬란",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVMFVaU19EX0NNRDY3WHMwS0FQVHRNOWtWR0hWa29KMHVrSlpITVBFVlZkU1lvX290V05aSWs0SzFUbXE0dS1DS1JWOWVESFdnZGhuUUNB?oc=5",
-     "note": "30일 1건 · 7일 1건 — 최신: 파마리서치 리쥬란코스메틱, 아시아 시장 입지 확대"
+     "name": "넘버즈인",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hZTZZZWd4ZWJtZjQ5enk3TEpxRXFoQXVybjBxR1p5ZWFiMWIyRXFiNjVpTXJxcFBvRmpNWmpvU0NsTHdpLTc3eWNBV3NndnpaYWhTWldtRkV3RVNFVVRvV2N4UF9OQWNneWtwdWp1MzZKN3RvSXfSAWZBVV95cUxNdzh0TXF1OFlNclRpNi1UWi0yVmdNS0xwcXliY0wwNXc0TWxzeVVSVFpHa2lEcF82TGdUOXJEUTI4WTl0THpyTDUyMHVyMVlzMFVJX2x1WndabDl0blhDTzJlc18zNHc?oc=5",
+     "note": "30일 1건 · 7일 0건 — 최신: 넘버즈인, ‘2026 올리브영 어워즈’ 2관왕… 3번 팩·5번 앰플 수상"
     },
     {
      "rank": 8,
-     "brand": "",
-     "name": "에스네이처",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nY3BsVVpmYVozbnRTRXI3cUNtWWhUbDNOQXRQeVFFdlRsZ0w1bXVSSndaTFpCUWxVSmt4SzIxYm9tUW41ZEV4LXh3WGVoMkpnT3BjNTVXMDl0UQ?oc=5",
-     "note": "30일 1건 · 7일 0건 — 최신: 에스네이처, '2026 하반기 화해 어워드' 12관왕…누적 94관왕 달성"
-    },
-    {
-     "rank": 9,
-     "brand": "",
-     "name": "넘버즈인",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yRVhnekZQenRHQm01a1FpNDRfV2p4T1hmUHBTVTNLbmY1NWM3dDczVnEzRFFtemo0c0tYTUZTdjdLTVFVZGx6OF9TYS1MeGRMV2RVWERR?oc=5",
-     "note": "30일 1건 · 7일 0건 — 최신: 넘버즈인, ‘2026 올리브영 어워즈’ 2관왕"
-    },
-    {
-     "rank": 10,
      "brand": "",
      "name": "토리든",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5FeEFFRm9GOVJGMHdzQm1EVzY2TFEtYllENVl0SEsxa3RsRGM1blNQNnRvMFhweHdRTFFMVmRhcV9YLUI2NklzTWtZeDE4RGdnOXJ4OUl6Z3RadVdXdkQySzNrMjBxbWM4a3c?oc=5",
      "note": "30일 1건 · 7일 0건 — 최신: K뷰티 탈중국 흐름 속…토리든, 중국 공략 가속"
     },
     {
-     "rank": 11,
+     "rank": 9,
      "brand": "",
      "name": "미샤",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nYkJYQzNUMzlMQlo4TFpvc0hjX25TRGk3MG1ZWWpoRlVQLVFtQUF2MDZUU3hCNjFzcXYtRnZramNNYlBjTGRRYnF4Y25JTXRIWUpyUmp3dDdPVzd1OVdVMFcwc01oV1ZBdzYteA?oc=5",
      "note": "30일 1건 · 7일 0건 — 최신: [뷰티 트렌드] 에이블씨엔씨 미샤, ‘글로우 하이드로 그립 프라이머’ 출시 外"
     },
     {
-     "rank": 12,
+     "rank": 10,
+     "brand": "",
+     "name": "리쥬란",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVMFVaU19EX0NNRDY3WHMwS0FQVHRNOWtWR0hWa29KMHVrSlpITVBFVlZkU1lvX290V05aSWs0SzFUbXE0dS1DS1JWOWVESFdnZGhuUUNB?oc=5",
+     "note": "30일 1건 · 7일 0건 — 최신: 파마리서치 리쥬란코스메틱, 아시아 시장 입지 확대"
+    },
+    {
+     "rank": 11,
      "brand": "",
      "name": "아비브",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtQV9ZZGYzd0ZzdTl2Y0stYUdBbjhhWTh6b2dpMG1Ib1Z6eHFLWkxHOFFnOWhTRjc5SlFQWVRTRWdjT0xmanpURmFRYXBYdmRxaHNleUQzVkNPNkJmVEE?oc=5",
      "note": "30일 1건 · 7일 0건 — 최신: 연말 뷰티 플랫폼, 리뷰·구매 데이터 기반 어워드 잇따라...아비브, 화해 어워드 4개 부문 수상"
     },
     {
-     "rank": 13,
+     "rank": 12,
      "brand": "",
      "name": "닥터지",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93dVM5bXA5RjFFNXppUFo3RmJXOHAyUWNremdIYnRJZXRLNjMwOXgyUXNSZS1LLUhDNWUtMW1IdTlFbFE0d0xKc3F6VzdpeFBGOElkM1JiRklMNXZlckw0RS1zVVpyODVoSGc?oc=5",
