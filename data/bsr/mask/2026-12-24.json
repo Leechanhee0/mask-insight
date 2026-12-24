@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
  "category": "mask",
- "collected": "2026-12-24T08:03+09:00",
+ "collected": "2026-12-24T18:16+09:00",
  "items": [
   {
    "rank": 1,
@@ -17,15 +17,15 @@
   },
   {
    "rank": 3,
-   "asin": "B0967HYR5M",
-   "title": "ZealSea Natural Face Mask Skincare for Women & Girls Kids, Spa Party Gifts | Self-Care Before Makeup, After School, at Teen Sleepovers & Family Spa Nights - 7-Variety Sheet Mask Set for Hydration & Gl",
-   "price": 8.49
-  },
-  {
-   "rank": 4,
    "asin": "B0BRMYHMS5",
    "title": "medicube Wrapping Mask Collagen - Overnight Peel Off Facial Mask | Elasticity & Hydration Care, Reduces Sagging & Dullness - Hydrolyzed Collagen For Glowing Skin, Korean Skin Care, 2.53 fl.oz",
    "price": 19.0
+  },
+  {
+   "rank": 4,
+   "asin": "B0967HYR5M",
+   "title": "ZealSea Natural Face Mask Skincare for Women & Girls Kids, Spa Party Gifts | Self-Care Before Makeup, After School, at Teen Sleepovers & Family Spa Nights - 7-Variety Sheet Mask Set for Hydration & Gl",
+   "price": 9.99
   },
   {
    "rank": 5,
@@ -95,27 +95,27 @@
   },
   {
    "rank": 16,
-   "asin": "B0DXDGDZ1C",
-   "title": "QUIA Collagen Overnight Wrapping Mask - Wake Up to Plumper, Firmer Skin | Peel-Off Korean Beauty Mask for Fine Lines and Dull Skin- Improves Elasticity and Hydration- Sensitive Skin Safe",
-   "price": 19.99
-  },
-  {
-   "rank": 17,
-   "asin": "B0FKCJMB75",
-   "title": "Quasi Bio-Collagen Face Mask Overnight – Hydrating Korean Sheet Mask – Niacinamide & Low Molecular Collagen – Firming & Smoothing Skincare for All Skin Types – 4 Masks",
-   "price": 37.99
-  },
-  {
-   "rank": 18,
    "asin": "B0D1G7XF9X",
    "title": "medicube Zero Pore Blackhead Mud Mask - Pore Cleansing & Gentle Exfoliating | Clay Mask with AHA BHA PHA, Pore Minimizing & Cooling Care, 3 Min Quick Dry, Korean Skincare, 3.52 oz.",
    "price": 18.9
   },
   {
+   "rank": 17,
+   "asin": "B0DXDGDZ1C",
+   "title": "QUIA Collagen Overnight Wrapping Mask - Wake Up to Plumper, Firmer Skin | Peel-Off Korean Beauty Mask for Fine Lines and Dull Skin- Improves Elasticity and Hydration- Sensitive Skin Safe",
+   "price": 19.99
+  },
+  {
+   "rank": 18,
+   "asin": "B0FKCJMB75",
+   "title": "Quasi Bio-Collagen Face Mask Overnight – Hydrating Korean Sheet Mask – Niacinamide & Low Molecular Collagen – Firming & Smoothing Skincare for All Skin Types – 4 Masks",
+   "price": 37.99
+  },
+  {
    "rank": 19,
    "asin": "B0HDSZXMQ7",
    "title": "ZealSea Sea Grape Hydrating Sheet Masks for Women, 7 Botanical Variety Pack | Moisturizing, soothing, nourishing, smoothing and glowing face mask set for dehydrated skin, for spa nights and self-care",
-   "price": 11.04
+   "price": 12.99
   },
   {
    "rank": 20,
@@ -167,21 +167,201 @@
   },
   {
    "rank": 28,
-   "asin": "B0877CC5F2",
-   "title": "HOMMEFACE Men’s Revitalizing Hydrogel Face Sheet Mask Set, 5ct. | Hydrating, Anti-Aging, Beard-Friendly & Soothing with Hyaluronic Acid, Vitamins & Peptides, Korean Skincare",
-   "price": 21.24
-  },
-  {
-   "rank": 29,
    "asin": "B0DM1VTB62",
    "title": "COSRX Advanced Snail Mucin Glass Glow Hydrogel Face Masks Skincare 3 EA | Collagen Face Mask, Travel Essentials, Overnight Face Mask, Korean Skin Care, Stocking Stuffers for Women",
    "price": 15.0
   },
   {
-   "rank": 30,
+   "rank": 29,
    "asin": "B0DXF85NY7",
    "title": "14 Pack Fruit Face Masks Skincare for Kids, Sheet Hydrating Facial Mask | Suitable All Skin Types, Bulk Collagen Face Mask for Women Skin Care, Birthday Party Spa Gifts for Teens Girls",
    "price": 8.99
+  },
+  {
+   "rank": 30,
+   "asin": "B0877CC5F2",
+   "title": "HOMMEFACE Men’s Revitalizing Hydrogel Face Sheet Mask Set, 5ct. | Hydrating, Anti-Aging, Beard-Friendly & Soothing with Hyaluronic Acid, Vitamins & Peptides, Korean Skincare",
+   "price": 21.24
+  },
+  {
+   "rank": 51,
+   "asin": "B0CJCWNYRQ",
+   "title": "LOOPS Weekly Reset - Rejuvenating Korean Hydrogel Face Masks, 5pc | For every skin type, Rejuvenate, hydrate, refine, visibly plump, moisturizing & pore refining mask reduces signs of puffiness",
+   "price": 24.95
+  },
+  {
+   "rank": 52,
+   "asin": "B07HKVBRCF",
+   "title": "Differin Acne Retinoid Treatment Gel, 0.1% Adapalene, 45g Tube, 2ct | Pack Of 2, 60-Day Supply, Otc Retinoid, Clears Breakouts, Gentle On Sensitive Skin, Dermatologist Recommended",
+   "price": 25.79
+  },
+  {
+   "rank": 53,
+   "asin": "B0DWXCNQN4",
+   "title": "Anua PDRN Hyaluronic Acid Capsule 100 Serum Mask, 10ea | Hydrating & Soothing Face Mask for Glass Skin, Dewy Glow and Firm Looking Skin, Salmon DNA & Collagen, Lightweight Texture",
+   "price": 24.0
+  },
+  {
+   "rank": 54,
+   "asin": "B07TVP83TT",
+   "title": "LAUER COSMETIC V Line Lifting Mask - Jawline Lift Collagen Tape, 5 Count | V Shaped Contouring Face Mask For Women Firming Tightening Skin Chin Strap With Hyaluronic Acid Aloe Vera",
+   "price": 14.39
+  },
+  {
+   "rank": 55,
+   "asin": "B0H9NYGSVC",
+   "title": "Shark CryoGlow Plus LED Mask Improved Coverage, Pastel Berry, FW350PK | Under-Eye Cooling + 120% Wider LED Coverage Around Crow's Feet, Clinically Tested to Reduce Fine Lines and Acne",
+   "price": 379.99
+  },
+  {
+   "rank": 56,
+   "asin": "B0F7ZJQP4K",
+   "title": "Water Sleeping Mask: Hydrating Korean Overnight Face Mask with Hyaluronic Acid Blend & Niacinamide, for Deep Hydration, Glowing Skin & Barrier Support | Korean Skin Care",
+   "price": 33.0
+  },
+  {
+   "rank": 57,
+   "asin": "B0F8NQPY6T",
+   "title": "12 Pack Collagen Hydrating Face Masks Skincare, Face Mask for Dry Skin | Sheet Facial Masks Set for Women Skin Care, Face Mask Bulk Spa Gifts",
+   "price": 9.99
+  },
+  {
+   "rank": 58,
+   "asin": "B0CZV1GXS2",
+   "title": "Caudalie Instant Detox Mask, Pore Minimizing Pink Clay Face Mask | Visibly eliminates excess sebum and visibly tightens pores in as little as 10 minutes for clear-looking, more luminous skin.",
+   "price": 22.0
+  },
+  {
+   "rank": 59,
+   "asin": "B0DXZVNYKM",
+   "title": "medicube Color-Changing Jelly Mask Duo - PDRN & Kojic Acid Gel Mask | Customize Your Glow with Firmness, Glass Glow & Tone Care, Powered by PDRN Collagen and Kojic Acid, Korean Skincare",
+   "price": 32.3
+  },
+  {
+   "rank": 60,
+   "asin": "B0FQDZ7MYJ",
+   "title": "QUIA Turmeric + Kojic Acid Overnight Wrapping Mask for Glowing Skin | Evens Tone, Soothes Redness and Improves Skin Texture – Hydration Mask- Korean Skincare 75ML",
+   "price": 19.99
+  },
+  {
+   "rank": 61,
+   "asin": "B0D3GSS93N",
+   "title": "medicube Collagen Overnight Wrapping Mask & Jelly Brush for Lasting Glow | Complete Overnight Firming Routine, Smooth, Even Application for Plumping & Glass Glow, Korean Skincare, Gifting for her",
+   "price": 24.29
+  },
+  {
+   "rank": 62,
+   "asin": "B087WTRJ95",
+   "title": "YLNALO Blackhead Remover Mask Kit, Charcoal Peel Off Facial Mask with Brush and Pimple Extractors, Deep Cleansing for Face Nose Blackhead Pores, For All Skin Types (3.5 Fl.oz)",
+   "price": 9.99
+  },
+  {
+   "rank": 63,
+   "asin": "B0CR3PBQ25",
+   "title": "MEGELIN 7 Colors Led Light Therapy Facial Mask, Face Light Therapy Mask for Face, Reduce Wrinkles Smooth Skin, Infrared Light Skin Rejuvenation(White)",
+   "price": 138.99
+  },
+  {
+   "rank": 64,
+   "asin": "B0DCSJW5LW",
+   "title": "Kaely 6 Pack Fruit Face Masks for Kids, Kids Face Mask Spa Day Kit Supplies, Spa Party Favors for Teens Girls Women, Sheet Facial Mask Skincare Gifts Set, Moisturize Soothe for All Skin Types, 03",
+   "price": 6.99
+  },
+  {
+   "rank": 65,
+   "asin": "B07C3NBJ33",
+   "title": "GLAM UP Korean Facial Sheet Mask 12 Pack – Hydrating Glass Skin Face Masks, Korean Skincare for Sensitive & Dry Skin, Easter Gifts, Teen Girl Gifts, Stocking Stuffers for Women, Spa Gift Set",
+   "price": 15.99
+  },
+  {
+   "rank": 66,
+   "asin": "B0DSFCM5H2",
+   "title": "9 Pack Collagen Face Masks Skincare for Women, Hydrating Sheet Face Masks | Suitable for All Skin Types, Bulk Facial Masks for Women Skin Care, Face Mask Gifts Set for Spa Party",
+   "price": 8.99
+  },
+  {
+   "rank": 67,
+   "asin": "B0FP5B9ZLL",
+   "title": "9 Pack Animal Face Masks Skincare for Kids, Spa Party Gifts for Teen Girls | Bulk Sheet Hydrating Face Mask for Kids Skin Care, Collagen Face Mask for Teens Women, Sleepover Party Supplies",
+   "price": 9.99
+  },
+  {
+   "rank": 68,
+   "asin": "B081V3XWMW",
+   "title": "JVR Peel Off Face Mask, Blackhead Mask for Men, Charcoal Peel Off Black Mask, Facial Mask Refreshing and Deep Cleansing for All Skin Types 4.23 OZ",
+   "price": 9.99
+  },
+  {
+   "rank": 69,
+   "asin": "B0FH1RSWMN",
+   "title": "TOSOWOONG Real Blackhead Mud Mask for Pore Care, Oil Control, Cooling | 25% (246,019ppm) Kaolin + 5.4% (54,000ppm) Bentonite, Pore-Purifying, Quick Dry Formula Face Mask, Korean Skincare, 3.52 oz",
+   "price": 14.98
+  },
+  {
+   "rank": 70,
+   "asin": "B0FJWMY7TM",
+   "title": "Abib Collagen Overnight Wrapping Mask Jericho Rose, Peel Off Face Mask for Glass Skin & Pore Tightening, Lifting & Firming Korean Skincare 3.38 fl.oz",
+   "price": 12.6
+  },
+  {
+   "rank": 71,
+   "asin": "B00BAM7F8C",
+   "title": "DERMAL 16 Collagen Korean Essence Sheet Mask Variety Pack, Aloe Cica & More | 16 different essence masks - collagen, hyaluronic, vitamin, aloe, green tea, pearl & more; 23g each, individually wrapped",
+   "price": 12.99
+  },
+  {
+   "rank": 72,
+   "asin": "B0B43WPH44",
+   "title": "#OOTD Korean Sheet Mask Combo 30-Pack | Hydrating Face Masks Skincare Set | with Collagen & Ceramide & Cica, Gift Set, Korean Vegan Sheets Mask for Hydration, Korean Skin Care for Sensitive Skin",
+   "price": 34.19
+  },
+  {
+   "rank": 73,
+   "asin": "B0GL26G5G2",
+   "title": "Dr.Reju-All Advanced PDRN Rejuvenating Mask (1.2 Fl Oz x 4EA) | Face & Neck Korean Sheet Mask with 1,200ppm PDRN, Collagen & Copper Peptides, Hydrating & Soothing for Silky-Smooth Skin",
+   "price": 12.68
+  },
+  {
+   "rank": 74,
+   "asin": "B0H2YNXFYL",
+   "title": "Peter Thomas Roth | Instant FIRMx® Temporary Face Tightener Easy-Wear | Easy-wear face tightener helps firm and smooth the look of fine lines, deep wrinkles and pores.",
+   "price": 42.0
+  },
+  {
+   "rank": 75,
+   "asin": "B0DZWGLV9G",
+   "title": "APRILSKIN TXA Pink Capsule Gel Mask 4EA | Overnight Gel Mask with Tranexamic Acid - Hydrating & Firming, Uneven Skin Tone, 30g 4ea",
+   "price": 10.0
+  },
+  {
+   "rank": 76,
+   "asin": "B07DN4H67T",
+   "title": "LAPCOS Collagen Sheet Mask, Firming Face Mask for Fine Lines, 5 Pack | Hydrating vegan peptide essence helps skin look smoother, plumper and more elastic; effective Korean skincare",
+   "price": 21.0
+  },
+  {
+   "rank": 77,
+   "asin": "B0FGXQRRC7",
+   "title": "Kiehl's - Rare Earth Deep Pore Cleansing Mask, Visbily Minimizes Pores | Face Mask With Amazonian White Clay & Aloe Vera for Minimizing Pores without Stripping skin- Detox Skincare",
+   "price": 32.9
+  },
+  {
+   "rank": 78,
+   "asin": "B0BJPKX14D",
+   "title": "Beauty of Joseon Red Bean Pore Refreshing Mud Mask Wash-Off Pack | Pore-Cleansing Wash-Off Mud Mask with Red Bean Extract - For Pore Care and Exfoliation, Korean Skin Care, 140ml, 4.73 fl.oz.",
+   "price": 20.0
+  },
+  {
+   "rank": 79,
+   "asin": "B0C42LDCM9",
+   "title": "Kiehl's - Ultra Facial Overnight Cream Face Mask with 10.5% Squalane | Hydrating Face Mask for Dryness & Flaky Skin - Hydrates Skin & Strengthens Moisture Barrier",
+   "price": 31.5
+  },
+  {
+   "rank": 80,
+   "asin": "B0FJLDGK4B",
+   "title": "MENOKIN 30 Seconds Bubble Mask LIFT, Collagen Firming Face Mask, 2.36 fl oz | Micro-Bubbles for Anti-Aging, Elasticity & Fine Lines, Visible Pore Refining, Korean Skincare, Glass Skin Glow, Bubble Ser",
+   "price": 19.9
   }
  ]
 }
