@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "category": "mask",
- "collected": "2026-12-31T08:45+09:00",
+ "collected": "2026-12-31T18:15+09:00",
  "items": [
   {
    "rank": 1,
@@ -41,39 +41,39 @@
   },
   {
    "rank": 7,
-   "asin": "B0DXDGDZ1C",
-   "title": "QUIA Collagen Overnight Wrapping Mask - Wake Up to Plumper, Firmer Skin | Peel-Off Korean Beauty Mask for Fine Lines and Dull Skin- Improves Elasticity and Hydration- Sensitive Skin Safe",
-   "price": 19.99
-  },
-  {
-   "rank": 8,
    "asin": "B0967HYR5M",
    "title": "ZealSea Natural Face Mask Skincare for Women & Girls Kids, Spa Party Gifts | Self-Care Before Makeup, After School, at Teen Sleepovers & Family Spa Nights - 7-Variety Sheet Mask Set for Hydration & Gl",
    "price": 9.99
   },
   {
-   "rank": 9,
+   "rank": 8,
    "asin": "B0FWK57DL4",
    "title": "COSRX PDRN Exosome Korean Face Mask for Glass Skin, Peel off, 1.69 Fl Oz | Skinplaning Glaze Mask, Collagen Overnight Wrapping Mask for Smoother Glowing Skin, Elasticity & Hydration, Korean Skin Care",
    "price": 17.0
   },
   {
+   "rank": 9,
+   "asin": "B0DXDGDZ1C",
+   "title": "QUIA Collagen Overnight Wrapping Mask - Wake Up to Plumper, Firmer Skin | Peel-Off Korean Beauty Mask for Fine Lines and Dull Skin- Improves Elasticity and Hydration- Sensitive Skin Safe",
+   "price": 19.99
+  },
+  {
    "rank": 10,
+   "asin": "B07FPJHPX1",
+   "title": "Celavi Korean Face Mask Sheet Set, Facial Spa Masks for Women, 12 Pack | 12 Korean skin care sheet masks, 12 hydrating essence formulas. Spa gift for women and teens. Collagen, aloe, charcoal",
+   "price": 9.99
+  },
+  {
+   "rank": 11,
    "asin": "B0FKCJMB75",
    "title": "Quasi Bio-Collagen Face Mask Overnight – Hydrating Korean Sheet Mask – Niacinamide & Low Molecular Collagen – Firming & Smoothing Skincare for All Skin Types – 4 Masks",
    "price": 37.99
   },
   {
-   "rank": 11,
+   "rank": 12,
    "asin": "B0FYRXPRH6",
    "title": "Quasi Salmon PDRN Collagen Mask – Korean Skin care Gel Face Mask for Hydration, Firming & Smoothing Skincare, Collagen Boost & Pore Care – 4 Masks, Non-Irritating, Natural Ingredients",
    "price": 19.0
-  },
-  {
-   "rank": 12,
-   "asin": "B07FPJHPX1",
-   "title": "Celavi Korean Face Mask Sheet Set, Facial Spa Masks for Women, 12 Pack | 12 Korean skin care sheet masks, 12 hydrating essence formulas. Spa gift for women and teens. Collagen, aloe, charcoal",
-   "price": 9.99
   },
   {
    "rank": 13,
@@ -89,15 +89,15 @@
   },
   {
    "rank": 15,
-   "asin": "B0CJFFR574",
-   "title": "SUNGBOON EDITOR Deep Collagen Overnight Mask, Hydrating, Wrinkle care, 4ea | 2.16M PPB Collagen, 9 Peptides, Overnight Hydration, Elasticity Care, Sensitive Skin, Korean Skincare, Stocking Stuffers",
-   "price": 19.0
-  },
-  {
-   "rank": 16,
    "asin": "B0DJ1D917P",
    "title": "MEDIHEAL Madecassoside Essential Face Sheet Mask, Blemish Repair (10ea) | with Centella Asiatica, Ceramide for Soothing Care | Suitable for Sensitive Skin | Plastic-Free Vegan Sheet | Korean Skincare",
    "price": 21.9
+  },
+  {
+   "rank": 16,
+   "asin": "B0CJFFR574",
+   "title": "SUNGBOON EDITOR Deep Collagen Overnight Mask, Hydrating, Wrinkle care, 4ea | 2.16M PPB Collagen, 9 Peptides, Overnight Hydration, Elasticity Care, Sensitive Skin, Korean Skincare, Stocking Stuffers",
+   "price": 15.2
   },
   {
    "rank": 17,
@@ -119,63 +119,63 @@
   },
   {
    "rank": 20,
-   "asin": "B083X5R6VR",
-   "title": "VT COSMETICS CICA Daily Soothing Mask, 30 Sheet | For Sensitive Skin, Centella Asiatica & Triple Hyaluronic Acid, Hydrating Korean Sheet Mask",
-   "price": 18.0
-  },
-  {
-   "rank": 21,
-   "asin": "B0C8Y1TSKZ",
-   "title": "SKIN1004 [Hudson's Pick Poremizing Clay Stick Mask, Pore Care, 0.95 oz | Pore Minimizer with Himalayan Pink Salt & Centella for Excess Oil & Sebum, Travel Size, Korean Skin Care, Stocking Stuffers",
-   "price": 13.79
-  },
-  {
-   "rank": 22,
-   "asin": "B0F28WJZR3",
-   "title": "Ebanel Bio Collagen Face Mask, Hydrating Overnight Korean Face Sheet Masks | Premium 4-Pack Hydrogel Masks with 7 Peptides, Hyaluronic Acid, Niacinamide, Centella, Ceramide, Vitamins B5 & C, Adenosine",
-   "price": 17.69
-  },
-  {
-   "rank": 23,
-   "asin": "B076V9PK87",
-   "title": "Neutrogena Hydro Boost Hydrating Hydrogel Mask, 1 Oz",
-   "price": 2.78
-  },
-  {
-   "rank": 24,
-   "asin": "B07SZ9PTLP",
-   "title": "The Ordinary Salicylic Acid 2% Masque, Clarifying Charcoal & Clay Mask for Blemish-Prone Skin, 1.7 Fl Oz",
-   "price": 13.8
-  },
-  {
-   "rank": 25,
-   "asin": "B0FMFZRJTD",
-   "title": "MEDIHEAL Best Korean Hyaluronate Watermide Essential Face Mask - Hydrating and Moisturizing Sheet Masks With Hyalu Active 3x For All Skin Types (10 Count)",
-   "price": 13.99
-  },
-  {
-   "rank": 26,
-   "asin": "B0G114ZC16",
-   "title": "medicube Serum Mask PDRN Pink Peptide, Glow Sheet Mask for Hydration, 10EA | Second-Skin Fit PDRN Serum Mask for Glow & Hydration - Uneven Skin Tone Care with Niacinamide & Peptides, Korean Skincare",
-   "price": 16.0
-  },
-  {
-   "rank": 27,
    "asin": "B07RFQBXPW",
    "title": "TONYMOLY I'm Face Sheet Masks - Hydrating & Soothing Korean Skincare",
    "price": 26.0
   },
   {
+   "rank": 21,
+   "asin": "B0F28WJZR3",
+   "title": "Ebanel Bio Collagen Face Mask, Hydrating Overnight Korean Face Sheet Masks | Premium 4-Pack Hydrogel Masks with 7 Peptides, Hyaluronic Acid, Niacinamide, Centella, Ceramide, Vitamins B5 & C, Adenosine",
+   "price": 17.69
+  },
+  {
+   "rank": 22,
+   "asin": "B083X5R6VR",
+   "title": "VT COSMETICS CICA Daily Soothing Mask, 30 Sheet | For Sensitive Skin, Centella Asiatica & Triple Hyaluronic Acid, Hydrating Korean Sheet Mask",
+   "price": 18.0
+  },
+  {
+   "rank": 23,
+   "asin": "B0G114ZC16",
+   "title": "medicube Serum Mask PDRN Pink Peptide, Glow Sheet Mask for Hydration, 10EA | Second-Skin Fit PDRN Serum Mask for Glow & Hydration - Uneven Skin Tone Care with Niacinamide & Peptides, Korean Skincare",
+   "price": 16.0
+  },
+  {
+   "rank": 24,
+   "asin": "B0C8Y1TSKZ",
+   "title": "SKIN1004 [Hudson's Pick Poremizing Clay Stick Mask, Pore Care, 0.95 oz | Pore Minimizer with Himalayan Pink Salt & Centella for Excess Oil & Sebum, Travel Size, Korean Skin Care, Stocking Stuffers",
+   "price": 13.79
+  },
+  {
+   "rank": 25,
+   "asin": "B07V6T5SB1",
+   "title": "SpaLife Beauty Holiday Treats Christmas Face Mask Bundle | Korean Facial Mask | Hydrating, Soothing and Moisturizing Sheet Mask Set | Gifts & Stocking Stuffers for Women | 12 Pack",
+   "price": 22.99
+  },
+  {
+   "rank": 26,
+   "asin": "B076V9PK87",
+   "title": "Neutrogena Hydro Boost Hydrating Hydrogel Mask, 1 Oz",
+   "price": 2.78
+  },
+  {
+   "rank": 27,
+   "asin": "B07SZ9PTLP",
+   "title": "The Ordinary Salicylic Acid 2% Masque, Clarifying Charcoal & Clay Mask for Blemish-Prone Skin, 1.7 Fl Oz",
+   "price": 13.8
+  },
+  {
    "rank": 28,
-   "asin": "B0FNZW5PH5",
-   "title": "Rael Facial Masks Hydrating & Soothing Skincare Daily Beauty Essentials | Hydrogel, Peptides & Hyaluronic Acid Serum, Advanced PM Routine for Deep Hydration, Korean Skin Care (Collagen PDRN, 4 Ct)",
-   "price": 17.88
+   "asin": "B0FMFZRJTD",
+   "title": "MEDIHEAL Best Korean Hyaluronate Watermide Essential Face Mask - Hydrating and Moisturizing Sheet Masks With Hyalu Active 3x For All Skin Types (10 Count)",
+   "price": 22.0
   },
   {
    "rank": 29,
-   "asin": "B0FX3BBXYR",
-   "title": "Dr.Jart+ Cryo Rubber Cooling Korean Face Mask with Serum Ampoule| Korean Skin Care | Travel Size",
-   "price": 16.5
+   "asin": "B0FNZW5PH5",
+   "title": "Rael Facial Masks Hydrating & Soothing Skincare Daily Beauty Essentials | Hydrogel, Peptides & Hyaluronic Acid Serum, Advanced PM Routine for Deep Hydration, Korean Skin Care (Collagen PDRN, 4 Ct)",
+   "price": 17.88
   },
   {
    "rank": 30,

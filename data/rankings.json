@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:46+09:00",
+ "updated": "2026-12-31T18:16+09:00",
  "sources": [
   {
    "id": "amazon",
@@ -9,7 +9,7 @@
    "basis": "카테고리 베스트셀러 순위",
    "collected": true,
    "fetched": "2026-12-31T08:45+09:00",
-   "status": "",
+   "status": "수집 실패: 사이트에서 자동 접근을 차단했습니다. · 마지막 성공 자료 표시",
    "items": [
     {
      "rank": 1,
@@ -223,7 +223,7 @@
    "scope": "글로벌 · YesStyle Beauty > Sheet Masks · Bestsellers 정렬",
    "basis": "시트마스크 카테고리 베스트셀러 정렬 순서",
    "collected": true,
-   "fetched": "2026-12-31T08:45+09:00",
+   "fetched": "2026-12-31T18:15+09:00",
    "status": "",
    "items": [
     {
@@ -445,7 +445,7 @@
    "scope": "국내 · 화해 > 마스크/팩 > 급상승 랭킹",
    "basis": "화해 마스크/팩 급상승 순위",
    "collected": true,
-   "fetched": "2026-12-31T08:45+09:00",
+   "fetched": "2026-12-31T18:15+09:00",
    "status": "",
    "items": [
     {
@@ -591,15 +591,15 @@
      "rank": 1,
      "brand": "",
      "name": "한국콜마",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4Uk9Ib1FYWDNSbExfeWRMZE92amFmY3h0QUpZQXdjaGhfT0hwYVlfUDlmVnBBLURVdUVKSmQ2NDJNbHhERUR5WFpoN05OMS1tdFBUNGM0S2FLbkVsRTJsUk5VTl9XQ1ljbHYzdA?oc=5",
-     "note": "30일 29건 · 7일 22건 — 최신: 한국콜마, K뷰티 예능으로 글로벌 공략…ODM 업계 첫 ‘실버버튼’"
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqZ0pUMjVTUERsTjdZaG9sMzdVT0dnOHRfdDVMNVpyUkdzeUlYNV8ydUtzUDVHOHNyUmsyaEpTRS1QY3JfNm1IckpTRmplVnZaWGxNcXNGLU9TNDF1cEhUVTEyMDh5TURiM0pLUA?oc=5",
+     "note": "30일 30건 · 7일 22건 — 최신: 한국콜마가 하면 K뷰티 예능도 다르다"
     },
     {
      "rank": 2,
      "brand": "",
      "name": "코스맥스",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYWdXY1NTYkNxS1A5X0czcERmdmtqc01wbmVidzc3a2hkOUFwanNMTVBBREd5Um9lTXVjc3plbVh6WmxSN0VvNjFQRlptM3F4d3JvVnlqdmtTaHdvd2ZIbzY3RXFOVG5Vd3dsVUxna2NoSzRwc2RkTWxyYU1ocjllZ2dZV1dUSnVneVHSAZ4BQVVfeXFMUFFJbUlaYzFwcm1yZy1fT3luNVJscTFKWVFEZUo5d3hBRE1PNF9wbTU4emJOZVV0SVRwcnJHMUdHcVEyZUVEN3FCUGk1Q3lRaEtRdzR5eG5SSFpJTm4tWHM5OWhkN0hsc2F3TnVkY0hhdC1QNl9PWFpzV05UV0ZBRGk0TWRaQ2VORThVdzUzcVpNWEhudmMtZWhTZldWNVE?oc=5",
-     "note": "30일 29건 · 7일 0건 — 최신: 코스맥스, 내년 연 42억개 생산체제 구축… 국내외 공장 증설"
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieWRVVlp2eWRNLWp0amdGcUFPam1wdXYxa0RzSkNKcEUzdGh0TDRYWUgwZUNOV3RnUlJuLUZtYjdPelU5R3dyZDRfV0xPU1F2THfSAVNBVV95cUxNRjlYdDc1ZDVMWXJzRXpWRmd1RVNxRkNzbzMzMXE5LVpuZWhXbGNQVjlNM1RoSTBobmpsS2F6VXh0OWNjQU1iRFpXbTRrZkk4UTZFMA?oc=5",
+     "note": "30일 27건 · 7일 1건 — 최신: K뷰티 수출 훈풍 탄 코스맥스…글로벌 생산능력 40억개 시대 연다"
     },
     {
      "rank": 3,
@@ -613,7 +613,7 @@
      "brand": "",
      "name": "코스메카코리아",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6bTdBX0R4S1B4M3cxNllJb3p6bHg3Zmd1Qy05YXQ4d0J0TldFaU9xX04yYm9EX3JMSGkwZ1dPNTBLem8wUVRKckRLeW5EU0lRRkV6dm5LXzlSX2RJNHNqNXdBT29DNnZoMmVueDRQRzhnQXlm?oc=5",
-     "note": "30일 12건 · 7일 9건 — 최신: 코스메카코리아, 화장품 제조에 AI 도입 확대…협력사 36곳과 기술 공유"
+     "note": "30일 11건 · 7일 9건 — 최신: 코스메카코리아, 화장품 제조에 AI 도입 확대…협력사 36곳과 기술 공유"
     },
     {
      "rank": 5,
@@ -632,16 +632,16 @@
     {
      "rank": 7,
      "brand": "",
-     "name": "CJ올리브영",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HTW41WmVkQjZGSTk0VkpCYlhPWGNWODJKdTdVR1RnR0RvQ09NZmo1czNHR1lrRWtOUzR4MHo1MERUdy03S2FUNV9XcFc5SmIwMExSVXh1Z2hsQWc?oc=5",
-     "note": "30일 3건 · 7일 1건 — 최신: [똑똑한소비] 한국콜마, 더파운더즈, 아이소이, 어댑트, 유씨엘, 어뮤즈, CJ올리브영, 더후, 깨끗한나라, 워커힐, 디에스엠, 롯데관광개발"
+     "name": "LG생활건강",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrV2NkNFMtNTlpQU5ueFZIM0licndGX0hHc1ZBZ1BnSnl6YWhFZVFRRkNIWV92elFjTVFIeUFoQVhYVExScENaSTRfSGZidUxpXzNGcE5xaUVTUC0wMmEzOXNqYWEyUGdP0gFsQVVfeXFMT0F0UWRjN1VCNWxENzFWaUx1UUQ5RXdpbHZaLVJMQ1Mzb2l2dzlNbTJoaUJ0SHRaTEhmSnFnVjBUMHd1T21BdEZwdWpkZVBia0lwNUJlQ0dRd2xvTlJKT0VJTWRxVjdWMlRESDBH?oc=5",
+     "note": "30일 4건 · 7일 4건 — 최신: LG생활건강 엘라스틴 수티컬즈, 첫 올리브영 라이브서 샴푸 랭킹 1위"
     },
     {
      "rank": 8,
      "brand": "",
-     "name": "에이피알",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2d0h0d1p0eU1lamtKd3pmcG95b211M3oxdmJBX2x2QmxmQlp4bTl5VVJwaEFQWWNzNHRMa2YxUFkxTXpub2FPemhqZExWOVgtM01ybVFZRTh1REllOTJzMFE5RQ?oc=5",
-     "note": "30일 2건 · 7일 0건 — 최신: 에이피알 '메디큐브', 日 뷰티 가전 1위 꿰찼다"
+     "name": "CJ올리브영",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HTW41WmVkQjZGSTk0VkpCYlhPWGNWODJKdTdVR1RnR0RvQ09NZmo1czNHR1lrRWtOUzR4MHo1MERUdy03S2FUNV9XcFc5SmIwMExSVXh1Z2hsQWc?oc=5",
+     "note": "30일 3건 · 7일 1건 — 최신: [똑똑한소비] 한국콜마, 더파운더즈, 아이소이, 어댑트, 유씨엘, 어뮤즈, CJ올리브영, 더후, 깨끗한나라, 워커힐, 디에스엠, 롯데관광개발"
     },
     {
      "rank": 9,
@@ -649,6 +649,13 @@
      "name": "아모레퍼시픽",
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QOXNtVEJYTVJzSTZibGk3aS14Uk1jMEpHUlUwdXl0bnp6OHotNWhxMVp0OEc0Q09ySjVJSURBMDR4dmxkdXNXYTY0Z1NTbGc4VjNLYTJBeFJVTnVNaUdRY2x6TmxiZXQ1M3FyNA?oc=5",
      "note": "30일 1건 · 7일 1건 — 최신: 진코스텍, 하이드로겔 마스크 '폭증'에 아모레퍼시픽 계열사 납품 '임박'…\"외형·수익성 개선\""
+    },
+    {
+     "rank": 10,
+     "brand": "",
+     "name": "에이피알",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2d0h0d1p0eU1lamtKd3pmcG95b211M3oxdmJBX2x2QmxmQlp4bTl5VVJwaEFQWWNzNHRMa2YxUFkxTXpub2FPemhqZExWOVgtM01ybVFZRTh1REllOTJzMFE5RQ?oc=5",
+     "note": "30일 1건 · 7일 0건 — 최신: 에이피알 '메디큐브', 日 뷰티 가전 1위 꿰찼다"
     }
    ]
   },
@@ -659,16 +666,16 @@
     {
      "rank": 1,
      "brand": "",
-     "name": "메디힐",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoQVhFUExHU0NhRmJiaWJWbklvaWtaTzZJZkxab0htZGxza1lORFFDakpKRTFxeDVQNkcxME9Hcmo2R2dYdlBtQmpzSkJ3emY4Ry1ibk5FTFppOG80X0hkMjJWeG1rN0Q1Z0tXTA?oc=5",
-     "note": "30일 5건 · 7일 2건 — 최신: [뷰티 트렌드] 국가대표 화장품 브랜드 순위는?...K-브랜드지수 헤라·메디힐·닥터자르트 ‘3강 구도’ 外"
+     "name": "바이오던스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS2x3YlNYZFFLdldpTTNBTjlobXN5S1NtYlV3eTZwTy0wOC1wZ2owMU5uN3RBSlg2VWFWelpLakcwOE5lem9tS0VXN25HUkhCNGRWaV82WXQ2aWktd2JMSWNNbDhWdW5GNmc?oc=5",
+     "note": "30일 4건 · 7일 0건 — 최신: 호그와트 마법 입은 바이오던스…'해리포터 에디션' 7종 출시"
     },
     {
      "rank": 2,
      "brand": "",
-     "name": "바이오던스",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBZWF3WjFGSDVuMnJWc0h0MEJITGxUbnJDeU5QOVhOUFNpVTNISU5xOTMyWFp3QmN5YzhsSXp2WlVFSHRaeWVoX29wNzJJR0I2N2dweDc2Z0NfaFcyOTRlWlFwMlFaUE5XN1hEenVUelFPanlNMHIwYWhyY1I?oc=5",
-     "note": "30일 4건 · 7일 1건 — 최신: 바이오던스, 해리포터 IP 활용한 한정판 스킨케어 7종 출시"
+     "name": "메디힐",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoQVhFUExHU0NhRmJiaWJWbklvaWtaTzZJZkxab0htZGxza1lORFFDakpKRTFxeDVQNkcxME9Hcmo2R2dYdlBtQmpzSkJ3emY4Ry1ibk5FTFppOG80X0hkMjJWeG1rN0Q1Z0tXTA?oc=5",
+     "note": "30일 3건 · 7일 1건 — 최신: [뷰티 트렌드] 국가대표 화장품 브랜드 순위는?...K-브랜드지수 헤라·메디힐·닥터자르트 ‘3강 구도’ 外"
     },
     {
      "rank": 3,
@@ -725,13 +732,6 @@
      "name": "리쥬란",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVMFVaU19EX0NNRDY3WHMwS0FQVHRNOWtWR0hWa29KMHVrSlpITVBFVlZkU1lvX290V05aSWs0SzFUbXE0dS1DS1JWOWVESFdnZGhuUUNB?oc=5",
      "note": "30일 1건 · 7일 0건 — 최신: 파마리서치 리쥬란코스메틱, 아시아 시장 입지 확대"
-    },
-    {
-     "rank": 11,
-     "brand": "",
-     "name": "아비브",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtQV9ZZGYzd0ZzdTl2Y0stYUdBbjhhWTh6b2dpMG1Ib1Z6eHFLWkxHOFFnOWhTRjc5SlFQWVRTRWdjT0xmanpURmFRYXBYdmRxaHNleUQzVkNPNkJmVEE?oc=5",
-     "note": "30일 1건 · 7일 0건 — 최신: 연말 뷰티 플랫폼, 리뷰·구매 데이터 기반 어워드 잇따라...아비브, 화해 어워드 4개 부문 수상"
     }
    ]
   }
