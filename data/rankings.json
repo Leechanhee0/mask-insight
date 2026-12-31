@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:16+09:00",
+ "updated": "2027-01-01T08:01+09:00",
  "sources": [
   {
    "id": "amazon",
@@ -8,211 +8,211 @@
    "scope": "미국 · Amazon Beauty > Facial Masks · 마스크 카테고리 베스트셀러",
    "basis": "카테고리 베스트셀러 순위",
    "collected": true,
-   "fetched": "2026-12-31T08:45+09:00",
-   "status": "수집 실패: 사이트에서 자동 접근을 차단했습니다. · 마지막 성공 자료 표시",
+   "fetched": "2027-01-01T08:01+09:00",
+   "status": "",
    "items": [
     {
      "rank": 1,
      "brand": "",
      "name": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gi",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Biodance-Bio-Collagen-Tightening-Hydrating-Molecular/dp/B0B2RM68G2/ref=zg_bs_g_11061121_d_sccl_1/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Biodance-Bio-Collagen-Tightening-Hydrating-Molecular/dp/B0B2RM68G2/ref=zg_bs_g_11061121_d_sccl_1/131-0778144-5868314?psc=1"
     },
     {
      "rank": 2,
      "brand": "",
      "name": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydra",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/medicube-overnight-elasticity-hydrating-moisturizing/dp/B0DGTMR754/ref=zg_bs_g_11061121_d_sccl_2/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/medicube-overnight-elasticity-hydrating-moisturizing/dp/B0DGTMR754/ref=zg_bs_g_11061121_d_sccl_2/131-0778144-5868314?psc=1"
     },
     {
      "rank": 3,
      "brand": "",
      "name": "medicube Wrapping Mask Collagen - Overnight Peel Off Facial Mask | Elasticity & Hydration Care, Reduces Sagging & Dullness -",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Medicube-Collagen-Wrapping-Elasticity-Hydration/dp/B0BRMYHMS5/ref=zg_bs_g_11061121_d_sccl_3/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Medicube-Collagen-Wrapping-Elasticity-Hydration/dp/B0BRMYHMS5/ref=zg_bs_g_11061121_d_sccl_3/131-0778144-5868314?psc=1"
     },
     {
      "rank": 4,
      "brand": "",
      "name": "BIODANCE Collagen Peptide Hydrogel Neck Patches for Neck Wrinkles (4ea) | Neck Wrinkle Patches, Collagen Neck Mask for Firmin",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/BIODANCE-Collagen-Hydrogel-Wrinkles-Overnight/dp/B0HHHWSVJH/ref=zg_bs_g_11061121_d_sccl_4/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/BIODANCE-Collagen-Hydrogel-Wrinkles-Overnight/dp/B0HHHWSVJH/ref=zg_bs_g_11061121_d_sccl_4/131-0778144-5868314?psc=1"
     },
     {
      "rank": 5,
      "brand": "",
      "name": "medicube Zero Pore Blackhead Mud Mask - Pore Cleansing & Gentle Exfoliating | Clay Mask with AHA BHA PHA, Pore Minimizing & C",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Medicube-Zero-Pore-Blackhead-Facial/dp/B0D1G7XF9X/ref=zg_bs_g_11061121_d_sccl_5/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Medicube-Zero-Pore-Blackhead-Facial/dp/B0D1G7XF9X/ref=zg_bs_g_11061121_d_sccl_5/131-0778144-5868314?psc=1"
     },
     {
      "rank": 6,
      "brand": "",
      "name": "Bio-Collagen Facial Mask 8 EA, Hydrating & Soothing Hydrogel Face Mask | Overnight Collagen Face Mask for Glass Skin & Elasti",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/TEAWOO-Rice-Collagen-Overnight-Facial/dp/B0GK1WLZBH/ref=zg_bs_g_11061121_d_sccl_6/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/TEAWOO-Rice-Collagen-Overnight-Facial/dp/B0GK1WLZBH/ref=zg_bs_g_11061121_d_sccl_6/131-0778144-5868314?psc=1"
     },
     {
      "rank": 7,
      "brand": "",
      "name": "QUIA Collagen Overnight Wrapping Mask - Wake Up to Plumper, Firmer Skin | Peel-Off Korean Beauty Mask for Fine Lines and Dull",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/QUIA-Overnight-Collagen-Wrapping-Mask/dp/B0DXDGDZ1C/ref=zg_bs_g_11061121_d_sccl_7/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/QUIA-Overnight-Collagen-Wrapping-Mask/dp/B0DXDGDZ1C/ref=zg_bs_g_11061121_d_sccl_7/131-0778144-5868314?psc=1"
     },
     {
      "rank": 8,
      "brand": "",
-     "name": "ZealSea Natural Face Mask Skincare for Women & Girls Kids, Spa Party Gifts | Self-Care Before Makeup, After School, at Teen S",
+     "name": "COSRX PDRN Exosome Korean Face Mask for Glass Skin, Peel off, 1.69 Fl Oz | Skinplaning Glaze Mask, Collagen Overnight Wrappin",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/ZealSea-Face-Skincare-Self-Care-Sleepovers/dp/B0967HYR5M/ref=zg_bs_g_11061121_d_sccl_8/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/COSRX-Wrapping-Peel-Off-Overnight-Elasticity/dp/B0FWK57DL4/ref=zg_bs_g_11061121_d_sccl_8/131-0778144-5868314?psc=1"
     },
     {
      "rank": 9,
      "brand": "",
-     "name": "COSRX PDRN Exosome Korean Face Mask for Glass Skin, Peel off, 1.69 Fl Oz | Skinplaning Glaze Mask, Collagen Overnight Wrappin",
+     "name": "ZealSea Natural Face Mask Skincare for Women & Girls Kids, Spa Party Gifts | Self-Care Before Makeup, After School, at Teen S",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/COSRX-Wrapping-Peel-Off-Overnight-Elasticity/dp/B0FWK57DL4/ref=zg_bs_g_11061121_d_sccl_9/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/ZealSea-Face-Skincare-Self-Care-Sleepovers/dp/B0967HYR5M/ref=zg_bs_g_11061121_d_sccl_9/131-0778144-5868314?psc=1"
     },
     {
      "rank": 10,
      "brand": "",
      "name": "Quasi Bio-Collagen Face Mask Overnight – Hydrating Korean Sheet Mask – Niacinamide & Low Molecular Collagen – Firming & Smoot",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Quasi-Bio-Collagen-Face-Mask-Overnight/dp/B0FKCJMB75/ref=zg_bs_g_11061121_d_sccl_10/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Quasi-Bio-Collagen-Face-Mask-Overnight/dp/B0FKCJMB75/ref=zg_bs_g_11061121_d_sccl_10/131-0778144-5868314?psc=1"
     },
     {
      "rank": 11,
      "brand": "",
      "name": "Quasi Salmon PDRN Collagen Mask – Korean Skin care Gel Face Mask for Hydration, Firming & Smoothing Skincare, Collagen Boost",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Quasi-Salmon-PDRN-Collagen-Mask/dp/B0FYRXPRH6/ref=zg_bs_g_11061121_d_sccl_11/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Quasi-Salmon-PDRN-Collagen-Mask/dp/B0FYRXPRH6/ref=zg_bs_g_11061121_d_sccl_11/131-0778144-5868314?psc=1"
     },
     {
      "rank": 12,
      "brand": "",
      "name": "Celavi Korean Face Mask Sheet Set, Facial Spa Masks for Women, 12 Pack | 12 Korean skin care sheet masks, 12 hydrating essenc",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Celavi-Korean-Sheet-Facial-Masks/dp/B07FPJHPX1/ref=zg_bs_g_11061121_d_sccl_12/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Celavi-Korean-Sheet-Facial-Masks/dp/B07FPJHPX1/ref=zg_bs_g_11061121_d_sccl_12/131-0778144-5868314?psc=1"
     },
     {
      "rank": 13,
      "brand": "",
      "name": "SKINTIFIC Deep Pore Cleansing Blackhead Remover Face Mask Stick, Mud Mask with Natural Alaska Volcano Clay, Gentle Exfoliatin",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/SKINTIFIC-Volcano-Cleansing-Blackhead-Removal/dp/B0CR926ZJ9/ref=zg_bs_g_11061121_d_sccl_13/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/SKINTIFIC-Volcano-Cleansing-Blackhead-Removal/dp/B0CR926ZJ9/ref=zg_bs_g_11061121_d_sccl_13/131-0778144-5868314?psc=1"
     },
     {
      "rank": 14,
      "brand": "",
      "name": "Aztec Secret– Indian Healing Clay 16 Oz – Deep Pore Cleansing Facial & Body Mask – The Original 100% Natural Calcium Bentonit",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Aztec-Secret-Cleansing-Original-Bentonite/dp/B081FK6L1G/ref=zg_bs_g_11061121_d_sccl_14/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Aztec-Secret-Cleansing-Original-Bentonite/dp/B081FK6L1G/ref=zg_bs_g_11061121_d_sccl_14/131-0778144-5868314?psc=1"
     },
     {
      "rank": 15,
      "brand": "",
      "name": "SUNGBOON EDITOR Deep Collagen Overnight Mask, Hydrating, Wrinkle care, 4ea | 2.16M PPB Collagen, 9 Peptides, Overnight Hydrat",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/SUNGBOON-EDITOR-Anti-Wrinkle-molecular-moisturizing/dp/B0CJFFR574/ref=zg_bs_g_11061121_d_sccl_15/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/SUNGBOON-EDITOR-Anti-Wrinkle-molecular-moisturizing/dp/B0CJFFR574/ref=zg_bs_g_11061121_d_sccl_15/131-0778144-5868314?psc=1"
     },
     {
      "rank": 16,
      "brand": "",
      "name": "MEDIHEAL Madecassoside Essential Face Sheet Mask, Blemish Repair (10ea) | with Centella Asiatica, Ceramide for Soothing Care",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Mediheal-Madecassoside-Essential-Hyaluronic-Included/dp/B0DJ1D917P/ref=zg_bs_g_11061121_d_sccl_16/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Mediheal-Madecassoside-Essential-Hyaluronic-Included/dp/B0DJ1D917P/ref=zg_bs_g_11061121_d_sccl_16/131-0778144-5868314?psc=1"
     },
     {
      "rank": 17,
      "brand": "",
      "name": "QUIA Turmeric + Kojic Acid Overnight Wrapping Mask for Glowing Skin | Evens Tone, Soothes Redness and Improves Skin Texture –",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/QUIA-Turmeric-Kojic-Overnight-Wrapping/dp/B0FQDZ7MYJ/ref=zg_bs_g_11061121_d_sccl_17/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/QUIA-Turmeric-Kojic-Overnight-Wrapping/dp/B0FQDZ7MYJ/ref=zg_bs_g_11061121_d_sccl_17/131-0778144-5868314?psc=1"
     },
     {
-     "rank": 18,
+     "rank": 19,
      "brand": "",
      "name": "LAUER COSMETIC V Line Lifting Mask - Jawline Lifting Collagen Mask 25 Count | V Line Lifting Mask for Women with flexible ear",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Double-Chin-Reducer-Strap-Jawline/dp/B097N3CGZF/ref=zg_bs_g_11061121_d_sccl_18/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Double-Chin-Reducer-Strap-Jawline/dp/B097N3CGZF/ref=zg_bs_g_11061121_d_sccl_19/131-0778144-5868314?psc=1"
     },
     {
      "rank": 20,
      "brand": "",
-     "name": "VT COSMETICS CICA Daily Soothing Mask, 30 Sheet | For Sensitive Skin, Centella Asiatica & Triple Hyaluronic Acid, Hydrating K",
+     "name": "SKIN1004 [Hudson's Pick Poremizing Clay Stick Mask, Pore Care, 0.95 oz | Pore Minimizer with Himalayan Pink Salt & Centella f",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/VT-COSMETICS-Daily-Soothing-Mask/dp/B083X5R6VR/ref=zg_bs_g_11061121_d_sccl_20/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/SKIN1004-Madagascar-Centella-Poremizing-Quick/dp/B0C8Y1TSKZ/ref=zg_bs_g_11061121_d_sccl_20/131-0778144-5868314?psc=1"
     },
     {
      "rank": 21,
      "brand": "",
-     "name": "SKIN1004 [Hudson's Pick Poremizing Clay Stick Mask, Pore Care, 0.95 oz | Pore Minimizer with Himalayan Pink Salt & Centella f",
+     "name": "Neutrogena Hydro Boost Hydrating Hydrogel Mask, 1 Oz",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/SKIN1004-Madagascar-Centella-Poremizing-Quick/dp/B0C8Y1TSKZ/ref=zg_bs_g_11061121_d_sccl_21/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Neutrogena-Hydro-Hydrating-Hydrogel-Single/dp/B076V9PK87/ref=zg_bs_g_11061121_d_sccl_21/131-0778144-5868314?psc=1"
     },
     {
      "rank": 22,
      "brand": "",
-     "name": "Ebanel Bio Collagen Face Mask, Hydrating Overnight Korean Face Sheet Masks | Premium 4-Pack Hydrogel Masks with 7 Peptides, H",
+     "name": "VT COSMETICS CICA Daily Soothing Mask, 30 Sheet | For Sensitive Skin, Centella Asiatica & Triple Hyaluronic Acid, Hydrating K",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Ebanel-Hydrating-Hyaluronic-Niacinamide-Tightening/dp/B0F28WJZR3/ref=zg_bs_g_11061121_d_sccl_22/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/VT-COSMETICS-Daily-Soothing-Mask/dp/B083X5R6VR/ref=zg_bs_g_11061121_d_sccl_22/131-0778144-5868314?psc=1"
     },
     {
      "rank": 23,
      "brand": "",
-     "name": "Neutrogena Hydro Boost Hydrating Hydrogel Mask, 1 Oz",
+     "name": "medicube Serum Mask PDRN Pink Peptide, Glow Sheet Mask for Hydration, 10EA | Second-Skin Fit PDRN Serum Mask for Glow & Hydra",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Neutrogena-Hydro-Hydrating-Hydrogel-Single/dp/B076V9PK87/ref=zg_bs_g_11061121_d_sccl_23/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/medicube-PDRN-Peptide-Ampoule-Sheet/dp/B0G114ZC16/ref=zg_bs_g_11061121_d_sccl_23/131-0778144-5868314?psc=1"
     },
     {
      "rank": 24,
      "brand": "",
      "name": "The Ordinary Salicylic Acid 2% Masque, Clarifying Charcoal & Clay Mask for Blemish-Prone Skin, 1.7 Fl Oz",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/ORDINARY-Salicylic-Clarifying-Charcoal-Blemish-Prone/dp/B07SZ9PTLP/ref=zg_bs_g_11061121_d_sccl_24/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/ORDINARY-Salicylic-Clarifying-Charcoal-Blemish-Prone/dp/B07SZ9PTLP/ref=zg_bs_g_11061121_d_sccl_24/131-0778144-5868314?psc=1"
     },
     {
      "rank": 25,
      "brand": "",
-     "name": "MEDIHEAL Best Korean Hyaluronate Watermide Essential Face Mask - Hydrating and Moisturizing Sheet Masks With Hyalu Active 3x",
+     "name": "Ebanel Bio Collagen Face Mask, Hydrating Overnight Korean Face Sheet Masks | Premium 4-Pack Hydrogel Masks with 7 Peptides, H",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Mediheal-Korean-Hyaluronate-Watermide-Essential/dp/B0FMFZRJTD/ref=zg_bs_g_11061121_d_sccl_25/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Ebanel-Hydrating-Hyaluronic-Niacinamide-Tightening/dp/B0F28WJZR3/ref=zg_bs_g_11061121_d_sccl_25/131-0778144-5868314?psc=1"
     },
     {
      "rank": 26,
      "brand": "",
-     "name": "medicube Serum Mask PDRN Pink Peptide, Glow Sheet Mask for Hydration, 10EA | Second-Skin Fit PDRN Serum Mask for Glow & Hydra",
+     "name": "MEDIHEAL Best Korean Hyaluronate Watermide Essential Face Mask - Hydrating and Moisturizing Sheet Masks With Hyalu Active 3x",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/medicube-PDRN-Peptide-Ampoule-Sheet/dp/B0G114ZC16/ref=zg_bs_g_11061121_d_sccl_26/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Mediheal-Korean-Hyaluronate-Watermide-Essential/dp/B0FMFZRJTD/ref=zg_bs_g_11061121_d_sccl_26/131-0778144-5868314?psc=1"
     },
     {
      "rank": 27,
      "brand": "",
-     "name": "TONYMOLY I'm Face Sheet Masks - Hydrating & Soothing Korean Skincare",
+     "name": "Rael Facial Masks Hydrating & Soothing Skincare Daily Beauty Essentials | Hydrogel, Peptides & Hyaluronic Acid Serum, Advance",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/TONYMOLY-revitalizes-paraben-free-botanical-sensitive/dp/B07RFQBXPW/ref=zg_bs_g_11061121_d_sccl_27/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Rael-Collagen-PDRN-Hydrogel-Masks/dp/B0FNZW5PH5/ref=zg_bs_g_11061121_d_sccl_27/131-0778144-5868314?psc=1"
     },
     {
      "rank": 28,
      "brand": "",
-     "name": "Rael Facial Masks Hydrating & Soothing Skincare Daily Beauty Essentials | Hydrogel, Peptides & Hyaluronic Acid Serum, Advance",
+     "name": "TONYMOLY I'm Face Sheet Masks - Hydrating & Soothing Korean Skincare",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Rael-Collagen-PDRN-Hydrogel-Masks/dp/B0FNZW5PH5/ref=zg_bs_g_11061121_d_sccl_28/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/TONYMOLY-revitalizes-paraben-free-botanical-sensitive/dp/B07RFQBXPW/ref=zg_bs_g_11061121_d_sccl_28/131-0778144-5868314?psc=1"
     },
     {
      "rank": 29,
      "brand": "",
-     "name": "Dr.Jart+ Cryo Rubber Cooling Korean Face Mask with Serum Ampoule| Korean Skin Care | Travel Size",
+     "name": "COSRX Advanced Snail Mucin Glass Glow Hydrogel Face Masks Skincare 3 EA | Collagen Face Mask, Travel Essentials, Overnight Fa",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/Dr-Jart-Moisturizing-Cooling-Hyaluronic-Peptides/dp/B0FX3BBXYR/ref=zg_bs_g_11061121_d_sccl_29/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/COSRX-Advanced-Hydrogel-Essentials-Overnight/dp/B0DM1VTB62/ref=zg_bs_g_11061121_d_sccl_29/131-0778144-5868314?psc=1"
     },
     {
      "rank": 30,
      "brand": "",
-     "name": "COSRX Advanced Snail Mucin Glass Glow Hydrogel Face Masks Skincare 3 EA | Collagen Face Mask, Travel Essentials, Overnight Fa",
+     "name": "Dr.Jart+ Cryo Rubber Cooling Korean Face Mask with Serum Ampoule| Korean Skin Care | Travel Size",
      "note": "카테고리 베스트셀러 순위",
-     "url": "https://www.amazon.com/COSRX-Advanced-Hydrogel-Essentials-Overnight/dp/B0DM1VTB62/ref=zg_bs_g_11061121_d_sccl_30/134-2364050-0295341?psc=1"
+     "url": "https://www.amazon.com/Dr-Jart-Moisturizing-Cooling-Hyaluronic-Peptides/dp/B0FX3BBXYR/ref=zg_bs_g_11061121_d_sccl_30/131-0778144-5868314?psc=1"
     }
    ]
   },
@@ -223,7 +223,7 @@
    "scope": "글로벌 · YesStyle Beauty > Sheet Masks · Bestsellers 정렬",
    "basis": "시트마스크 카테고리 베스트셀러 정렬 순서",
    "collected": true,
-   "fetched": "2026-12-31T18:15+09:00",
+   "fetched": "2027-01-01T08:01+09:00",
    "status": "",
    "items": [
     {
@@ -445,7 +445,7 @@
    "scope": "국내 · 화해 > 마스크/팩 > 급상승 랭킹",
    "basis": "화해 마스크/팩 급상승 순위",
    "collected": true,
-   "fetched": "2026-12-31T18:15+09:00",
+   "fetched": "2027-01-01T08:01+09:00",
    "status": "",
    "items": [
     {
@@ -498,21 +498,21 @@
      "url": "https://www.hwahae.co.kr/goods/2720"
     },
     {
-     "rank": 8,
+     "rank": 9,
      "brand": "",
      "name": "[only화해] 올리브 시카 카밍 앰플 마스크 20매 기획 (+핑크 마스크 2매 증정)",
      "note": "화해 마스크/팩 급상승 순위",
      "url": "https://www.hwahae.co.kr/goods/56822"
     },
     {
-     "rank": 9,
+     "rank": 10,
      "brand": "",
      "name": "[only화해] 메타바이옴 토너패드 60매 기획(+20매 추가증정)(유통기한27.8.15)",
      "note": "화해 마스크/팩 급상승 순위",
      "url": "https://www.hwahae.co.kr/goods/75903"
     },
     {
-     "rank": 10,
+     "rank": 11,
      "brand": "",
      "name": "1번 시카 갈아만든 초록패드 70매",
      "note": "화해 마스크/팩 급상승 순위",
@@ -521,65 +521,65 @@
     {
      "rank": 12,
      "brand": "",
-     "name": "쿨(티트리) 일회용 모델링 컵팩 28g (6개)",
-     "note": "화해 마스크/팩 급상승 순위",
-     "url": "https://www.hwahae.co.kr/goods/66749"
-    },
-    {
-     "rank": 13,
-     "brand": "",
      "name": "콜라겐 리얼 딥 마스크",
      "note": "화해 마스크/팩 급상승 순위",
      "url": "https://www.hwahae.co.kr/products/2202297"
     },
     {
+     "rank": 13,
+     "brand": "",
+     "name": "껌딱지 시트 마스크 어성초 스티커 10매",
+     "note": "화해 마스크/팩 급상승 순위",
+     "url": "https://www.hwahae.co.kr/goods/70917"
+    },
+    {
      "rank": 14,
-     "brand": "",
-     "name": "티트리 진정 수분 마스크팩 (30개입)",
-     "note": "화해 마스크/팩 급상승 순위",
-     "url": "https://www.hwahae.co.kr/goods/42946"
-    },
-    {
-     "rank": 15,
-     "brand": "",
-     "name": "티트리 트러블 진정 패드 리필 기획 세트 200매",
-     "note": "화해 마스크/팩 급상승 순위",
-     "url": "https://www.hwahae.co.kr/goods/75395"
-    },
-    {
-     "rank": 16,
-     "brand": "",
-     "name": "약산성 시트 마스크 어성초 핏 10매",
-     "note": "화해 마스크/팩 급상승 순위",
-     "url": "https://www.hwahae.co.kr/goods/70911"
-    },
-    {
-     "rank": 17,
-     "brand": "",
-     "name": "로제 PDRN 에센셜 마스크 모공 결광 10매+10매",
-     "note": "화해 마스크/팩 급상승 순위",
-     "url": "https://www.hwahae.co.kr/goods/69791"
-    },
-    {
-     "rank": 18,
-     "brand": "",
-     "name": "[only화해] 다시마 콜라겐 퍼밍 마스크 30매 기획(+10매 추가 증정)",
-     "note": "화해 마스크/팩 급상승 순위",
-     "url": "https://www.hwahae.co.kr/goods/74383"
-    },
-    {
-     "rank": 19,
      "brand": "",
      "name": "비건 팩클렌저 [무화버터]",
      "note": "화해 마스크/팩 급상승 순위",
      "url": "https://www.hwahae.co.kr/products/2169748"
     },
     {
+     "rank": 15,
+     "brand": "",
+     "name": "약산성 시트 마스크 어성초 핏 10매",
+     "note": "화해 마스크/팩 급상승 순위",
+     "url": "https://www.hwahae.co.kr/goods/70911"
+    },
+    {
+     "rank": 16,
+     "brand": "",
+     "name": "그린 토마토 클레이 팩 클렌저 120ml",
+     "note": "화해 마스크/팩 급상승 순위",
+     "url": "https://www.hwahae.co.kr/goods/63723"
+    },
+    {
+     "rank": 17,
+     "brand": "",
+     "name": "티트리 진정 수분 마스크팩 (30개입)",
+     "note": "화해 마스크/팩 급상승 순위",
+     "url": "https://www.hwahae.co.kr/goods/42946"
+    },
+    {
+     "rank": 18,
+     "brand": "",
+     "name": "쿨(티트리) 일회용 모델링 컵팩 28g (6개)",
+     "note": "화해 마스크/팩 급상승 순위",
+     "url": "https://www.hwahae.co.kr/goods/66749"
+    },
+    {
+     "rank": 19,
+     "brand": "",
+     "name": "로제 PDRN 에센셜 마스크 모공 결광 10매+10매",
+     "note": "화해 마스크/팩 급상승 순위",
+     "url": "https://www.hwahae.co.kr/goods/69791"
+    },
+    {
      "rank": 20,
      "brand": "",
-     "name": "다이브인 저분자 히알루론산 멀티패드 160ml 80매 (2개묶음)",
+     "name": "티트리 에센셜 마스크 진정 수분 10매+10매+10매",
      "note": "화해 마스크/팩 급상승 순위",
-     "url": "https://www.hwahae.co.kr/goods/44297"
+     "url": "https://www.hwahae.co.kr/goods/79422"
     }
    ]
   },
@@ -599,21 +599,21 @@
      "brand": "",
      "name": "코스맥스",
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieWRVVlp2eWRNLWp0amdGcUFPam1wdXYxa0RzSkNKcEUzdGh0TDRYWUgwZUNOV3RnUlJuLUZtYjdPelU5R3dyZDRfV0xPU1F2THfSAVNBVV95cUxNRjlYdDc1ZDVMWXJzRXpWRmd1RVNxRkNzbzMzMXE5LVpuZWhXbGNQVjlNM1RoSTBobmpsS2F6VXh0OWNjQU1iRFpXbTRrZkk4UTZFMA?oc=5",
-     "note": "30일 27건 · 7일 1건 — 최신: K뷰티 수출 훈풍 탄 코스맥스…글로벌 생산능력 40억개 시대 연다"
+     "note": "30일 25건 · 7일 1건 — 최신: K뷰티 수출 훈풍 탄 코스맥스…글로벌 생산능력 40억개 시대 연다"
     },
     {
      "rank": 3,
      "brand": "",
      "name": "씨앤씨인터내셔널",
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnS1ctQVJMRDhuMHdTUlVQeUJRRUg3ZWFZa0Z4X0JwRW9XM1ZCdEZYcjN0T2xxd015RHJObE0xMG5MWUlVemFDQVBfNllqcS1rUkFNdGo2N2p2T1VqaXVoNW5zZGlBWDdEN3pZ?oc=5",
-     "note": "30일 17건 · 7일 2건 — 최신: [인사] 씨앤씨인터내셔널, 허필중 각자대표이사 선임"
+     "note": "30일 18건 · 7일 1건 — 최신: [인사] 씨앤씨인터내셔널, 허필중 각자대표이사 선임"
     },
     {
      "rank": 4,
      "brand": "",
      "name": "코스메카코리아",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6bTdBX0R4S1B4M3cxNllJb3p6bHg3Zmd1Qy05YXQ4d0J0TldFaU9xX04yYm9EX3JMSGkwZ1dPNTBLem8wUVRKckRLeW5EU0lRRkV6dm5LXzlSX2RJNHNqNXdBT29DNnZoMmVueDRQRzhnQXlm?oc=5",
-     "note": "30일 11건 · 7일 9건 — 최신: 코스메카코리아, 화장품 제조에 AI 도입 확대…협력사 36곳과 기술 공유"
+     "note": "30일 11건 · 7일 10건 — 최신: 코스메카코리아, 화장품 제조에 AI 도입 확대…협력사 36곳과 기술 공유"
     },
     {
      "rank": 5,
@@ -633,8 +633,8 @@
      "rank": 7,
      "brand": "",
      "name": "LG생활건강",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrV2NkNFMtNTlpQU5ueFZIM0licndGX0hHc1ZBZ1BnSnl6YWhFZVFRRkNIWV92elFjTVFIeUFoQVhYVExScENaSTRfSGZidUxpXzNGcE5xaUVTUC0wMmEzOXNqYWEyUGdP0gFsQVVfeXFMT0F0UWRjN1VCNWxENzFWaUx1UUQ5RXdpbHZaLVJMQ1Mzb2l2dzlNbTJoaUJ0SHRaTEhmSnFnVjBUMHd1T21BdEZwdWpkZVBia0lwNUJlQ0dRd2xvTlJKT0VJTWRxVjdWMlRESDBH?oc=5",
-     "note": "30일 4건 · 7일 4건 — 최신: LG생활건강 엘라스틴 수티컬즈, 첫 올리브영 라이브서 샴푸 랭킹 1위"
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iVU5YUXFPTHVfWXNPOUdvRm5MTm1HSUwxUnJXNnc0b2pxMkwxc3Bnb3FGWUwwZEtLMzhPYklEZlFoSWpURGctT0kwOWZPUTI3M0NvMkF5NVhDQlNrZEhUaHhTWkE?oc=5",
+     "note": "30일 5건 · 7일 5건 — 최신: 누적 12만 명 시청… LG생활건강 엘라스틴 ‘수티컬즈’, 올리브영 샴푸 1위"
     },
     {
      "rank": 8,
