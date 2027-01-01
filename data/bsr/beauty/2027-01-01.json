@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "category": "beauty",
- "collected": "2027-01-01T08:01+09:00",
+ "collected": "2027-01-01T18:17+09:00",
  "items": [
   {
    "rank": 1,
@@ -11,15 +11,15 @@
   },
   {
    "rank": 2,
-   "asin": "B074PVTPBW",
-   "title": "Hero Cosmetics Mighty Patch Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits & Whiteheads in 1 Use, Spot Treatment, Pimple Stickers for Face",
-   "price": 11.97
-  },
-  {
-   "rank": 3,
    "asin": "B08KT2Z93D",
    "title": "eos Shea Better Body Lotion- Vanilla Cashmere, 24-Hour Moisture, 16 fl oz | Natural Shea Butter & Oil, Whipped Vanilla & Caramel, Lasting Hydration, 100% Vegan & Cruelty-Free, Apply to Dry Skin",
    "price": 9.97
+  },
+  {
+   "rank": 3,
+   "asin": "B074PVTPBW",
+   "title": "Hero Cosmetics Mighty Patch Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits & Whiteheads in 1 Use, Spot Treatment, Pimple Stickers for Face",
+   "price": 11.97
   },
   {
    "rank": 4,
@@ -47,27 +47,27 @@
   },
   {
    "rank": 8,
+   "asin": "B0B2RM68G2",
+   "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Korean Skin Care",
+   "price": 19.0
+  },
+  {
+   "rank": 9,
    "asin": "B09542G9ZN",
    "title": "Amazon Essentials 100% Cotton Rounds, 100 Count (Previously Amazon Basics)",
    "price": 2.96
   },
   {
-   "rank": 9,
+   "rank": 10,
    "asin": "B00U2VQZDS",
    "title": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof Makeup, No Alcohol & Plant-Based Cloth, Twin Pack",
    "price": 9.97
   },
   {
-   "rank": 10,
+   "rank": 11,
    "asin": "B0GD6R7CFJ",
    "title": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patches for Wrinkles, Smile Line Patches, Depuffing Eye Mask, Stocking Stuffers, Gifts for Women, Korean Skin Care",
    "price": 23.0
-  },
-  {
-   "rank": 11,
-   "asin": "B0B2RM68G2",
-   "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Korean Skin Care",
-   "price": 19.0
   },
   {
    "rank": 12,
@@ -79,7 +79,7 @@
    "rank": 13,
    "asin": "B00NU9MJYS",
    "title": "MRS. MEYER'S CLEAN DAY Liquid Hand Soap, Lemon Verbena, 12.5 fl oz, 3 Pack | Moisturizing Liquid Hand Soap, Softens and Cleans Hands, Cruelty Free, Made with Essential Oils, Olive Oil, and Aloe Vera",
-   "price": 10.78
+   "price": 15.87
   },
   {
    "rank": 14,
@@ -101,9 +101,9 @@
   },
   {
    "rank": 17,
-   "asin": "B07GB3NVN1",
-   "title": "Native Aluminum-Free Deodorant for Women & Men, Coconut & Vanilla, 2.65oz | Contains Naturally Derived Ingredients | 100-Hour Odor Protection | Clinically Proven | Smooth Glide | Vegan & Cruelty-Free",
-   "price": 13.97
+   "asin": "B0DGTMR754",
+   "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydration, Firming, Moisturizing & Elasticity Care, Korean Skincare, 28g x 4ea",
+   "price": 19.0
   },
   {
    "rank": 18,
@@ -113,45 +113,45 @@
   },
   {
    "rank": 19,
+   "asin": "B07GB3NVN1",
+   "title": "Native Aluminum-Free Deodorant for Women & Men, Coconut & Vanilla, 2.65oz | Contains Naturally Derived Ingredients | 100-Hour Odor Protection | Clinically Proven | Smooth Glide | Vegan & Cruelty-Free",
+   "price": 13.97
+  },
+  {
+   "rank": 20,
    "asin": "B081KL2QYJ",
    "title": "PanOxyl Acne Foaming Wash, 10% Benzoyl Peroxide, For Face & Body, 5.5 oz | Maximum Strength, Antibacterial Daily Cleanser, Treats & Prevents Acne, Non-Comedogenic, Vegan, Unscented, All Skin Types",
    "price": 9.89
   },
   {
-   "rank": 20,
-   "asin": "B0DGTMR754",
-   "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydration, Firming, Moisturizing & Elasticity Care, Korean Skincare, 28g x 4ea",
-   "price": 19.0
-  },
-  {
    "rank": 21,
    "asin": "B0DG1DQ2S7",
    "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, 1.01 fl oz | Facial Serum for Blemish-Prone & Oily-Prone Skin, Lightweight & Hydrating Care, Hyaluronic Acid, Korean Skincare",
-   "price": 22.0
+   "price": 18.0
   },
   {
    "rank": 22,
-   "asin": "B08BW46XXK",
-   "title": "Vanicream Daily Facial Moisturizer, Lightweight, Non-Greasy, 3 Fl Oz | Formulated for Sensitive Skin, Moisturizing Face Cream with 5 Key Ceramides and Hyaluronic Acid",
-   "price": 12.72
-  },
-  {
-   "rank": 23,
-   "asin": "B0014CZ16Q",
-   "title": "Q-tips Cotton Swabs, Original, For Home, First Aid and Beauty, 100% Cotton, 500 Count",
-   "price": 3.5
-  },
-  {
-   "rank": 24,
    "asin": "B0GHMZXX8Y",
    "title": "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam | Volufiline, NAD Stick Balm for the Look of Fine Lines, Under-Eyes, Neck, Plumping & Radiance for Line Care, Korean Skincare",
    "price": 19.9
   },
   {
-   "rank": 25,
+   "rank": 23,
+   "asin": "B08BW46XXK",
+   "title": "Vanicream Daily Facial Moisturizer, Lightweight, Non-Greasy, 3 Fl Oz | Formulated for Sensitive Skin, Moisturizing Face Cream with 5 Key Ceramides and Hyaluronic Acid",
+   "price": 12.72
+  },
+  {
+   "rank": 24,
    "asin": "B00T0C9XRK",
    "title": "essence Lash Princess False Lash Effect Mascara, Black (Pack of 1) | Volumizing & Lengthening, Clump-Free Fiber Brush, Defines and Separates; Vegan, Cruelty Free, Paraben Free, Oil Free",
-   "price": 4.97
+   "price": 4.84
+  },
+  {
+   "rank": 25,
+   "asin": "B0014CZ16Q",
+   "title": "Q-tips Cotton Swabs, Original, For Home, First Aid and Beauty, 100% Cotton, 500 Count",
+   "price": 3.5
   },
   {
    "rank": 26,
@@ -167,201 +167,21 @@
   },
   {
    "rank": 28,
+   "asin": "B014E2D6BY",
+   "title": "grace & stella Award Winning Eye Patches for Women (24 Pairs, Gold) - Vegan | Gold Under Eye Mask for Dark Circles, Puffy Eyes & Bags - Stocking Stuffers for Women, Gifts for Women, Gifts for Mom - Ve",
+   "price": 23.95
+  },
+  {
+   "rank": 29,
    "asin": "B0CMYR1CNK",
    "title": "e.l.f. Cream Glide Lip Liner, Highly-Pigmented Pencil For Shaping & Sculpting Lips, Semi-Matte Finish, Vegan & Cruelty-Free",
    "price": 2.0
   },
   {
-   "rank": 29,
+   "rank": 30,
    "asin": "B0FKGJYFC8",
    "title": "Dr.Althea 345 Relief Cream, 1.69 Fl Oz (Ver.2 - Pack of 1) | Instant Hydration, Blemish & Post-Acne Vegan Face Moisturizer for Sensitive Skin",
    "price": 27.0
-  },
-  {
-   "rank": 30,
-   "asin": "B07RL88DD2",
-   "title": "CeraVe Hydrating Cleanser with Hyaluronic Acid, Gentle Face Cleanser,19oz | Daily Face Wash & Makeup Remover with Glycerin, Skin Care for Men and Women, National Eczema Association Certified",
-   "price": 16.97
-  },
-  {
-   "rank": 51,
-   "asin": "B0B1PDDLGZ",
-   "title": "Naturium The Glow Getter Multi-Oil Body Wash, 16.9 fl oz | Nourishing Gentle Cleanser, Dissolves Impurities, Hydrating Base Protects Essential Moisture, for All Skin Types",
-   "price": 16.88
-  },
-  {
-   "rank": 52,
-   "asin": "B07GKVBQDG",
-   "title": "Neutrogena Makeup Remover Towelettes, Daily Single Face Towelettes, 20 Ct | Makeup Remover, Makeup Removing Cleansing Wipes, Suitable for Dirt & Oil Removal, Alcohol-Free",
-   "price": 5.97
-  },
-  {
-   "rank": 53,
-   "asin": "B0DK6QDR6N",
-   "title": "Goddvenus Eyelash Extensions Wispy Natural DIY C Curl Individual Lashes Clusters Black 10-16mm 300pcs",
-   "price": 9.99
-  },
-  {
-   "rank": 54,
-   "asin": "B00IDCV49I",
-   "title": "JUST FOR MEN Mustache & Beard Dye, Keratin, Medium Brown M-35 (1 Pack) | Mustache & Beard color medium brown designed for facial hair to instantly eliminate gray. Enhanced with keratin & biotin.",
-   "price": 11.97
-  },
-  {
-   "rank": 55,
-   "asin": "B08BC88KG1",
-   "title": "Body Restore Shower Steamers Aromatherapy, Self Care Gifts, Relief 15 Pack | Stocking Stuffers & Birthday Gifts for Women & Men, Spa Stress Relief & Relaxation, Eucalyptus Essential Oil Tablets",
-   "price": 24.99
-  },
-  {
-   "rank": 56,
-   "asin": "B002MSN3QQ",
-   "title": "EltaMD UV Clear Face Sunscreen with Zinc Oxide, Oil-Free, SPF 46 and SPF 50 | Calms and Protects Acne-Prone Skin and Rosacea, No White Cast, Dermatologist Recommended, Available in Three Tints and Siz",
-   "price": 46.0
-  },
-  {
-   "rank": 57,
-   "asin": "B081FFRGZB",
-   "title": "Softsoap Antibacterial Hand Soap Refill, White Tea & Berry Scent, 50 fl oz | Liquid, Paraben-Free, Phthalate-Free, Washes Away Germs, for Bathroom & Kitchen, Daily Handwashing, Gentle on Hands",
-   "price": 5.97
-  },
-  {
-   "rank": 58,
-   "asin": "B0DJPB7H94",
-   "title": "Dr. Melaxin Peel Shot Black Rice Ampoule, Face Exfoliator, 2.7 fl oz | Exfoliating serum with AHA, BHA, PHA, rice bran water and niacinamide for visible pores and rough texture",
-   "price": 16.0
-  },
-  {
-   "rank": 59,
-   "asin": "B01J1A3TFW",
-   "title": "Revlon ColorStay Pencil Waterproof Eyeliner, 201 Black, 2 pack | Waterproof pencil eyeliner with built-in sharpener. Smudge-proof, long-lasting, intense matte color.",
-   "price": 11.38
-  },
-  {
-   "rank": 60,
-   "asin": "B01N34XW93",
-   "title": "La Roche-Posay Toleriane Purifying Foaming Facial Cleanser with Niacinamide | Oil free face wash for sensitive skin with niacinamide and ceramides. Pore cleanser that won’t dry out skin and is soap fr",
-   "price": 19.99
-  },
-  {
-   "rank": 61,
-   "asin": "B00SNPCSUY",
-   "title": "CeraVe Night Cream, Facial Moisturizer with Peptides & Niacinamide, 1.7oz | Anti-aging Face Cream, Skin Care with Hyaluronic Acid, Face & Neck Cream for Men & Women, Daily Face Moisturizer, Travel Siz",
-   "price": 15.44
-  },
-  {
-   "rank": 62,
-   "asin": "B0B6CMT476",
-   "title": "UNA GELLA Solid Nail Glue Super Strong for Press On Nails & Nail Tips 15g | Lamp Curing Needed, Long-Lasting Glue Gel for Clear Flase Fake Nails, Home DIY Salon Acrylic Nail Art Extension for Beginner",
-   "price": 9.99
-  },
-  {
-   "rank": 63,
-   "asin": "B0BXTS6L35",
-   "title": "Amazon Essentials Epsom Salt Soak, Magnesium Sulfate USP, 3 Pound, 1-Pack (Previously Amazon Basics)",
-   "price": 3.35
-  },
-  {
-   "rank": 64,
-   "asin": "B0107QPFBU",
-   "title": "Aquaphor Advanced Therapy Healing Ointment, Skin Protectant, 7 OZ | Clinically Proven Skin Protectant Moisturizer for Cracked, Irritated or Dry Skin Relief, Dye and Fragrance Free",
-   "price": 12.97
-  },
-  {
-   "rank": 65,
-   "asin": "B0CZF2T7CK",
-   "title": "L'Oreal Paris Infallible 3-Second Setting Spray, Up to 36HR Wear, 1.76 oz | Microfine Mist Dries Instantly to Lock in Makeup, Waterproof, Non-Sticky, Transfer and Smudge-Resistant Finish",
-   "price": 10.98
-  },
-  {
-   "rank": 66,
-   "asin": "B0DWFLY18Y",
-   "title": "ANUA PDRN Hyaluronic Acid 100 Moisturizing Cream, 2.02 fl oz | Lightweight, Non-Greasy Hydrating Face Moisturizer with Salmon DNA for Glass Skin, Korean Skincare",
-   "price": 24.0
-  },
-  {
-   "rank": 67,
-   "asin": "B0787GLBMV",
-   "title": "Schick Hydro Silk Touch-Up Dermaplane Razor for Women Face, 3 Ct | Dermaplaning tool, exfoliating face razors for women, dermatologist tested, precision cover, stocking stuffers for women",
-   "price": 4.09
-  },
-  {
-   "rank": 68,
-   "asin": "B00HF3XSO0",
-   "title": "Secret Clinical Antiperspirant Deodorant for Women, Completely Clean 2.6 oz | 100HR Sweat & Odor Protection | Invisible Solid | Fights 3 Types of Sweat | Pro-Hyaluronic Acid & pH Balancing | Cruelty-F",
-   "price": 13.97
-  },
-  {
-   "rank": 69,
-   "asin": "B08WYXNVQ7",
-   "title": "Salt & Stone Aluminum-Free Deodorant, Women & Men Santal & Vetiver 2.6 oz | Extra Strength 48 Hour Protection, Gender Neutral Scent, Made with Niacinamide, Spirulina, Magnesium & Antioxidants",
-   "price": 20.0
-  },
-  {
-   "rank": 70,
-   "asin": "B0DTKCN3Z4",
-   "title": "medicube Capsule Cream with Salmon DNA PDRN, Glow & Firming Moisturizer | Lightweight Daily Cream with Pink PDRN & Collagen Capsules for Hydration, Glow & Uneven Tone Care, 1.94 oz.",
-   "price": 19.9
-  },
-  {
-   "rank": 71,
-   "asin": "B000NWGCZ2",
-   "title": "Vanicream Moisturizing Skin Cream with Pump Dispenser - 16 fl oz (1 lb) | Moisturizer Formulated for those with Sensitive Skin, Restores Moisture and Soothes Irritated, Cracked or Itchy Skin",
-   "price": 13.56
-  },
-  {
-   "rank": 72,
-   "asin": "B0BJS1NVKM",
-   "title": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs",
-   "price": 9.99
-  },
-  {
-   "rank": 73,
-   "asin": "B00SK71SAG",
-   "title": "Dove Sensitive Skin Body Wash, 24hr Lotion-Soft Skin, 30.6 oz | Dove Sensitive Skin Body Wash soothes dry, sensitive skin with 24-hour hydration and a hypoallergenic formula.",
-   "price": 12.97
-  },
-  {
-   "rank": 74,
-   "asin": "B08V3JGB1F",
-   "title": "Kitsch Dermaplane Razor for Women Face – Terracotta, 12 pcs | Face Razors for Women & Men, Eyebrow Razor & Face Shaver – Exfoliating Facial Razor & Dermaplaner as Tool for Smoother Skin",
-   "price": 9.99
-  },
-  {
-   "rank": 75,
-   "asin": "B0CNCL35CH",
-   "title": "Dr. Melaxin Calcium Collagen Multi Balm Stick for Eye, Face & Neck, 0.31 oz | Under eye balm with calcium, adenosine, collagen extract and elastin; Korean skincare in a mess-free stick",
-   "price": 11.4
-  },
-  {
-   "rank": 76,
-   "asin": "B0DK4Y2YP3",
-   "title": "celimax The Vita A Retinal Shot Tightening Booster (0.51 fl.oz) | 0.1% Retinal, 3% Matrixyl for Anti Aging, Pores, Fine Lines, Firm Skin | Korean Skin Care, Gifts for Women, Advanced Retinol",
-   "price": 17.13
-  },
-  {
-   "rank": 77,
-   "asin": "B0BLXZ4YBJ",
-   "title": "YANIBEST Adjustable Soft Satin Bonnet Sleeping Reduce Frizz, Double Layer | Reduce Friction, Prevent Frizz for Natural Wave Curly Hair, Non-Slip Tie Band, Breathable Comfortable Sleep Cap",
-   "price": 12.99
-  },
-  {
-   "rank": 78,
-   "asin": "B07BRDVQ4B",
-   "title": "Amlactin Daily Nourish Body Lotion, 12% Lactic Acid, 14.1 oz | 12% lactic acid body lotion exfoliates and moisturizes dry skin to help reveal softer, smoother daily hydration.",
-   "price": 15.97
-  },
-  {
-   "rank": 79,
-   "asin": "B096YCW214",
-   "title": "UNA GELLA Almond Gel Nail Tips 504PCS Pre-Etched Clear Fake Nails Tips | Medium Almond Shape 12 Sizes Full Cover Soft Acrylic Press On Nail Extensions No C Curve Gift for Diy at Home",
-   "price": 13.98
-  },
-  {
-   "rank": 80,
-   "asin": "B004INIW1Y",
-   "title": "L'Oreal Paris Excellence Crème Hair Color, 4 Dark Brown | Triple Care Routine Permanent Hair Dye with Hyaluronic Acid, 100% Gray Coverage, Up to 3X More Moisture, Non-Drip Formula",
-   "price": 11.97
   }
  ]
 }
